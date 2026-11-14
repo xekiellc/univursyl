@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-14T16:29:06.813Z",
+  "generated": "2026-11-14T22:13:25.424Z",
   "count": 30,
   "articles": [
     {
@@ -10,7 +10,17 @@
       "date": "Fri, 13 Nov 2026 21:30:58 +0000",
       "category": "Astronomy",
       "quality": 5,
-      "summary": "LOFAR captures the deepest and sharpest low-frequency radio sky image to date, opening unprecedented views of the universe's radio-emitting phenomena."
+      "summary": "LOFAR has captured the deepest and sharpest low-frequency radio sky image to date, revealing unprecedented cosmic structures and phenomena."
+    },
+    {
+      "title": "NASA's Voyager 1 closes in on a light-day in interstellar space for a new distance record",
+      "description": "NASA's Voyager 1 is about to become humanity's first object to reach one light-day from Earth as it pushes ever deeper into interstellar space.",
+      "url": "https://phys.org/news/2026-11-nasa-voyager-day-interstellar-space.html",
+      "source": "Space News - Space, Astronomy, Space Exploration",
+      "date": "Sat, 14 Nov 2026 13:37:10 EST",
+      "category": "NASA",
+      "quality": 5,
+      "summary": "NASA's Voyager 1 is approaching one light-day from Earth, marking a remarkable new distance record for humanity's most distant spacecraft."
     },
     {
       "title": "NASA’s Perseverance confirms a key ingredient for life hidden in ancient Mars rocks",
@@ -20,7 +30,7 @@
       "date": "Thu, 12 Nov 2026 06:37:06 EST",
       "category": "NASA",
       "quality": 5,
-      "summary": "NASA's Perseverance rover confirms complex organic carbon beneath ancient Martian rocks, revealing a key ingredient for life on the Red Planet."
+      "summary": "NASA's Perseverance rover has confirmed the presence of complex organic carbon in ancient Martian rocks, revealing a key ingredient necessary for life."
     },
     {
       "title": "A massive new simulation reveals how the universe emerged from darkness",
@@ -30,27 +40,17 @@
       "date": "Wed, 11 Nov 2026 23:07:24 EST",
       "category": "Cosmology",
       "quality": 5,
-      "summary": "A groundbreaking supercomputer simulation reveals how the universe emerged from its cosmic dark age and transformed into the cosmos we observe today."
+      "summary": "A groundbreaking supercomputer simulation reveals how the universe emerged from its cosmic dark age and transformed into the structure we observe today."
     },
     {
-      "title": " On this day in space! Nov. 14, 1969: NASA's Apollo 12 astronauts launch to the moon on a 'pinpoint landing' lunar mission ",
-      "description": "On Nov. 14, 1969, the Apollo 12 astronauts launched to the moon. Here's why it mattered.",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-november-14-2026",
+      "title": " 'Now everything changes': SpaceX catches Starship upper stage for 1st time ever ",
+      "description": "SpaceX caught the upper stage of its Starship megarocket for the first time ever today (Nov. 14), a landmark achievement that could unlock the giant vehicle's immense potential.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-chopsticks-catch-starship-upper-stage-flight-14",
       "source": " Latest from Space.com ",
-      "date": "Sat, 14 Nov 2026 14:51:27 +0000",
-      "category": "NASA",
+      "date": "Sat, 14 Nov 2026 13:00:00 +0000",
+      "category": "SpaceX",
       "quality": 5,
-      "summary": "Apollo 12 launched on November 14, 1969, achieving a historic pinpoint lunar landing that demonstrated NASA's precision in human spaceflight."
-    },
-    {
-      "title": " On this day in space! Nov. 13, 1971: NASA's Mariner 9 becomes 1st spacecraft to orbit Mars, revealing close looks at the Martian surface ",
-      "description": "On Nov. 13, 1971, Mariner 9 became the first spacecraft to orbit Mars.  Here's why it mattered.",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-november-13-2026",
-      "source": " Latest from Space.com ",
-      "date": "Fri, 13 Nov 2026 21:25:55 +0000",
-      "category": "Missions",
-      "quality": 5,
-      "summary": "Mariner 9 became the first spacecraft to orbit Mars on November 13, 1971, revolutionizing our understanding of the Red Planet with unprecedented close-up imagery."
+      "summary": "SpaceX successfully caught the upper stage of its Starship megarocket for the first time, marking a landmark breakthrough in reusable rocket technology. This achievement represents a transformative moment for spaceflight innovation."
     },
     {
       "title": "Outbursts from a Massive Star",
@@ -60,17 +60,7 @@
       "date": "Fri, 13 Nov 2026 16:39:33 +0000",
       "category": "Astrophysics",
       "quality": 4,
-      "summary": "NASA's Chandra X-ray Observatory has identified the mechanism triggering repeated outbursts from a massive star, advancing our understanding of stellar dynamics and high-energy phenomena."
-    },
-    {
-      "title": "Gemini Astronaut Photos Inspired Early Earth Observation Program",
-      "description": "Astronauts James A. Lovell Jr. and Edwin E. “Buzz” Aldrin Jr. orbited Earth from November 11 to 15, 1966, on Gemini XII, the final mission of NASA’s Gemini program. In addition to successfully completing rendezvous maneuvers and spacewalks, procedures vital to sending American astronauts to the Moon, the crew was also spurring the development of […]",
-      "url": "https://www.nasa.gov/image-article/gemini-astronaut-photos-inspired-early-earth-observation-program/",
-      "source": "NASA",
-      "date": "Fri, 13 Nov 2026 16:05:54 +0000",
-      "category": "NASA",
-      "quality": 4,
-      "summary": "Historic Gemini XII mission photographs by astronauts Lovell and Aldrin inspired the development of early Earth observation programs, demonstrating the scientific value of human spaceflight."
+      "summary": "NASA's Chandra X-ray Observatory has revealed the mechanism triggering repeated outbursts from a massive star, advancing our understanding of stellar behavior."
     },
     {
       "title": "NASA’s Hubble Offers Cosmic Sampler of Targets for Roman",
@@ -80,7 +70,7 @@
       "date": "Thu, 12 Nov 2026 13:18:40 +0000",
       "category": "Cosmology",
       "quality": 4,
-      "summary": "NASA's Hubble Space Telescope reveals a diverse gallery of gravitational lenses that will serve as valuable targets for the upcoming Roman Space Telescope."
+      "summary": "NASA's Hubble Space Telescope has captured a diverse gallery of gravitational lenses that will serve as targets for the Roman Space Telescope."
     },
     {
       "title": "When Einstein's Gravitational Waves Meet Newton's Tides",
@@ -90,7 +80,7 @@
       "date": "Sat, 14 Nov 2026 00:35:51 +0000",
       "category": "Cosmology",
       "quality": 4,
-      "summary": "A researcher has developed a theoretical framework bridging Einstein's gravitational waves with Newtonian tidal mechanics, enabling new high-precision measurement techniques."
+      "summary": "A researcher has developed a theoretical framework combining gravitational waves and tidal dynamics, opening new avenues for precision cosmological measurements."
     },
     {
       "title": "Astrophysicists Cross Another Dark Matter Candidate Off Their List: Stupendously Large Black Holes",
@@ -100,7 +90,7 @@
       "date": "Fri, 13 Nov 2026 23:49:58 +0000",
       "category": "Dark Matter",
       "quality": 4,
-      "summary": "Astrophysicists eliminate stupendously large black holes as a dark matter candidate, narrowing the search for this cosmic mystery through rigorous theoretical constraints."
+      "summary": "Astrophysicists have ruled out stupendously large black holes as dark matter candidates, narrowing the search for this cosmic mystery."
     },
     {
       "title": "Dense Galaxy Clusters Foster Mechanisms That Throttle Star Formation",
@@ -110,27 +100,27 @@
       "date": "Fri, 13 Nov 2026 17:51:07 +0000",
       "category": "Cosmology",
       "quality": 4,
-      "summary": "Research reveals how dense galaxy clusters regulate star formation through physical mechanisms, providing insights into cosmic evolution during the universe's most active epochs."
+      "summary": "Research reveals how dense galaxy clusters regulate star formation through cosmic mechanisms, illuminating the universe's Cosmic Noon epoch."
     },
     {
-      "title": "Shape-Shifting Robotic \"Slugs\" Could One Day Crawl Across Alien Worlds",
-      "description": "Robots have been a mainstay of our early space exploration efforts. But they normally have wheels. Or in some cases, rotors. While those solutions are great on flat ground, they struggle with jagged boulders or tight crevices. So engineers have been working on alternative robotic form factors, and a recent paper in Nature Machine Intelligence from researchers at Colorado State University’s Adaptive Robotics Lab, describes a unique morphology using a design principle typically seen in architecture rather than robotics - tensegrity.",
-      "url": "https://www.universetoday.com/articles/shape-shifting-robotic-slugs-could-one-day-crawl-across-alien-worlds",
-      "source": "Universe Today",
-      "date": "Fri, 13 Nov 2026 17:10:44 +0000",
-      "category": "Futurism",
+      "title": "A dead star is flashing radio waves every 8 minutes, and its partner looks a lot like the sun",
+      "description": "Since 2022, astronomers have been puzzling over a new kind of cosmic object called long-period radio transients. These are objects that emit bright flashes of radio waves into space every few minutes to every few hours. Some have been traced back to binary systems consisting of a small, dim, cool star called a red dwarf in orbit with a stellar remnant called a white dwarf.",
+      "url": "https://phys.org/news/2026-11-dead-star-radio-minutes-partner.html",
+      "source": "Space News - Space, Astronomy, Space Exploration",
+      "date": "Sat, 14 Nov 2026 16:00:01 EST",
+      "category": "Astrophysics",
       "quality": 4,
-      "summary": "Innovative shape-shifting robotic slugs could revolutionize future space exploration by offering new mobility solutions for traversing diverse alien worlds."
+      "summary": "Astronomers have discovered a new class of cosmic objects called long-period radio transients, including a dead star flashing radio waves every 8 minutes with a sun-like companion."
     },
     {
-      "title": "Euclid's First Data Release: A Stepping Stone to its 3D Map of the Sky",
-      "description": "The ESA's Euclid Space Telescope has released its first huge batch of data. It's all part of the telescope's mission to study dark energy and dark matter. The telescope is busy creating the largest ever 3D map of the Universe with its huge 600 megapixel camera, and new images give us some highlights.",
-      "url": "https://www.universetoday.com/articles/euclids-first-data-release-a-stepping-stone-to-its-3d-map-of-the-sky",
-      "source": "Universe Today",
-      "date": "Thu, 12 Nov 2026 23:04:05 +0000",
-      "category": "Astronomy",
+      "title": "A cosmic magnifying glass could reveal the same supernova two more times in roughly 70 years",
+      "description": "Thanks to the gravitational lensing caused by a massive galaxy cluster and high-resolution images from the James Webb Space Telescope (JWST), astronomers discovered an exploding star when the universe was 4.9 billion years old. The discovery paper, posted to the arXiv preprint server on Oct. 23, presents a prediction for when the rest of the distorted images of SN Ares will arrive.",
+      "url": "https://phys.org/news/2026-11-cosmic-magnifying-glass-reveal-supernova.html",
+      "source": "Space News - Space, Astronomy, Space Exploration",
+      "date": "Sat, 14 Nov 2026 13:20:01 EST",
+      "category": "Cosmology",
       "quality": 4,
-      "summary": "ESA's Euclid Space Telescope releases its first major data batch as part of its mission to create a 3D map of the sky, advancing our understanding of the universe's structure."
+      "summary": "The James Webb Space Telescope has identified a gravitationally-lensed supernova that will appear multiple times over roughly 70 years, offering unique insights into cosmic distance and expansion."
     },
     {
       "title": "SpaceX's Starship soars into orbit after booster explosion prevents an unprecedented double catch",
@@ -140,7 +130,7 @@
       "date": "Sat, 14 Nov 2026 01:34:10 EST",
       "category": "SpaceX",
       "quality": 4,
-      "summary": "SpaceX achieves a major milestone by launching Starship into orbit, despite an unprecedented double-catch attempt being thwarted by booster loss."
+      "summary": "SpaceX's Starship successfully reaches orbit, advancing toward fully reusable spaceflight despite a booster recovery challenge during this test flight."
     },
     {
       "title": "A likely supermassive neutron star might shed light on the mass gap between neutron stars and black holes",
@@ -148,19 +138,19 @@
       "url": "https://phys.org/news/2026-11-supermassive-neutron-star-mass-gap.html",
       "source": "Space News - Space, Astronomy, Space Exploration",
       "date": "Fri, 13 Nov 2026 13:50:01 EST",
-      "category": "Astrophysics",
+      "category": "Black Holes",
       "quality": 4,
-      "summary": "Astronomers identify a likely supermassive neutron star that could illuminate the mysterious mass gap between neutron stars and black holes."
+      "summary": "Astronomers have identified a likely supermassive neutron star that may illuminate the mysterious mass gap between neutron stars and black holes."
     },
     {
-      "title": "SpaceX Starship test to attempt first-ever spaceship 'catch'",
-      "description": "Elon Musk's SpaceX was poised Friday to carry out its latest test of the world's biggest and most powerful rocket, the Starship, with plans for a groundbreaking \"catch\" of the spaceship following a day in orbit.",
-      "url": "https://phys.org/news/2026-11-spacex-starship-spaceship.html",
+      "title": "Gemini and DECam showcase a young Type Ia supernova",
+      "description": "A star's explosive demise has added a shiny new feature to NGC 1433, a barred spiral galaxy approximately 50 million light-years away in the southern constellation Horologium (the Pendulum Clock). New images of supernova SN 2026ahvu from the U.S. Department of Energy–fabricated Dark Energy Camera (DECam) and the Gemini South telescope capture the explosion against its galactic surroundings, recording an event that is changing in appearance from night to night.",
+      "url": "https://phys.org/news/2026-11-gemini-decam-showcase-young-ia.html",
       "source": "Space News - Space, Astronomy, Space Exploration",
-      "date": "Fri, 13 Nov 2026 05:11:51 EST",
-      "category": "SpaceX",
+      "date": "Fri, 13 Nov 2026 11:20:10 EST",
+      "category": "Astrophysics",
       "quality": 4,
-      "summary": "SpaceX's Starship test prepares to attempt a groundbreaking first-ever spaceship 'catch' of the world's most powerful rocket."
+      "summary": "The Gemini and DECam observatories have captured detailed images of a young Type Ia supernova in the barred spiral galaxy NGC 1433, 50 million light-years away."
     },
     {
       "title": "A giant icy world hiding beyond Pluto could be our sixth dwarf planet",
@@ -170,7 +160,7 @@
       "date": "Sat, 14 Nov 2026 06:58:42 EST",
       "category": "Solar System",
       "quality": 4,
-      "summary": "Astronomers discover a potentially enormous new dwarf planet hidden beyond Pluto, potentially becoming our sixth dwarf planet."
+      "summary": "Astronomers have discovered a potentially massive new dwarf planet hidden beyond Pluto, expanding our understanding of the outer solar system."
     },
     {
       "title": "Dark energy may have flipped from negative to positive 9.5 billion years ago",
@@ -178,9 +168,9 @@
       "url": "https://www.sciencedaily.com/releases/2026/11/261111005901.htm",
       "source": "Space & Time News -- ScienceDaily",
       "date": "Fri, 13 Nov 2026 06:08:34 EST",
-      "category": "Cosmology",
+      "category": "Dark Matter",
       "quality": 4,
-      "summary": "Dark energy may have dramatically reversed from negative to positive 9.5 billion years ago, offering new insights into the universe's expansion."
+      "summary": "New research suggests dark energy may have undergone a dramatic reversal approximately 9.5 billion years ago, fundamentally changing the universe's expansion dynamics."
     },
     {
       "title": "Earth's fiery birth may have created hundreds of oceans' worth of water",
@@ -190,7 +180,7 @@
       "date": "Thu, 12 Nov 2026 03:38:42 EST",
       "category": "Solar System",
       "quality": 4,
-      "summary": "Scientists reveal that Earth's water may have originated in the planet's fiery early atmosphere rather than from cosmic delivery by comets or asteroids."
+      "summary": "Recent scientific evidence suggests Earth's water may have originated in the planet's early atmosphere rather than from extraterrestrial delivery by comets or asteroids."
     },
     {
       "title": "NASA’s Parker Solar Probe discovers a hidden pattern in the Sun’s chaotic magnetic fields",
@@ -198,9 +188,9 @@
       "url": "https://www.sciencedaily.com/releases/2026/11/261109205411.htm",
       "source": "Space & Time News -- ScienceDaily",
       "date": "Wed, 11 Nov 2026 20:45:09 EST",
-      "category": "NASA",
+      "category": "Astrophysics",
       "quality": 4,
-      "summary": "NASA's Parker Solar Probe uncovers a hidden pattern within the Sun's turbulent magnetic fields, advancing our understanding of solar dynamics."
+      "summary": "NASA's Parker Solar Probe has discovered hidden patterns within the Sun's turbulent magnetic fields, revealing new secrets about solar dynamics. This discovery advances our understanding of how the Sun's magnetic environment behaves."
     },
     {
       "title": "NASA’s CHAPEA Mars crew finally emerges after more than a year in isolation",
@@ -210,27 +200,17 @@
       "date": "Tue, 10 Nov 2026 00:00:41 EST",
       "category": "NASA",
       "quality": 4,
-      "summary": "NASA's CHAPEA Mars simulation crew completes over a year of isolated habitat training, successfully emerging with valuable data for future human Mars missions."
+      "summary": "Four NASA volunteers have completed over a year of simulated Mars habitat living, providing valuable data for future human missions to the Red Planet. Their emergence marks an important milestone in preparing humanity for Mars exploration."
     },
     {
-      "title": " Watch SpaceX will attempt its 1st-ever 'chopsticks' Starship landing catch of a rocket from orbit today (livestream) ",
-      "description": "SpaceX plans to catch the upper stage of its Starship megarocket at the launch pad today (Nov. 14), and you can watch the unprecedented action live.",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-chopsticks-catch-starship-upper-stage-flight-14",
+      "title": " On this day in space! Nov. 13, 1971: NASA's Mariner 9 becomes 1st spacecraft to orbit Mars, revealing close looks at the Martian surface ",
+      "description": "On Nov. 13, 1971, Mariner 9 became the first spacecraft to orbit Mars.  Here's why it mattered.",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-november-13-2026",
       "source": " Latest from Space.com ",
-      "date": "Sat, 14 Nov 2026 13:00:00 +0000",
-      "category": "SpaceX",
+      "date": "Fri, 13 Nov 2026 21:25:55 +0000",
+      "category": "NASA",
       "quality": 4,
-      "summary": "SpaceX attempts its first-ever 'chopsticks' booster catch maneuver during Starship's upper stage recovery in an innovative test of reusable rocket technology."
-    },
-    {
-      "title": " SpaceX launches Starship on ambitious 22-hour Flight 15 test, but aborts booster 'chopsticks' catch (video) ",
-      "description": "SpaceX's Starship megarocket reached orbit today (Nov. 13) during its 15th test flight, but the company scrapped a plan to catch the vehicle's massive booster back at the launch site.",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-15-chopsticks-double-catch-super-heavy-ship",
-      "source": " Latest from Space.com ",
-      "date": "Fri, 13 Nov 2026 23:20:03 +0000",
-      "category": "SpaceX",
-      "quality": 4,
-      "summary": "SpaceX's Starship Flight 15 successfully reached orbit on November 13 during an ambitious 22-hour test flight, advancing the development of humanity's most powerful megarocket."
+      "summary": "On November 13, 1971, NASA's Mariner 9 became the first spacecraft to orbit Mars, revealing detailed views of the Martian surface. This pioneering mission opened a new era of Mars exploration."
     },
     {
       "title": "Scientists discover mysterious radio signals coming every eight minutes from deep space",
@@ -239,9 +219,20 @@
       "source": "Swns.live",
       "date": "2026-11-12T17:03:24Z",
       "image": "https://nypost.com/wp-content/uploads/sites/2/2026/11/148482150.jpg?quality=75&strip=all&w=1200",
-      "category": "Astronomy",
+      "category": "Astrophysics",
       "quality": 4,
-      "summary": "Astronomers have linked mysterious radio signals pulsing every eight minutes from 5,000 light-years away to an unusual pairing of celestial bodies, expanding our understanding of cosmic phenomena."
+      "summary": "Astronomers have discovered mysterious radio signals repeating every eight minutes from a celestial pair located 5,000 light-years away. This unusual phenomenon provides intriguing insights into exotic cosmic objects and their behavior."
+    },
+    {
+      "title": "Astronomers Solve Mystery of Disappearing Exoplanet TOI-2535 b",
+      "description": "Astronomers have solved the mystery of an exoplanet that disappeared from observations after seven years of monitoring, according to a study published Monday in the Astrophysical Journal Letters. The planet, designated TOI-2535 b, is located about 1,000 light…",
+      "url": "https://www.naturalnews.com/2026-11-12-astronomers-solve-mystery-disappearing-exoplanet-toi-2535-b.html",
+      "source": "Naturalnews.com",
+      "date": "2026-11-12T06:00:00Z",
+      "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/11/toi-2535-b-exoplanet-tess-6518-7005c3bd-original.jpg",
+      "category": "Exoplanets",
+      "quality": 4,
+      "summary": "Astronomers have solved the mystery of exoplanet TOI-2535 b, which appeared to vanish from observations after seven years of monitoring. This breakthrough enhances our understanding of exoplanet behavior and detection methods."
     },
     {
       "title": "NASA opens applications for astronauts who will live on the Moon",
@@ -252,7 +243,40 @@
       "image": "https://www.unexplained-mysteries.com/images/news_large_retina/news-hq-moon-base-1.jpg",
       "category": "NASA",
       "quality": 4,
-      "summary": "NASA opens applications for astronauts selected to live and work on the Moon, offering an unprecedented opportunity for space exploration careers."
+      "summary": "NASA opens applications for astronauts to live and work on the Moon, offering an exciting opportunity to become space explorers on another world."
+    },
+    {
+      "title": "SpaceX to attempt first Starship spacecraft recovery on land in 15th flight",
+      "description": "SpaceX plans to launch its Starship rocket for the 15th time to test spacecraft recovery. The mission will attempt to catch the spacecraft at the Texas launch site rather than discarding it at sea. Elon Musk envisions regular Starship launches to expand the S…",
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/spacex-to-attempt-first-starship-spacecraft-recovery-on-land-in-15th-flight/articleshow/135815178.cms",
+      "source": "The Times of India",
+      "date": "2026-11-13T19:12:36Z",
+      "image": "https://img.etimg.com/thumb/msid-135815215,width-1200,height-900,imgsize-97690,overlay-economictimes/articleshow.jpg",
+      "category": "SpaceX",
+      "quality": 4,
+      "summary": "SpaceX plans to launch Starship for its 15th flight to test the historic first recovery of the spacecraft on land."
+    },
+    {
+      "title": "Lancée en pleine guerre froide, la sonde Voyager 1 de la NASA atteindra bientôt une étape folle de son périple : la semaine prochaine, elle sera à un jour-lumière de la Terre",
+      "description": "Conçue pour une mission qui ne devait durer que quelques années, la légendaire sonde de la NASA ne s'est jamais interrompue dans son élan. Mercredi prochain elle deviendra l'objet de conception humaine le plus éloigné de son berceau, puisqu'elle atteindra le …",
+      "url": "https://www.journaldugeek.com/2026/11/13/lancee-pleine-guerre-froide-sonde-voyager-1-nasa-etape-folle-periple-semaine-prochaine-un-jour-lumiere-terre/",
+      "source": "Journal du geek",
+      "date": "2026-11-13T19:02:13Z",
+      "image": "https://www.journaldugeek.com/app/uploads/2026/11/Voyager-1-NASA-1600x900.jpg",
+      "category": "NASA",
+      "quality": 4,
+      "summary": "NASA's legendary Voyager 1 probe, designed for a mission lasting only years, continues its incredible journey and will reach a distance of one light-day from Earth."
+    },
+    {
+      "title": "SpaceX to attempt to catch its first Starship on land in 15th flight",
+      "description": "SpaceX's latest Starship flight planned for Friday will include its first attempt to catch the spacecraft at its Texas launch site, rather than discarding it in ‌the ocean — a key test of Elon Musk's bid to make a fully reusable rocket system.",
+      "url": "https://www.cbc.ca/news/science/spacex-starship-flight-15-9.7420700",
+      "source": "CBC News",
+      "date": "2026-11-13T17:07:34Z",
+      "image": "https://i.cbc.ca/ais/6f3a9dd9-23fc-4c23-884b-d8151808063c,1794587397235/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C113%2C4357%2C2450%29%3BResize%3D620",
+      "category": "SpaceX",
+      "quality": 4,
+      "summary": "SpaceX's 15th Starship flight will attempt its first-ever catch of the spacecraft at its Texas landing facility."
     },
     {
       "title": "SpaceX intentará por primera vez atrapar a su Starship con sus 'palillos chinos'",
@@ -263,7 +287,7 @@
       "image": "https://images.ecestaticos.com/md6zIaFV2qaq94LUujhY2riEQs0=/0x0:2000x1125/600x315/filters:fill(white):format(jpg):quality(99):watermark(f.elconfidencial.com/file/65c/43d/0ca/65c43d0ca5dbd5ff8f19b44167343db9.png,0,275,1)/f.elconfidencial.com/original/b20/3ae/e48/b203aee48ce4aba9d454d844e2f7e537.jpg",
       "category": "SpaceX",
       "quality": 4,
-      "summary": "SpaceX attempts its first catch of both Starship stages using mechanical 'chopsticks' arms, a major milestone in full rocket reusability."
+      "summary": "SpaceX aims to achieve a historic first by catching both stages of its Starship mega-rocket with its mechanical arms during recovery."
     },
     {
       "title": "Historische Premiere: Roboter setzt eigenständig eine Struktur im Weltraum zusammen",
@@ -274,40 +298,17 @@
       "image": "https://quadro.burda-forward.de/ctf/b4515210-94e3-4c87-8d9e-ffe77dd7c63c.1c412eee-adf8-4ba8-a96d-c1a20904deb2.jpg?im=RegionOfInterestCrop=(1200,630),regionOfInterest=(2818,1879)&hash=73cdc248e927278ac772e09c4b66cc0601b71dfb701096c2627524a3ec86d897",
       "category": "Futurism",
       "quality": 4,
-      "summary": "A robot autonomously assembles a structure in space for the first time, marking a historic milestone in robotic space construction."
+      "summary": "A robot autonomously assembles a structure in space without human presence, marking a historic milestone for robotic-based construction in orbit."
     },
     {
-      "title": "SpaceX is trying to solve a decades-old challenge: Making rockets fully reusable",
-      "description": "SpaceX's Starship Flight 14 launches at Starbase in Texas on September 28, 2026 (RONALDO SCHEMIDT)\r\nElon Musk's SpaceX was poised Friday to carry out its latest test of the world's biggest and most powerful rocket, the Starship, with plans for a groundbreakin…",
-      "url": "https://tech.yahoo.com/science/articles/spacex-starship-test-attempt-first-035915093.html",
-      "source": "Yahoo Entertainment",
-      "date": "2026-11-13T04:34:02Z",
-      "image": "https://s.yimg.com/lo/mysterio/api/ea933dfc464c5dbd4650331e621b7d4a2f6b2101492b4d31af44a5b527bf9b5c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fafp.com%2F5a14c02996d0408016b3de149c7a7123.jpg",
-      "category": "SpaceX",
-      "quality": 4,
-      "summary": "SpaceX works toward full rocket reusability with Starship, tackling one of spaceflight's greatest engineering challenges."
-    },
-    {
-      "title": "SpaceX is set to make an audacious grab for ‘holy grail’ of rocketry. Here are the risks",
-      "description": "A crucial test this week could bring SpaceX one step closer to revolutionizing spaceflight — or cast new uncertainty on the company’s boldest ambitions. SpaceX will for the first time attempt to bring every part of its massive Starship, the most powerful rock…",
-      "url": "https://freerepublic.com/focus/f-chat/4402867/posts",
-      "source": "Freerepublic.com",
-      "date": "2026-11-13T03:05:05Z",
-      "image": null,
-      "category": "SpaceX",
-      "quality": 4,
-      "summary": "SpaceX pursues an audacious test to achieve the 'holy grail' of rocketry, potentially revolutionizing spaceflight economics and capability."
-    },
-    {
-      "title": "Asteroid Bennu's Sample Delivers Another Surprise",
-      "description": "Researchers compared the samples from asteroid Bennu with the Murchison meteorite and measured the amino acid β-alanine in both. Using new techniques, they were able to measure not only their isotopic compositions, but isotopic differences between individual …",
-      "url": "https://www.universetoday.com/articles/asteroid-bennus-sample-delivers-another-surprise",
-      "source": "Universe Today",
-      "date": "2026-11-12T21:16:30Z",
-      "image": "https://www.universetoday.com/article_images/nasa-s-osiris-rex-spacecraft-approaches-asteroid-101955-bennu-to-sample-its-regolith-as-seen-in-an-artist-s-conception_20261112_175013.jpg",
-      "category": "Missions",
-      "quality": 4,
-      "summary": "Asteroid Bennu samples reveal amino acid β-alanine, providing insights into the building blocks of life and the composition of early solar system materials."
+      "title": "Gemini Astronaut Photos Inspired Early Earth Observation Program",
+      "description": "Astronauts James A. Lovell Jr. and Edwin E. “Buzz” Aldrin Jr. orbited Earth from November 11 to 15, 1966, on Gemini XII, the final mission of NASA’s Gemini program. In addition to successfully completing rendezvous maneuvers and spacewalks, procedures vital to sending American astronauts to the Moon, the crew was also spurring the development of […]",
+      "url": "https://www.nasa.gov/image-article/gemini-astronaut-photos-inspired-early-earth-observation-program/",
+      "source": "NASA",
+      "date": "Fri, 13 Nov 2026 16:05:54 +0000",
+      "category": "NASA",
+      "quality": 3,
+      "summary": "Historic Gemini XII mission with astronauts Lovell and Aldrin in 1966 provided inspiring imagery that launched early Earth observation programs."
     }
   ]
 }
