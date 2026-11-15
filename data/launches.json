@@ -1,10 +1,10 @@
 {
-  "generated": "2026-11-15T09:15:08.002Z",
+  "generated": "2026-11-15T17:04:29.965Z",
   "launches": [
     {
       "id": "ef9850ad-1096-425b-9d27-f7bbd186e61a",
       "name": "Vulcan VC6L | Amazon Leo (LV-01)",
-      "net": "2026-11-15T17:11:30Z",
+      "net": "2026-11-15T17:11:40Z",
       "status": "Go",
       "provider": "United Launch Alliance",
       "rocket": "Vulcan VC6L",
