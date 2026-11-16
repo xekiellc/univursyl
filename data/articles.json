@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-15T22:41:39.974Z",
+  "generated": "2026-11-16T20:12:55.404Z",
   "count": 30,
   "articles": [
     {
@@ -10,17 +10,7 @@
       "date": "Sat, 14 Nov 2026 21:40:00 +0000",
       "category": "SpaceX",
       "quality": 5,
-      "summary": "SpaceX achieves a historic first by successfully catching Starship's second stage from orbit mid-air, demonstrating groundbreaking rocket recovery technology."
-    },
-    {
-      "title": "LOFAR Takes the Deepest Image of the Low-Frequency Radio Sky to Date",
-      "description": "Using the Low Frequency Array (LOFAR), an international team led by Leiden University has produced the sharpest and most sensitive radio image of the sky ever made at low radio frequencies.",
-      "url": "https://www.universetoday.com/articles/lofar-takes-the-deepest-image-of-the-low-frequency-radio-sky-to-date",
-      "source": "Universe Today",
-      "date": "Fri, 13 Nov 2026 21:30:58 +0000",
-      "category": "Astronomy",
-      "quality": 5,
-      "summary": "The Low Frequency Array (LOFAR) produces the deepest and sharpest image of the low-frequency radio sky ever captured by an international team."
+      "summary": "SpaceX achieves a historic first by catching Starship's second stage mid-air during orbital flight, demonstrating revolutionary reusability technology. This landmark achievement represents a transformative breakthrough in rocket recovery and space transportation."
     },
     {
       "title": "Dark matter–hunting satellite Euclid reveals record number of cosmic 'magnifying glasses'",
@@ -28,9 +18,9 @@
       "url": "https://phys.org/news/2026-11-dark-matterhunting-satellite-euclid-reveals.html",
       "source": "Space News - Space, Astronomy, Space Exploration",
       "date": "Sun, 15 Nov 2026 15:00:01 EST",
-      "category": "Cosmology",
+      "category": "Dark Matter",
       "quality": 5,
-      "summary": "ESA's Euclid satellite has discovered 15,000 new strong gravitational lenses—cosmic magnifying glasses that bend light from distant objects. This record collection enables unprecedented studies of the early universe and dark matter distribution."
+      "summary": "The Euclid satellite discovered 15,000 new strong gravitational lenses—cosmic magnifying glasses that help map dark matter and study distant galaxies."
     },
     {
       "title": "SpaceX's Starship returns from orbit and is captured by launch pad arms in a dramatic first",
@@ -40,17 +30,7 @@
       "date": "Sun, 15 Nov 2026 08:06:43 EST",
       "category": "SpaceX",
       "quality": 5,
-      "summary": "SpaceX's Starship completed a historic return from orbit, successfully captured mid-air by launch pad mechanical arms in a triumphant demonstration of reusable spacecraft technology. This landmark achievement represents a major milestone toward sustainable space travel."
-    },
-    {
-      "title": "NASA's Voyager 1 closes in on a light-day in interstellar space for a new distance record",
-      "description": "NASA's Voyager 1 is about to become humanity's first object to reach one light-day from Earth as it pushes ever deeper into interstellar space.",
-      "url": "https://phys.org/news/2026-11-nasa-voyager-day-interstellar-space.html",
-      "source": "Space News - Space, Astronomy, Space Exploration",
-      "date": "Sat, 14 Nov 2026 13:37:10 EST",
-      "category": "Missions",
-      "quality": 5,
-      "summary": "NASA's Voyager 1 is approaching one light-day distance from Earth, setting a new record as humanity's most distant spacecraft. This achievement celebrates decades of pioneering interstellar exploration and technological achievement."
+      "summary": "SpaceX's Starship successfully returned from orbit and was caught by launch pad mechanical arms in a historic first, marking a major milestone for reusable rocket technology."
     },
     {
       "title": "Euclid discovers ancient cosmic beacons from the dawn of time, shining like a trillion suns",
@@ -60,39 +40,80 @@
       "date": "Sat, 14 Nov 2026 20:52:47 EST",
       "category": "Cosmology",
       "quality": 5,
-      "summary": "ESA's Euclid space telescope has discovered 31 ancient quasars from the early universe, including two record-breaking objects shining with the brilliance of a trillion suns. This remarkable find reveals the universe's most luminous and distant cosmic beacons."
+      "summary": "ESA's Euclid telescope discovered 31 ancient quasars from the early universe, including record-breaking objects shining with the brightness of a trillion suns."
     },
     {
-      "title": " What's next for SpaceX's Starship after epic Flight 15 chopsticks catch? ",
-      "description": "SpaceX just made spaceflight history, catching the upper stage of its Starship megarocket when it returned to Earth. But Starship still has some pretty big boxes left to check.",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-spacexs-starship-after-epic-flight-15-chopsticks-catch",
+      "title": "NASA’s Perseverance confirms a key ingredient for life hidden in ancient Mars rocks",
+      "description": "NASA's Perseverance rover has confirmed complex organic carbon just beneath the surface of ancient Martian rocks, raising intriguing questions about the Red Planet's potential to have supported life. The remarkable preservation of these compounds, along with similar discoveries thousands of miles away, suggests the building blocks of life may once have been widespread across Mars.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261111005908.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Thu, 12 Nov 2026 06:37:06 EST",
+      "category": "NASA",
+      "quality": 5,
+      "summary": "NASA's Perseverance rover has confirmed complex organic carbon in ancient Martian rocks beneath the surface, a key ingredient for life. This discovery strengthens our understanding of Mars' potential to have supported life in its past."
+    },
+    {
+      "title": " Elon Musk says SpaceX’s Starship, already the largest rocket on Earth, will get even bigger with next-gen V4 model ",
+      "description": "Just a day after SpaceX caught the upper stage of its Starship megarocket back at the launch pad for the first time ever, Elon Musk told us that the spacecraft will get even bigger.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/elon-musk-says-spacexs-starship-already-the-largest-rocket-on-earth-will-get-even-bigger-with-next-gen-v4-model",
       "source": " Latest from Space.com ",
-      "date": "Sun, 15 Nov 2026 11:00:00 +0000",
+      "date": "Mon, 16 Nov 2026 20:04:22 +0000",
       "category": "SpaceX",
       "quality": 5,
-      "summary": "SpaceX achieved a historic milestone by successfully catching the upper stage of Starship during Flight 15, advancing reusable rocket technology."
+      "summary": "SpaceX plans to develop an even larger next-generation V4 model of Starship, building on the achievement of catching the upper stage at the launch pad. This advancement promises to expand humanity's capabilities for deep space exploration."
     },
     {
-      "title": "SpaceX catches Starship spacecraft with giant mechanical arms (VIDEO)",
-      "description": "SpaceX has successfully caught its Starship spacecraft returning from orbit using giant mechanical arms, marking a major milestone in reusable rocket technology",
-      "url": "https://rt-english.com/news/648846-spacex-spacecraft-chopsticks-catch/",
-      "source": "Rt-english.com",
-      "date": "2026-11-14T22:33:00Z",
-      "image": "https://mf.b37mrtl.ru/files/2026.11/article/6af8e17e20302754f3244312.jpg",
-      "category": "SpaceX",
+      "title": "NASA’s Voyager 1 Is About To Cross A Frontier No Human-Made Object Has Ever Reached",
+      "description": "NASA’s Voyager 1 is about to do something no human-made object has ever done: reach a point one full light-day from Earth. That means a radio signal traveling at the speed of light will need 24 hours just to cross the distance between Earth and the spacecraft…",
+      "url": "https://freerepublic.com/focus/f-chat/4403111/posts",
+      "source": "Freerepublic.com",
+      "date": "2026-11-15T14:20:22Z",
+      "image": null,
+      "category": "Missions",
       "quality": 5,
-      "summary": "SpaceX successfully caught its Starship spacecraft in midair using giant mechanical arms after returning from orbit, marking a major breakthrough in rocket reusability."
+      "summary": "NASA's Voyager 1 is about to reach a historic milestone by becoming the first human-made object to travel one full light-day from Earth, marking an unprecedented achievement in space exploration."
     },
     {
-      "title": "Elon Musk’s SpaceX’s Starship Flight 15 Makes Spectacular Landing ‘We Caught a Starship and Now Everything Changes’ (Video)",
-      "description": "SpaceX’s Starship Flight 15 (the 15th test flight) launched on Friday, November 13, 2026, from Starbase, Texas.\nThe post Elon Musk’s SpaceX’s Starship Flight 15 Makes Spectacular Landing ‘We Caught a Starship and Now Everything Changes’ (Video) appeared first…",
-      "url": "https://www.thegatewaypundit.com/2026/11/elon-musks-spacexs-starship-flight-15-makes-spectacular/",
-      "source": "Thegatewaypundit.com",
-      "date": "2026-11-14T22:40:07Z",
-      "image": "https://www.thegatewaypundit.com/wp-content/uploads/2026/11/screenshot-2026-11-14-at-4.39.23pm-1200x630.png",
+      "title": "How SpaceX Succeeded With Reusable Starship adn More SpaceX Starship 42 Catch Photos",
+      "description": "SpaceX’s core challenge has always been making orbital launch cheap, reliable, and routine through reusability—first with Falcon 9’s first stage, and now with fully reusable Starship. This has driven engine design, recovery systems, heat protection, regulator…",
+      "url": "https://www.nextbigfuture.com/2026/11/more-spacex-starship-42-catch-photos.html",
+      "source": "Next Big Future",
+      "date": "2026-11-15T07:33:50Z",
+      "image": null,
       "category": "SpaceX",
       "quality": 5,
-      "summary": "SpaceX's Starship Flight 15 achieves a spectacular landing with a successful rocket catch on November 13, 2026, demonstrating major advances in reusable spaceflight technology."
+      "summary": "SpaceX achieves a major breakthrough with successful Starship reusability and capture, demonstrating the feasibility of making orbital launch cheap, reliable, and routine."
+    },
+    {
+      "title": "SpaceX’s Starship makes historic return, caught by giant mechanical arms",
+      "description": "The successful spacecraft recovery marked a major milestone for Elon Musk’s ambitions to make space travel reusable and accelerate missions to the Moon and Mars",
+      "url": "https://www.thehindubusinessline.com/news/science/spacexs-starship-makes-historic-return-caught-by-giant-mechanical-arms/article71703056.ece",
+      "source": "BusinessLine",
+      "date": "2026-11-14T23:42:12Z",
+      "image": "https://bl-i.thgim.com/public/incoming/fxq08r/article71703763.ece/alternates/LANDSCAPE_1200/2026-11-14T212643Z_1486324575_RC2XNOAITEHX_RTRMADP_3_SPACE-SPACEX-STARSHIP.JPG",
+      "category": "SpaceX",
+      "quality": 5,
+      "summary": "SpaceX achieves a historic milestone by catching Starship in midair with giant mechanical arms, demonstrating revolutionary reusable spacecraft technology."
+    },
+    {
+      "title": "Sentinel-6B in Orbit Around Earth",
+      "description": "Description This artist’s concept shows the Sentinel-6B satellite, which will become the reference satellite for other missions studying sea surface height.",
+      "url": "https://science.nasa.gov/photojournal/sentinel-6b-in-orbit-around-earth/",
+      "source": "NASA",
+      "date": "Mon, 16 Nov 2026 18:52:32 +0000",
+      "category": "Missions",
+      "quality": 4,
+      "summary": "Sentinel-6B satellite achieves orbit to serve as a reference platform for monitoring Earth's oceans and climate. This mission advances our understanding of sea surface height and ocean dynamics."
+    },
+    {
+      "title": "APOD: 2026 November 16 – NGC 7129: Star Formation with Jets from Webb",
+      "description": "APOD Science APOD APOD: 2026 November 16 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 7129: […]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-november-16-ngc-7129-star-formation-with-jets-from-webb/",
+      "source": "NASA",
+      "date": "Mon, 16 Nov 2026 05:05:00 +0000",
+      "category": "Astrophysics",
+      "quality": 4,
+      "summary": "The James Webb Space Telescope reveals stunning details of star formation in NGC 7129, capturing powerful jets ejected from newborn stars. This imagery showcases the dynamic processes of stellar birth in vivid detail."
     },
     {
       "title": "Outbursts from a Massive Star",
@@ -102,37 +123,17 @@
       "date": "Fri, 13 Nov 2026 16:39:33 +0000",
       "category": "Astrophysics",
       "quality": 4,
-      "summary": "NASA's Chandra X-ray Observatory has identified the mechanism triggering repeated outbursts from a massive star, advancing our understanding of stellar phenomena."
+      "summary": "NASA's Chandra X-ray Observatory reveals the mechanism triggering repeated outbursts from a massive star. This discovery advances our understanding of stellar behavior and extreme astrophysical phenomena."
     },
     {
-      "title": "Gemini Astronaut Photos Inspired Early Earth Observation Program",
-      "description": "Astronauts James A. Lovell Jr. and Edwin E. “Buzz” Aldrin Jr. orbited Earth from November 11 to 15, 1966, on Gemini XII, the final mission of NASA’s Gemini program. In addition to successfully completing rendezvous maneuvers and spacewalks, procedures vital to sending American astronauts to the Moon, the crew was also spurring the development of […]",
-      "url": "https://www.nasa.gov/image-article/gemini-astronaut-photos-inspired-early-earth-observation-program/",
-      "source": "NASA",
-      "date": "Fri, 13 Nov 2026 16:05:54 +0000",
-      "category": "NASA",
-      "quality": 4,
-      "summary": "Historic Gemini XII mission photographs from astronauts Lovell and Aldrin inspired the development of early Earth observation programs from space."
-    },
-    {
-      "title": "NASA’s Hubble Offers Cosmic Sampler of Targets for Roman",
-      "description": "A gallery of gravitational lenses captured by NASA’s Hubble Space Telescope showcases the diversity of this cosmic phenomenon and lays the groundwork for follow-up observations by the Nancy Grace Roman Space Telescope.",
-      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-offers-cosmic-sampler-of-targets-for-roman/",
-      "source": "NASA",
-      "date": "Thu, 12 Nov 2026 13:18:40 +0000",
-      "category": "Cosmology",
-      "quality": 4,
-      "summary": "NASA's Hubble Space Telescope presents a gallery of gravitational lenses that will serve as targets for the upcoming Roman Space Telescope."
-    },
-    {
-      "title": "Navigating Lunar Orbit Using Nothing But Shadows And A Power Meter",
-      "description": "Humanity is quickly starting to saturate our ability to track all of the satellites we have in deep space. NASA’s Deep Space Network (DSN) has been the workhorse for tracking such things for decades, but is quickly being overwhelmed by the number of requests it receives. Which in turn makes it harder to track some of the missions that have been launched recently. A new paper, available in pre-print on arXiv, from Ian Down, James McElreath, and Manoranjan Majji, of Advanced Space, Space Exploration Engineering, and Texas A&M respectively, offer a no-cost solution to that tracking problem - use solar array data from a spacecraft’s eclipse to determine where it is.",
-      "url": "https://www.universetoday.com/articles/navigating-lunar-orbit-using-nothing-but-shadows-and-a-power-meter",
+      "title": "This Rare Binary Star Emits Radio Pulses Every Few Minutes. Will It Eventually Explode?",
+      "description": "Astronomers have found a Long Period Radio Transient about 5,000 light years away that's different from other LPTs. Other LPTs have a white dwarf and a red dwarf, but this one has a white dwarf and a main sequence star. The exact cause of the binary  pair's radio pulses isn't certain, but this work narrows it down. It also shows that these binaries could be common progenitors for Type Ia supernova explosions.",
+      "url": "https://www.universetoday.com/articles/this-rare-binary-star-emits-radio-pulses-every-few-minutes-will-it-eventually-explode",
       "source": "Universe Today",
-      "date": "Sun, 15 Nov 2026 13:22:00 +0000",
-      "category": "Missions",
+      "date": "Mon, 16 Nov 2026 19:30:47 +0000",
+      "category": "Astrophysics",
       "quality": 4,
-      "summary": "NASA's Deep Space Network develops innovative navigation methods using shadows and power meters for tracking spacecraft in lunar orbit."
+      "summary": "Astronomers discover a rare Long Period Radio Transient binary star system 5,000 light-years away with unique radio pulse emissions every few minutes. This unusual system expands our understanding of exotic stellar behaviors."
     },
     {
       "title": "Astrophysicists Cross Another Dark Matter Candidate Off Their List: Stupendously Large Black Holes",
@@ -142,57 +143,47 @@
       "date": "Fri, 13 Nov 2026 23:49:58 +0000",
       "category": "Dark Matter",
       "quality": 4,
-      "summary": "Astrophysicists eliminate stupendously large black holes as a dark matter candidate, narrowing the search for this cosmic mystery."
+      "summary": "Astrophysicists eliminate stupendously large black holes as a dark matter candidate through rigorous analysis. This systematic elimination process advances the search for dark matter's true nature."
     },
     {
-      "title": "Dense Galaxy Clusters Foster Mechanisms That Throttle Star Formation",
-      "description": "The Cosmic Noon was when the Universe's Stelliferous Era Began, and star formation was prodigious during that epoch. But since then, star formation has slowed to a relative crawl, despite the fact that we can watch them forming in regions throughout the Milky Way. What happened to the hydrogen gas that forms stars? New research found clues in a particulary dense galaxy cluster.",
-      "url": "https://www.universetoday.com/articles/dense-galaxy-clusters-foster-mechanisms-that-throttle-star-formation",
+      "title": "LOFAR Takes the Deepest Image of the Low-Frequency Radio Sky to Date",
+      "description": "Using the Low Frequency Array (LOFAR), an international team led by Leiden University has produced the sharpest and most sensitive radio image of the sky ever made at low radio frequencies.",
+      "url": "https://www.universetoday.com/articles/lofar-takes-the-deepest-image-of-the-low-frequency-radio-sky-to-date",
       "source": "Universe Today",
-      "date": "Fri, 13 Nov 2026 17:51:07 +0000",
-      "category": "Cosmology",
-      "quality": 4,
-      "summary": "Research reveals how dense galaxy clusters regulate star formation through various physical mechanisms during the Universe's peak stellar production era. This advances understanding of how galaxies evolve and regulate their star-making activity."
-    },
-    {
-      "title": "ALMA reveals three star-forming cores at different stages inside one gas clump",
-      "description": "Astronomers have revealed three dense cores at different evolutionary stages within the massive star-forming region G40.282−0.219, shedding light on the physical and chemical differences among cores within the same massive dense clump.",
-      "url": "https://phys.org/news/2026-11-alma-reveals-star-cores-stages.html",
-      "source": "Space News - Space, Astronomy, Space Exploration",
-      "date": "Sun, 15 Nov 2026 08:00:01 EST",
-      "category": "Astrophysics",
-      "quality": 4,
-      "summary": "ALMA observations reveal three dense stellar cores at different evolutionary stages within massive star-forming region G40. This detailed mapping illuminates how stars form within complex gas environments."
-    },
-    {
-      "title": "Is this iconic black hole image accurate? New study delivers an independent result",
-      "description": "On April 10, 2019, the Event Horizon Telescope (EHT) Collaboration revealed the first picture of a black hole. The object is at the center of a galaxy known as M87, about 55 million light-years away.",
-      "url": "https://phys.org/news/2026-11-iconic-black-hole-image-accurate.html",
-      "source": "Space News - Space, Astronomy, Space Exploration",
-      "date": "Sat, 14 Nov 2026 20:30:01 EST",
-      "category": "Black Holes",
-      "quality": 4,
-      "summary": "Independent verification of the 2019 Event Horizon Telescope black hole image using new methodology confirms the accuracy of humanity's first direct black hole photograph. This validates cutting-edge observational techniques and our understanding of black hole physics."
-    },
-    {
-      "title": "A dead star is flashing radio waves every 8 minutes, and its partner looks a lot like the sun",
-      "description": "Since 2022, astronomers have been puzzling over a new kind of cosmic object called long-period radio transients. These are objects that emit bright flashes of radio waves into space every few minutes to every few hours. Some have been traced back to binary systems consisting of a small, dim, cool star called a red dwarf in orbit with a stellar remnant called a white dwarf.",
-      "url": "https://phys.org/news/2026-11-dead-star-radio-minutes-partner.html",
-      "source": "Space News - Space, Astronomy, Space Exploration",
-      "date": "Sat, 14 Nov 2026 16:00:01 EST",
+      "date": "Fri, 13 Nov 2026 21:30:58 +0000",
       "category": "Astronomy",
       "quality": 4,
-      "summary": "Astronomers have identified a unique cosmic binary system featuring a dead star emitting radio pulses every 8 minutes alongside a sun-like companion. This discovery reveals a new class of celestial objects called long-period radio transients."
+      "summary": "LOFAR has produced the sharpest low-frequency radio sky image to date, advancing our ability to observe the universe at radio wavelengths and revealing celestial phenomena previously hidden from view."
     },
     {
-      "title": "A cosmic magnifying glass could reveal the same supernova two more times in roughly 70 years",
-      "description": "Thanks to the gravitational lensing caused by a massive galaxy cluster and high-resolution images from the James Webb Space Telescope (JWST), astronomers discovered an exploding star when the universe was 4.9 billion years old. The discovery paper, posted to the arXiv preprint server on Oct. 23, presents a prediction for when the rest of the distorted images of SN Ares will arrive.",
-      "url": "https://phys.org/news/2026-11-cosmic-magnifying-glass-reveal-supernova.html",
+      "title": "Dirty ice around young star Beta Pictoris suggests frequent collisions and sheds light on the system's formation",
+      "description": "In a recent study of infrared light collected by the James Webb Space Telescope (JWST), a group of astronomers detected ice for the first time around the young star Beta Pictoris. Researchers had expected ice around Beta Pictoris, but previous searches had not directly detected it. The study, published in Science, found that the ice is mostly noncrystalline and mixed with carbon dioxide. The team says these new details provide clues about the early formation of the Beta Pictoris system and collisions that may still be occurring.",
+      "url": "https://phys.org/news/2026-11-dirty-ice-young-star-beta.html",
       "source": "Space News - Space, Astronomy, Space Exploration",
-      "date": "Sat, 14 Nov 2026 13:20:01 EST",
+      "date": "Mon, 16 Nov 2026 12:30:02 EST",
+      "category": "Exoplanets",
+      "quality": 4,
+      "summary": "JWST observations of Beta Pictoris reveal dirty ice indicating frequent collisions in the young star system, providing insights into planetary formation processes."
+    },
+    {
+      "title": "Now fully online, the Simons Observatory will shape new studies of the Milky Way and the cosmos",
+      "description": "A new survey of the sky, from the largest structures in the universe to the dust and magnetic fields in our own Milky Way, is now fully underway. After two years of calibration, additional telescopes and a new solar array to provide energy security, the Simons Observatory (SO) in Chile's Atacama Desert is fully online and conducting science operations. Researchers at the Kavli Institute for Particle Astrophysics and Cosmology (KIPAC) at Stanford and SLAC National Accelerator Laboratory have had a hand in nearly every part of it.",
+      "url": "https://phys.org/news/2026-11-fully-online-simons-observatory-milky.html",
+      "source": "Space News - Space, Astronomy, Space Exploration",
+      "date": "Mon, 16 Nov 2026 10:20:05 EST",
       "category": "Cosmology",
       "quality": 4,
-      "summary": "High-resolution James Webb Space Telescope imagery reveals a gravitationally lensed supernova that could appear three times over the next 70 years due to cosmic magnification. This enables unprecedented long-term study of stellar explosions and cosmic geometry."
+      "summary": "The Simons Observatory now fully operational will conduct comprehensive sky surveys from cosmic structures to galactic dust and magnetic fields, advancing our understanding of the universe."
+    },
+    {
+      "title": "NASA smashed into an asteroid. Now Hera has revealed a strange new world",
+      "description": "A European spacecraft has revealed a mysterious, crater-covered side of the asteroid Didymos as it prepares to investigate the aftermath of NASA’s historic 2022 asteroid impact. The mission could uncover new clues about the collision and help turn asteroid deflection into a powerful defense against future threats to Earth.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261116023351.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Mon, 16 Nov 2026 08:40:11 EST",
+      "category": "Missions",
+      "quality": 4,
+      "summary": "ESA's Hera spacecraft revealed the mysterious crater-covered surface of asteroid Didymos following NASA's impact mission, advancing planetary defense knowledge."
     },
     {
       "title": "Uranus and Neptune’s bizarre magnetic fields may finally be explained",
@@ -202,7 +193,17 @@
       "date": "Sun, 15 Nov 2026 08:43:22 EST",
       "category": "Solar System",
       "quality": 4,
-      "summary": "New research offers compelling explanations for the strangely tilted and unusual magnetic fields of Uranus and Neptune. This breakthrough resolves a decades-old puzzle from Voyager 2 observations and advances planetary science."
+      "summary": "New research finally explains the mysterious tilted magnetic fields of Uranus and Neptune, solving a puzzle that has intrigued scientists since the Voyager 2 mission."
+    },
+    {
+      "title": "Astronomers discover a dead star spinning every 8 minutes and sending mysterious radio pulses",
+      "description": "Scientists have discovered a strange stellar pair more than 5,000 light-years away, where a dead star spinning every eight minutes produces mysterious radio pulses while orbiting a Sun-like star. The breakthrough also revealed massive magnetic storms on the companion star, offering fresh clues to one of astronomy's emerging mysteries.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261114202136.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Sun, 15 Nov 2026 08:04:09 EST",
+      "category": "Astrophysics",
+      "quality": 4,
+      "summary": "Astronomers discovered a rapidly spinning dead star completing rotations every 8 minutes and emitting mysterious radio pulses, revealing exotic stellar behavior."
     },
     {
       "title": "A giant icy world hiding beyond Pluto could be our sixth dwarf planet",
@@ -212,37 +213,37 @@
       "date": "Sat, 14 Nov 2026 06:58:42 EST",
       "category": "Solar System",
       "quality": 4,
-      "summary": "Astronomers have identified a potentially large new dwarf planet beyond Pluto in the distant outer solar system. This discovery expands our understanding of the solar system's remote regions and population of icy worlds."
+      "summary": "Astronomers discovered a potentially massive new dwarf planet beyond Pluto, potentially making it our sixth dwarf planet and expanding the known solar system."
     },
     {
-      "title": "NASA’s Perseverance confirms a key ingredient for life hidden in ancient Mars rocks",
-      "description": "NASA's Perseverance rover has confirmed complex organic carbon just beneath the surface of ancient Martian rocks, raising intriguing questions about the Red Planet's potential to have supported life. The remarkable preservation of these compounds, along with similar discoveries thousands of miles away, suggests the building blocks of life may once have been widespread across Mars.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261111005908.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Thu, 12 Nov 2026 06:37:06 EST",
-      "category": "NASA",
+      "title": " What exactly is a light-day? Here's what Voyager 1's latest milestone means for the interstellar probe ",
+      "description": "Voyager 1 is approaching a distance of one light-day from Earth, a milestone that highlights the enormous distances involved in deep-space exploration.",
+      "url": "https://www.space.com/space-exploration/voyager/what-exactly-is-a-light-day-heres-what-voyager-1s-latest-milestone-means-for-the-interstellar-probe",
+      "source": " Latest from Space.com ",
+      "date": "Mon, 16 Nov 2026 19:00:00 +0000",
+      "category": "Missions",
       "quality": 4,
-      "summary": "NASA's Perseverance rover has confirmed complex organic carbon in ancient Martian rocks beneath the surface. This discovery strengthens evidence that Mars once hosted conditions potentially suitable for life."
+      "summary": "Voyager 1 approaches the milestone of one light-day distance from Earth, demonstrating the remarkable journey of this interstellar probe. The achievement illustrates humanity's farthest-reaching technological accomplishment and the vast scales of space."
     },
     {
-      "title": "Dark energy may have flipped from negative to positive 9.5 billion years ago",
-      "description": "A mysterious force driving the expansion of the Universe may have undergone a dramatic reversal billions of years ago. Scientists exploring an overlooked branch of an alternative gravity theory discovered that dark energy could have switched from negative to positive roughly 9.5 billion years ago, potentially changing how we understand cosmic history.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261111005901.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Fri, 13 Nov 2026 06:08:34 EST",
-      "category": "Dark Matter",
+      "title": " Euclid space telescope discovers its 1st comet | Space photo of the day for Nov. 16, 2026 ",
+      "description": "The new observatory managed to catch this comet whirling between the orbits of Jupiter and Saturn.",
+      "url": "https://www.space.com/astronomy/comets/euclid-discovers-its-1st-comet-space-photo-of-the-day-for-nov-16-2026",
+      "source": " Latest from Space.com ",
+      "date": "Mon, 16 Nov 2026 15:00:00 +0000",
+      "category": "Missions",
       "quality": 4,
-      "summary": "Dark energy, the mysterious force driving cosmic expansion, may have reversed from negative to positive approximately 9.5 billion years ago, offering new insights into the universe's evolution."
+      "summary": "The Euclid space telescope has discovered its first comet orbiting between Jupiter and Saturn, demonstrating the observatory's capabilities for celestial detection. This discovery showcases the power of advanced space-based instruments."
     },
     {
-      "title": "Earth's fiery birth may have created hundreds of oceans' worth of water",
-      "description": "Earth's water may have been born in the planet's fiery atmosphere rather than delivered by icy comets or asteroids. Scientists discovered that rocky pebbles reacting with hydrogen under extreme heat can produce water in minutes, potentially generating hundreds of oceans' worth during Earth's formation. The findings suggest that water may be a natural part of how rocky planets form, rather than something that must arrive from space.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261110042549.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Thu, 12 Nov 2026 03:38:42 EST",
-      "category": "Solar System",
+      "title": " Dream Chaser space plane gets landing approval for debut mission in 2027 ",
+      "description": "Sierra Space's Dream Chaser is aiming for its first spaceflight after more than 20 years of development, and the space plane now has FAA approval to come home.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/dream-chaser-space-plane-gets-landing-approval-for-debut-mission-in-2027",
+      "source": " Latest from Space.com ",
+      "date": "Mon, 16 Nov 2026 14:00:00 +0000",
+      "category": "SpaceX",
       "quality": 4,
-      "summary": "New research suggests Earth's water originated from chemical reactions in the planet's early atmosphere rather than being delivered by extraterrestrial bodies."
+      "summary": "Sierra Space's Dream Chaser space plane has received landing approval for its debut mission in 2027 after over two decades of development. This milestone represents progress toward reusable spacecraft technology for future space missions."
     },
     {
       "title": "Scientists discover mysterious radio signals coming every eight minutes from deep space",
@@ -251,9 +252,20 @@
       "source": "Swns.live",
       "date": "2026-11-12T17:03:24Z",
       "image": "https://nypost.com/wp-content/uploads/sites/2/2026/11/148482150.jpg?quality=75&strip=all&w=1200",
-      "category": "Astronomy",
+      "category": "Astrophysics",
       "quality": 4,
-      "summary": "Astronomers have identified the source of mysterious radio signals repeating every eight minutes from deep space 5,000 light-years away, linked to an unusual celestial pair."
+      "summary": "Astronomers have discovered mysterious radio signals emanating every eight minutes from deep space, linked to an unusual celestial pairing 5,000 light-years away. This discovery expands our understanding of exotic cosmic phenomena."
+    },
+    {
+      "title": "Astronomers Solve Mystery of Disappearing Exoplanet TOI-2535 b",
+      "description": "Astronomers have solved the mystery of an exoplanet that disappeared from observations after seven years of monitoring, according to a study published Monday in the Astrophysical Journal Letters. The planet, designated TOI-2535 b, is located about 1,000 light…",
+      "url": "https://www.naturalnews.com/2026-11-12-astronomers-solve-mystery-disappearing-exoplanet-toi-2535-b.html",
+      "source": "Naturalnews.com",
+      "date": "2026-11-12T06:00:00Z",
+      "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/11/toi-2535-b-exoplanet-tess-6518-7005c3bd-original.jpg",
+      "category": "Exoplanets",
+      "quality": 4,
+      "summary": "Astronomers have solved the mystery of exoplanet TOI-2535 b, which disappeared from observations after seven years of monitoring. This breakthrough demonstrates progress in understanding distant planetary systems."
     },
     {
       "title": "NASA opens applications for astronauts who will live on the Moon",
@@ -264,18 +276,28 @@
       "image": "https://www.unexplained-mysteries.com/images/news_large_retina/news-hq-moon-base-1.jpg",
       "category": "NASA",
       "quality": 4,
-      "summary": "NASA is now accepting applications for astronauts who will live and work on the Moon, opening an exciting career opportunity for future space explorers."
+      "summary": "NASA opens astronaut applications for lunar missions, inviting qualified candidates to live and work on the Moon as part of future exploration efforts."
     },
     {
-      "title": "Aucune sonde n’a jamais été aussi loin dans le cosmos : Voyager 1 arrive à un jour lumière de la Terre, et la NASA lance un jeu",
-      "description": "La sonde Voyager 1 sera à un jour-lumière de la Terre le mercredi 18 novembre 2026, soit 25,9 milliards de kilomètres. La veille au soir, la NASA propose à tout le monde de lui faire signe en morse avec son smartphone.",
-      "url": "https://www.numerama.com/sciences/2374607-aucune-sonde-na-jamais-ete-aussi-loin-dans-le-cosmos-voyager-1-arrive-a-un-jour-lumiere-de-la-terre-et-la-nasa-lance-un-jeu.html",
-      "source": "Numerama",
-      "date": "2026-11-14T10:11:21Z",
-      "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/11/voyager-1.jpg?resize=1600,900&key=2c425d30",
-      "category": "Missions",
+      "title": "La Nasa recrute de futurs astronautes pour habiter sur la Lune",
+      "description": "L'agence spatiale américaine ouvre ses inscriptions pour sélectionner sa 25e promotion d'explorateurs jusqu'au 3 décembre. Les candidats retenus rejoindront le programme Artemis afin de s'entraîner pour de longs séjours lunaires et préparer l'installation d'u…",
+      "url": "https://www.generation-nt.com/actualites/lune-nasa-recrutement-astronautes-2084476",
+      "source": "Génération NT",
+      "date": "2026-11-15T13:10:01Z",
+      "image": "https://img.generation-nt.com/illustration-ville-lune_04B002A301729989.webp",
+      "category": "NASA",
       "quality": 4,
-      "summary": "NASA's Voyager 1 probe reaches a light-day distance from Earth (25.9 billion kilometers) on November 18, 2026, marking an extraordinary achievement in deep space exploration."
+      "summary": "NASA is recruiting the next generation of astronauts for its lunar habitat program, with applications open through December 3rd for future Moon explorers."
+    },
+    {
+      "title": "Gemini Astronaut Photos Inspired Early Earth Observation Program",
+      "description": "Astronauts James A. Lovell Jr. and Edwin E. “Buzz” Aldrin Jr. orbited Earth from November 11 to 15, 1966, on Gemini XII, the final mission of NASA’s Gemini program. In addition to successfully completing rendezvous maneuvers and spacewalks, procedures vital to sending American astronauts to the Moon, the crew was also spurring the development of […]",
+      "url": "https://www.nasa.gov/image-article/gemini-astronaut-photos-inspired-early-earth-observation-program/",
+      "source": "NASA",
+      "date": "Fri, 13 Nov 2026 16:05:54 +0000",
+      "category": "NASA",
+      "quality": 3,
+      "summary": "Historic photographs from Gemini XII astronauts Lovell and Aldrin inspired the development of early Earth observation programs. Their pioneering work from orbit demonstrated the value of human spaceflight for scientific discovery."
     },
     {
       "title": "APOD: 2026 November 13 – NGC 206 and the Star Clouds of Andromeda",
@@ -285,27 +307,7 @@
       "date": "Fri, 13 Nov 2026 05:05:00 +0000",
       "category": "Astronomy",
       "quality": 3,
-      "summary": "The Astronomy Picture of the Day features NGC 206 and the stunning star clouds of the Andromeda galaxy."
-    },
-    {
-      "title": "I Am Artemis Katie Spicer",
-      "description": "For Katie Spicer, embracing opportunity and challenge has led to giant leaps during her time at NASA. Now as the NASA lander integration lead for Blue Origin’s Blue Moon Mark 2 lander, one of the commercially provided human landing systems for NASA’s Artemis program, Spicer will have her handprint on history. Spicer works in the […]",
-      "url": "https://www.nasa.gov/missions/artemis/i-am-artemis-katie-spicer/",
-      "source": "NASA",
-      "date": "Thu, 12 Nov 2026 20:10:02 +0000",
-      "category": "NASA",
-      "quality": 3,
-      "summary": "Katie Spicer's career at NASA showcases how embracing challenges leads to remarkable achievements in space exploration leadership."
-    },
-    {
-      "title": "The First Foreign Astronaut Will Visit China's Tiangong Space Station in Two Weeks",
-      "description": "The China Manned Space Agency (CMSA) will be taking a Pakistani astronaut to Tiangong as part of the Shenzou 24 mission, marking the first time a foreign astronaut has been to the station.",
-      "url": "https://www.universetoday.com/articles/the-first-foreign-astronaut-will-visit-chinas-tiangong-space-station-in-two-weeks",
-      "source": "Universe Today",
-      "date": "Sat, 14 Nov 2026 22:07:56 +0000",
-      "category": "Missions",
-      "quality": 3,
-      "summary": "A Pakistani astronaut will visit China's Tiangong Space Station aboard Shenzhou 24, marking an important milestone in international space cooperation."
+      "summary": "APOD features the magnificent star clouds of Andromeda galaxy, showcasing NGC 206's stellar populations through breathtaking imagery. This view reveals the grandeur of our neighboring galaxy's stellar nurseries."
     }
   ]
 }
