@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-19T03:15:11.499Z",
+  "generated": "2026-11-19T15:44:57.274Z",
   "launches": [
     {
       "id": "e0a11eb1-0bda-4872-b36b-140247fd5c60",
@@ -17,7 +17,7 @@
     {
       "id": "76617033-4dc0-4448-b50c-e5b0d5a18539",
       "name": "Falcon 9 Block 5 | USSF-317",
-      "net": "2026-11-20T02:46:00Z",
+      "net": "2026-11-20T04:32:55Z",
       "status": "Go",
       "provider": "SpaceX",
       "rocket": "Falcon 9",
