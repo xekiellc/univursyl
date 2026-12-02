@@ -1,313 +1,276 @@
 {
-  "generated": "2026-11-19T15:35:12.507Z",
-  "count": 30,
+  "generated": "2026-12-02T18:47:24.460Z",
+  "count": 27,
   "articles": [
     {
-      "title": "NASA’s Voyager 1 Makes History Reaching One Light-Day From Earth",
-      "description": "NASA’s Voyager 1 probe, humanity’s farthest-flying spacecraft, has reached one light-day from Earth, after more than 49 years of constant travel. A light-day is the distance light travels in 24 hours, equaling about 16.1 billion miles (25.9 billion kilometers). The spacecraft achieved the milestone at 2:16 a.m. PST (5:16 a.m. EST) Nov. 18. Voyager team […]",
-      "url": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/",
-      "source": "NASA",
-      "date": "Thu, 19 Nov 2026 14:31:15 +0000",
+      "title": "NASA's DART Mission Created a Huge Crater on the Asteroid Dimorphos",
+      "description": "After NASA launched its DART mission to slam into the asteroid Dimorphos, the ESA launched its complementary Hera mission. Hera has now reached Dimorphos and its larger binary partner Didymos, and has returned its first images. The images show that DART flatttened one side of Dimorphos, left a stadium-sized crater, and may have launched hundreds of boulders into orbit.",
+      "url": "https://www.universetoday.com/articles/nasas-dart-mission-created-a-huge-crater-on-the-asteroid-dimorphos",
+      "source": "Universe Today",
+      "date": "Wed, 02 Dec 2026 17:56:17 +0000",
       "category": "Missions",
       "quality": 5,
-      "summary": "NASA's Voyager 1 probe has reached one light-day from Earth after 49+ years, marking a historic milestone as humanity's most distant spacecraft."
+      "summary": "NASA's groundbreaking DART mission successfully impacted asteroid Dimorphos, creating a massive crater and demonstrating planetary defense capabilities."
     },
     {
-      "title": "Fermi’s 14-Year All-Sky Map Bridges Astronomy’s Elusive \"MeV Gap\"",
-      "description": "Gamma rays, the most high-energy type of electromagnetic radiation in the universe, have always had a blind spot. We’ve always had trouble measuring them in the “mega-electron volt” (MeV) energy range, which astronomers have taken to calling the “MeV gap”. But a new paper from an international group of scientists working with the Fermi Large Area Telescope (LAT) Collaboration recently published a paper in The Astrophysical Journal Supplement Series that takes a stab at closing that gap by identifying 450 cosmic sources in the 20-200 MeV range, providing the clearest view of low-energy gamma rays ever.",
-      "url": "https://www.universetoday.com/articles/fermis-14-year-all-sky-map-bridges-astronomys-elusive-mev-gap",
-      "source": "Universe Today",
-      "date": "Wed, 18 Nov 2026 17:23:14 +0000",
-      "category": "Astrophysics",
+      "title": "Astronomers unveil the most precise 3D map of the Milky Way ever compiled",
+      "description": "Our galaxy, the Milky Way, home to more than 100 billion stars and a trillion planets, emerged from the hot Big Bang more than 13 billion years ago. How that happened is one of the big questions in modern astrophysics.",
+      "url": "https://phys.org/news/2026-12-astronomers-unveil-precise-3d-milky.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Wed, 02 Dec 2026 13:20:04 EST",
+      "category": "Astronomy",
       "quality": 5,
-      "summary": "Fermi's 14-year all-sky map has bridged astronomy's long-standing \"MeV Gap\" in gamma-ray observation, revealing high-energy phenomena previously invisible to astronomers."
+      "summary": "Astronomers have created the most precise 3D map of the Milky Way ever compiled, revealing unprecedented detail about our galaxy's structure and composition. This landmark achievement opens new avenues for understanding galactic formation and evolution."
     },
     {
-      "title": "NASA's Voyager 1 phones home from an awe-inspiring 1 light-day away",
-      "description": "NASA's Voyager 1 has phoned home from one light-day away, humanity's first emissary to cross this monumental threshold way out in interstellar space.",
-      "url": "https://phys.org/news/2026-11-nasa-voyager-home-awe-day.html",
-      "source": "Space News - Space, Astronomy, Space Exploration",
-      "date": "Thu, 19 Nov 2026 10:02:11 EST",
+      "title": "DART shaved 33 minutes off Dimorphos&#039;s orbit. Now Hera shows the crater",
+      "description": "A clearly visible crater, approximately the size of the hemisphere impacted by DART. The photographs, captured by the European Hera spacecraft and unveiled for the first time in Berlin by ESA, the European Space Agency, show what happened to the asteroid Dimorphos after its 2022 impact with NASA&#039;s DART spacecraft, which was sent to deflect the asteroid&#039;s trajectory.",
+      "url": "https://phys.org/news/2026-12-dart-minutes-dimorphos-orbit-hera.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Wed, 02 Dec 2026 13:20:02 EST",
+      "category": "Missions",
+      "quality": 5,
+      "summary": "The Hera mission has captured images of the crater created by DART's successful planetary defense test, confirming the impact altered Dimorphos's orbit by 33 minutes. This validates humanity's first demonstration of kinetic impact asteroid deflection."
+    },
+    {
+      "title": "Gaia catalog adds stars, exoplanets and black holes",
+      "description": "Launched in 2013 by the European Space Agency (ESA), the Gaia space telescope has observed more than 2 billion sources of light to create a three-dimensional map of the Milky Way. The data collected are processed, analyzed and classified by the mission&#039;s six research centers, including the University of Geneva (UNIGE). The consortium is publishing its fourth data release today, providing an unprecedented wealth of information about our galaxy. Available online, this vast dataset will pave the way for numerous scientific discoveries.",
+      "url": "https://phys.org/news/2026-12-gaia-stars-exoplanets-black-holes.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Wed, 02 Dec 2026 11:20:01 EST",
       "category": "NASA",
       "quality": 5,
-      "summary": "NASA's Voyager 1 has achieved a historic milestone by transmitting data from one light-day away, marking humanity's most distant active spacecraft reaching unprecedented interstellar distances."
+      "summary": "The Gaia catalog has expanded to include observations of over 2 billion celestial sources including stars, exoplanets, and black holes. This comprehensive dataset represents an extraordinary achievement in mapping the cosmos."
     },
     {
-      "title": "Webb confirms first-of-its-kind merger of a supergiant and smaller sun-like star",
-      "description": "Researchers recently identified a first of its kind: A star slightly less massive than the sun spiraled into and merged with a puffy supergiant star on the outskirts of our neighboring Andromeda galaxy. They nicknamed the newly single, potentially \"rejuvenated\" star Bao. Their discovery was then bolstered by quick-turn observations from NASA's James Webb Space Telescope that were carefully cross-referenced with extensive data from telescopes in space and on the ground.",
-      "url": "https://phys.org/news/2026-11-webb-kind-merger-supergiant-smaller.html",
-      "source": "Space News - Space, Astronomy, Space Exploration",
-      "date": "Wed, 18 Nov 2026 18:20:05 EST",
-      "category": "Astrophysics",
-      "quality": 5,
-      "summary": "Webb has confirmed the first-ever observed merger of a supergiant star with a smaller sun-like star, providing unprecedented insights into stellar collision dynamics."
-    },
-    {
-      "title": "A mysterious twist in the universe’s oldest light could reveal new physics",
-      "description": "Scientists have spotted hints of a mysterious rotation in the universe’s oldest light that could reveal new physics and shed light on dark matter and dark energy. A new technique developed at UC San Diego could help rule out misleading telescope errors, bringing researchers closer to determining whether the strange signal is real.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261116023348.htm",
+      "title": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
+      "description": "NASA’s Europa Clipper is preparing for a high-speed flyby of Earth that will slingshot it toward Jupiter and one of the solar system’s most promising potentially habitable moons. The maneuver will conserve fuel while giving scientists a rare opportunity to test and calibrate all nine of the spacecraft’s scientific instruments.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
       "source": "Space & Time News -- ScienceDaily",
-      "date": "Tue, 17 Nov 2026 07:14:04 EST",
+      "date": "Wed, 02 Dec 2026 07:40:02 EST",
+      "category": "Missions",
+      "quality": 5,
+      "summary": "NASA's Europa Clipper is executing an Earth flyby maneuver to accelerate toward Jupiter and its intriguing moon Europa. This ambitious mission will search for signs of habitability in Europa's subsurface ocean."
+    },
+    {
+      "title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
+      "description": "Astronomers have discovered an extraordinarily primitive galaxy from 13 billion years ago that may carry the chemical fingerprints of the universe’s first stars. The discovery could solve a decades-old mystery surrounding ancient galaxies near the Milky Way and reveal how the building blocks of life first spread across the cosmos.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Fri, 27 Nov 2026 20:30:16 EST",
       "category": "Cosmology",
       "quality": 5,
-      "summary": "Scientists have detected hints of mysterious rotation patterns in the cosmic microwave background that could reveal new physics beyond current theoretical models."
+      "summary": "The James Webb Space Telescope has discovered an extraordinarily pristine galaxy from 13 billion years ago with primitive chemical composition. This remarkable find provides unprecedented insights into the early universe's chemical evolution."
     },
     {
-      "title": " Astronomers witness a star eating its companion in 1st-of-its-kind observation ",
-      "description": "Astronomers may have, for the first time ever, directly witnessed a star engulfing its stellar companion.",
-      "url": "https://www.space.com/astronomy/stars/astronomers-witness-a-star-eating-its-companion-in-1st-of-its-kind-observation",
-      "source": " Latest from Space.com ",
-      "date": "Wed, 18 Nov 2026 22:00:00 +0000",
-      "category": "Astrophysics",
+      "title": "Here's what 2.8 billion stars look like: Inside Gaia spacecraft's massive new map of the universe (video)",
+      "description": "The latest data release from the now-retired spacecraft Gaia contains billions of stars, thousands of exoplanets, a \"desert\" of failed stars, and a multitude of dormant black holes.",
+      "url": "https://www.space.com/astronomy/heres-what-2-8-billion-stars-look-like-inside-gaia-spacecrafts-massive-new-map-of-the-universe-video",
+      "source": "Latest from Space.com",
+      "date": "Wed, 02 Dec 2026 16:14:31 +0000",
+      "category": "Astronomy",
       "quality": 5,
-      "summary": "Astronomers have directly witnessed for the first time a star engulfing its stellar companion, providing unprecedented observational evidence of stellar cannibalism."
+      "summary": "The European Space Agency's retired Gaia spacecraft has released its largest data catalog containing information on 2.8 billion stars and thousands of exoplanets, revolutionizing our cosmic census."
     },
     {
-      "title": "NASA’s Voyager 1 has reached 1 light-day from Earth, the first human-made object in space to reach that distance",
-      "description": "The probe has explored both the solar system and the interstellar medium beyond during its decades-long journey.",
-      "url": "https://theconversation.com/nasas-voyager-1-has-reached-1-light-day-from-earth-the-first-human-made-object-in-space-to-reach-that-distance-296026",
-      "source": "The Conversation Africa",
-      "date": "2026-11-18T13:34:06Z",
-      "image": "https://images.theconversation.com/files/771960/original/file-20261113-64-6jzzje.jpg?ixlib=rb-4.1.1&rect=0%2C691%2C4704%2C2352&q=45&auto=format&w=1356&h=668&fit=crop",
-      "category": "NASA",
-      "quality": 5,
-      "summary": "NASA's Voyager 1 has become the first human-made object to reach one light-day from Earth after decades of exploration through the solar system and interstellar space."
-    },
-    {
-      "title": "NASA Conducts Latest RS-25 Engine Test in Support of Future Artemis Missions",
-      "description": "NASA tested RS-25 engine No. 10001 on Nov. 18 on the Fred Haise Test Stand at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. Test teams fired the developmental engine for the planned duration of three minutes and 20 seconds (200 seconds). While this developmental engine will not be used in flight, the hot […]",
-      "url": "https://www.nasa.gov/image-article/latest-rs-25-engine-test-in-support-of-future-artemis-missions/",
-      "source": "NASA",
-      "date": "Thu, 19 Nov 2026 14:44:39 +0000",
-      "category": "NASA",
-      "quality": 4,
-      "summary": "NASA successfully tested the RS-25 engine to support future Artemis lunar missions, advancing the technology needed for human exploration of the Moon."
-    },
-    {
-      "title": "NASA Announces Mid-Power Electric Rocket Challenge for US Companies",
-      "description": "NASA launched a new competition inviting U.S. companies to produce prototypes of mid-power Hall effect thrusters – a type of electric propulsion system considered crucial for future space operations and exploration. Hall effect thrusters use an electric field to accelerate a propellant gas, producing efficient thrust for long-duration missions. Used for propelling satellites and deep […]",
-      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-announces-mid-power-electric-rocket-challenge-for-us-companies/",
-      "source": "NASA",
-      "date": "Wed, 18 Nov 2026 18:12:32 +0000",
-      "category": "NASA",
-      "quality": 4,
-      "summary": "NASA launches a competition for U.S. companies to develop mid-power Hall effect thrusters, advancing next-generation electric propulsion technology."
-    },
-    {
-      "title": "ESA's Hera Probe Uses \"Superhuman\" Vision to Inspect NASA's Asteroid Crash Site",
-      "description": "Around four years ago, humanity intentionally hit an asteroid. The Double Asteroid Redirection Test (DART) was by pretty much all measures a resounding success when it struck the asteroid moonlet Dimorphos going more than 22,000 kilometers per hour. However, we still don’t know just how much of a success it actually was - DART was a one-way mission with no real way to track the results of the impact close up. Enter Hera, the European Space Agency (ESA) mission that recently arrived in the binary asteroid system. Now, in a press release, ESA has provided some of the best pictures of the binary system since that fateful day four years ago.",
-      "url": "https://www.universetoday.com/articles/esas-hera-probe-uses-superhuman-vision-to-inspect-nasas-asteroid-crash-site",
+      "title": "Designing the \"Eyes\" of NASA’s Next Great Space Telescope",
+      "description": "The upcoming Habitable Worlds Observatory (HWO) telescope has a lot on its plate. In addition to searching for signs of life on Earth-sized planets around nearby stars, it also needs to explore everything from the earliest galaxies to the ocean moons in our own solar system. To do all of that, it will need some great instrumentation, and its main instrument, known as the High Resolution Imager (HRI), was recently described in a design study posted in preprint form on arXiv by Vincent Van Eylen at University College London and Richard Massey of Durham University and their team of astronomers and engineers.",
+      "url": "https://www.universetoday.com/articles/designing-the-eyes-of-nasas-next-great-space-telescope",
       "source": "Universe Today",
-      "date": "Thu, 19 Nov 2026 14:50:33 +0000",
-      "category": "Missions",
+      "date": "Wed, 02 Dec 2026 17:55:33 +0000",
+      "category": "Futurism",
       "quality": 4,
-      "summary": "ESA's Hera probe uses advanced imaging to inspect the impact site from NASA's DART asteroid mission, validating planetary defense technology."
+      "summary": "Engineers design advanced optical systems for NASA's upcoming Habitable Worlds Observatory, a next-generation space telescope aimed at discovering potentially habitable exoplanets."
     },
     {
-      "title": "Euclid's Hunt for Strong Gravitational Lenses is Off to a Strong Start",
-      "description": "Euclid was launched to build a 3D map of the sky to probe cosmic structure and the Universe's expansion. Part of its job is to hunt for strong gravitational lenses, important probes of dark matter. So far it's off to a great start. It found 15,000 strong gravitational lens candidates in its first data relase.",
-      "url": "https://www.universetoday.com/articles/euclids-hunt-for-strong-gravitational-lenses-is-off-to-a-strong-start",
+      "title": "A 30-Year Movie of Tycho's Supernova's Expanding Blast Wave",
+      "description": "Tycho Brahe was an astronomer from before the invention of the telescope, known for his strong observational skills. He observed a supernova explosion in 1572 and now it's named after him. Tycho's supernova remnant is only several thousand light years away and has been extensively observed as its shock wave travels outward. Now there's a new movie of the SNR's expansion based on 30 years of observations from Chandra and other observatories.",
+      "url": "https://www.universetoday.com/articles/a-30-year-movie-of-tychos-supernovas-expanding-blast-wave",
       "source": "Universe Today",
-      "date": "Thu, 19 Nov 2026 14:49:01 +0000",
-      "category": "Cosmology",
-      "quality": 4,
-      "summary": "ESA's Euclid space telescope successfully identifies strong gravitational lenses to map cosmic structure and understand the Universe's expansion."
-    },
-    {
-      "title": "Reconstructing Cosmic History and Earth's Evolution From Cosmic Explosions",
-      "description": "53Mn), can only be synthesized in supernova explosions. Credit: NASA\" width=\"1280\" height=\"720\" />\nThe European Research Council (ERC) announced the winners of its latest Advanced Grant competition. Among the awardees is Prof. Anton Wallner from the Helmholtz-Zentrum Dresden-Rossendorf (HZDR), whose project SUPREME attempts to reconstruct the history of nearby cosmic explosions over the past 500 million years and shed light on how nature creates its heaviest elements.",
-      "url": "https://www.universetoday.com/articles/reconstructing-cosmic-history-and-earths-evolution-from-cosmic-explosions",
-      "source": "Universe Today",
-      "date": "Wed, 18 Nov 2026 21:07:58 +0000",
+      "date": "Tue, 01 Dec 2026 18:07:40 +0000",
       "category": "Astrophysics",
       "quality": 4,
-      "summary": "Scientists reconstruct cosmic history and Earth's evolution by studying isotopes created in supernova explosions, revealing the origins of heavy elements."
+      "summary": "A three-decade observational record reveals the expanding blast wave of Tycho's supernova, offering insights into stellar explosions and cosmic history."
     },
     {
-      "title": "The Simons Observatory is Online and Surveying the Cosmic Microwave Background",
-      "description": "The Simons Observatory is online and surveying the Cosmic Microwave Background (CMB) in greater detail than ever before. It's looking for tiny fluctuations in the CMB caused by primordial gravitational waves. These waves, if detected, would be as close to slam-dunk evidence for the Big Bang that we can expect to find.",
-      "url": "https://www.universetoday.com/articles/the-simons-observatory-is-online-and-surveying-the-cosmic-microwave-background",
+      "title": "Exoplanet Hazes May Fuel Prebiotic Chemistry",
+      "description": "Insights into exoplanet habitability has grown substantially since the first exoplanet was confirmed in 1995. While the longstanding notion was habitable exoplanets are Earth-sized and orbit in the habitable zone of their stars like Earth, planets and moons in our solar system combined with the thousands of confirmed exoplanets, have challenged that notion. This includes an exoplanet’s atmosphere, as observational enhancements have enables scientists to learn about atmospheric composition and its habitability potential. But how can an exoplanet atmospheric haze influence its habitability?",
+      "url": "https://www.universetoday.com/articles/exoplanet-hazes-may-fuel-prebiotic-chemistry",
       "source": "Universe Today",
-      "date": "Wed, 18 Nov 2026 20:05:05 +0000",
-      "category": "Cosmology",
-      "quality": 4,
-      "summary": "The Simons Observatory begins detailed cosmic microwave background surveys, providing unprecedented insights into the early Universe's structure."
-    },
-    {
-      "title": "Astronomers discover remarkable triple-star system just 28 light-years from Earth",
-      "description": "Astronomers have discovered a stellar system just 28 light-years from Earth that challenges our understanding of how stars live, die and interact as they evolve.",
-      "url": "https://phys.org/news/2026-11-astronomers-remarkable-triple-star-years.html",
-      "source": "Space News - Space, Astronomy, Space Exploration",
-      "date": "Thu, 19 Nov 2026 10:00:25 EST",
-      "category": "Astronomy",
-      "quality": 4,
-      "summary": "Astronomers have discovered a remarkable triple-star system just 28 light-years away that challenges existing models of stellar formation and evolution."
-    },
-    {
-      "title": "Spectral clues suggest hollow-core magnetic jet in brightest-ever gamma-ray burst",
-      "description": "A China–Italy joint research team has reconstructed the time-resolved spectrum of GRB 221009A, the brightest gamma-ray burst (GRB) ever observed, and proposed that the burst may have produced a magnetically dominated jet with a hollow core. This is presented as a possible interpretation of the emission line's rise-then-fall evolution rather than a direct detection.",
-      "url": "https://phys.org/news/2026-11-spectral-clues-hollow-core-magnetic.html",
-      "source": "Space News - Space, Astronomy, Space Exploration",
-      "date": "Wed, 18 Nov 2026 16:40:12 EST",
-      "category": "Astrophysics",
-      "quality": 4,
-      "summary": "Spectral analysis of GRB 221009A, the brightest gamma-ray burst ever observed, reveals evidence of a hollow-core magnetic jet structure offering new astrophysical insights."
-    },
-    {
-      "title": "NASA pushes Mars helicopter blades beyond the speed of sound",
-      "description": "NASA has successfully tested Mars helicopter rotor blades at supersonic speeds, boosting potential lift by 30% and overcoming a major obstacle to more powerful aircraft on the Red Planet. The breakthrough could enable next-generation helicopters to carry heavier scientific equipment, fly farther, and explore places beyond the reach of traditional rovers.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261117033920.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Tue, 17 Nov 2026 22:16:19 EST",
-      "category": "NASA",
-      "quality": 4,
-      "summary": "NASA has successfully tested Mars helicopter rotor blades at supersonic speeds, achieving 30% increased lift and overcoming critical atmospheric challenges."
-    },
-    {
-      "title": "NASA smashed into an asteroid. Now Hera has revealed a strange new world",
-      "description": "A European spacecraft has revealed a mysterious, crater-covered side of the asteroid Didymos as it prepares to investigate the aftermath of NASA’s historic 2022 asteroid impact. The mission could uncover new clues about the collision and help turn asteroid deflection into a powerful defense against future threats to Earth.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261116023351.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Mon, 16 Nov 2026 08:40:11 EST",
-      "category": "Missions",
-      "quality": 4,
-      "summary": "ESA's Hera spacecraft has revealed the mysterious crater-covered side of asteroid Didymos following NASA's historic impact demonstration mission."
-    },
-    {
-      "title": "ESA’s Hera spacecraft is flying rectangles around NASA’s asteroid crash site",
-      "description": "Europe’s Hera spacecraft has arrived at the scene of NASA’s historic asteroid collision to uncover what really happened when a spacecraft slammed into Dimorphos in 2022. Its close-up investigation could reveal whether the impact left a crater or reshaped the asteroid entirely, providing crucial clues for protecting Earth from future threats.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261115085545.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Tue, 17 Nov 2026 05:45:41 EST",
-      "category": "Missions",
-      "quality": 4,
-      "summary": "ESA's Hera spacecraft has arrived at the asteroid Didymos impact site to investigate the results of NASA's historic planetary defense demonstration."
-    },
-    {
-      "title": "Uranus and Neptune’s bizarre magnetic fields may finally be explained",
-      "description": "The strange, wildly tilted magnetic fields of Uranus and Neptune have puzzled scientists since NASA's Voyager 2 spacecraft explored the planets in the 1980s. New simulations suggest that extreme conditions deep inside these icy giants create unusual electrical properties that could explain their magnetic fields. Remarkably, the models indicate that their magnetic poles could shift by tens of degrees within just a few decades, far faster than Earth's.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261114202204.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Sun, 15 Nov 2026 08:43:22 EST",
-      "category": "Solar System",
-      "quality": 4,
-      "summary": "Scientists may have finally solved the decades-old mystery of why Uranus and Neptune possess unusually tilted and chaotic magnetic fields, advancing our understanding of ice giant planetary physics."
-    },
-    {
-      "title": "Astronomers discover a dead star spinning every 8 minutes and sending mysterious radio pulses",
-      "description": "Scientists have discovered a strange stellar pair more than 5,000 light-years away, where a dead star spinning every eight minutes produces mysterious radio pulses while orbiting a Sun-like star. The breakthrough also revealed massive magnetic storms on the companion star, offering fresh clues to one of astronomy's emerging mysteries.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261114202136.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Sun, 15 Nov 2026 08:04:09 EST",
-      "category": "Astronomy",
-      "quality": 4,
-      "summary": "Astronomers have discovered a remarkable stellar pair 5,000 light-years away featuring a rapidly spinning dead star that emits mysterious radio pulses every 8 minutes, representing a potentially unique astronomical object."
-    },
-    {
-      "title": "An inspiral of a star inside a common envelope with its giant companion",
-      "description": "Observations of AT 2025abao provide direct evidence of common-envelope inspiral, revealing frictional energy dissipation and constraining how orbital energy drives stellar-envelope ejection during binary evolution.",
-      "url": "https://www.nature.com/articles/s41586-026-11221-z",
-      "source": "Nature.com",
-      "date": "2026-11-18T00:00:00Z",
-      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11221-z/MediaObjects/41586_2026_11221_Fig1_HTML.png",
-      "category": "Astrophysics",
-      "quality": 4,
-      "summary": "Observations of AT 2025abao provide direct evidence of common-envelope inspiral between stars, illuminating the physics of frictional energy dissipation in binary stellar systems."
-    },
-    {
-      "title": "This Rare Binary Star Emits Radio Pulses Every Few Minutes. Will It Eventually Explode?",
-      "description": "Astronomers have found a Long Period Radio Transient about 5,000 light years away that's different from other LPTs. Other LPTs have a white dwarf and a red dwarf, but this one has a white dwarf and a main sequence star. The exact cause of the binary pair's ra…",
-      "url": "https://www.universetoday.com/articles/this-rare-binary-star-emits-radio-pulses-every-few-minutes-will-it-eventually-explode",
-      "source": "Universe Today",
-      "date": "2026-11-16T19:30:47Z",
-      "image": "https://www.universetoday.com/article_images/for-web-LPT_HD_Still_3_20261116_174421.jpg",
-      "category": "Astronomy",
-      "quality": 4,
-      "summary": "Astronomers discovered an unusual Long Period Radio Transient 5,000 light-years away that emits radio pulses every few minutes, representing a rare and potentially explosive binary system."
-    },
-    {
-      "title": "A giant icy world hiding beyond Pluto could be our sixth dwarf planet",
-      "description": "Astronomers have uncovered a potentially enormous new dwarf planet beyond Pluto, hidden for years in one of the most crowded regions of the night sky. The discovery of 2026 ED138 could expand the solar system&apos;s official dwarf planet family and hints that…",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261112230447.htm",
-      "source": "Science Daily",
-      "date": "2026-11-14T11:58:42Z",
-      "image": "https://www.sciencedaily.com/images/1920/giant-icy-dwarf-planet.webp",
-      "category": "Solar System",
-      "quality": 4,
-      "summary": "Astronomers have identified a potentially massive icy dwarf planet lurking beyond Pluto that could represent our solar system's sixth dwarf planet."
-    },
-    {
-      "title": "Scientists discover mysterious radio signals coming every eight minutes from deep space",
-      "description": "Astronomers in have linked the regular radio pulses to an unusual pairing of celestial bodies 5,000 light-years from Earth.",
-      "url": "https://swns.live/stories/for-you/200728/",
-      "source": "Swns.live",
-      "date": "2026-11-12T17:03:24Z",
-      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/11/148482150.jpg?quality=75&strip=all&w=1200",
-      "category": "Astronomy",
-      "quality": 4,
-      "summary": "Astronomers have identified mysterious radio signals repeating every eight minutes from a celestial pair 5,000 light-years away, unveiling a fascinating cosmic phenomenon."
-    },
-    {
-      "title": "Astronomers Solve Mystery of Disappearing Exoplanet TOI-2535 b",
-      "description": "Astronomers have solved the mystery of an exoplanet that disappeared from observations after seven years of monitoring, according to a study published Monday in the Astrophysical Journal Letters. The planet, designated TOI-2535 b, is located about 1,000 light…",
-      "url": "https://www.naturalnews.com/2026-11-12-astronomers-solve-mystery-disappearing-exoplanet-toi-2535-b.html",
-      "source": "Naturalnews.com",
-      "date": "2026-11-12T06:00:00Z",
-      "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/11/toi-2535-b-exoplanet-tess-6518-7005c3bd-original.jpg",
+      "date": "Tue, 01 Dec 2026 06:58:39 +0000",
       "category": "Exoplanets",
       "quality": 4,
-      "summary": "Astronomers have solved the mystery of exoplanet TOI-2535 b, which disappeared from observations after seven years of monitoring, expanding our understanding of exoplanet behavior."
+      "summary": "Atmospheric hazes on exoplanets may catalyze prebiotic chemistry, expanding our understanding of habitability beyond Earth. This discovery enhances prospects for detecting potentially habitable worlds."
     },
     {
-      "title": "The Chandra X-Ray Observatory Unmasks a Supernova Impostor",
-      "description": "Some stars, called Luminous Blue Variables, can be confused with supernovae explosions. They exhibit similar outbursts, but unlike supernovae, which explode once and then are gone forever, these stars have periodic outbursts. New research found that one of th…",
-      "url": "https://www.universetoday.com/articles/the-chandra-x-ray-observatory-unmasks-a-supernova-impostor",
-      "source": "Universe Today",
-      "date": "2026-11-11T16:41:55Z",
-      "image": "https://www.universetoday.com/article_images/at2016blu_labeled_20261111_140315.jpg",
+      "title": "Companies are manufacturing medicines in space and returning them to Earth at 29,000 km/h",
+      "description": "On Oct. 20, U.S. company Varda Space Industries launched a small capsule into space with a special kind of cargo: a new drug to treat cancer.",
+      "url": "https://phys.org/news/2026-12-companies-medicines-space-earth-kmh.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Tue, 01 Dec 2026 21:00:03 EST",
+      "category": "Futurism",
+      "quality": 4,
+      "summary": "Private companies are successfully manufacturing pharmaceuticals in space and returning them to Earth, demonstrating the commercial potential of microgravity environments. This breakthrough opens exciting possibilities for advanced drug production."
+    },
+    {
+      "title": "When sunspots collide: Simulation captures massive solar explosions",
+      "description": "Colliding sunspots create vast amounts of energy that can fuel some of the strongest explosions produced by the sun, according to a comprehensive new simulation of a series of solar flares that includes an incredibly powerful X-class flare.",
+      "url": "https://phys.org/news/2026-12-sunspots-collide-simulation-captures-massive.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Tue, 01 Dec 2026 19:00:08 EST",
+      "category": "Solar System",
+      "quality": 4,
+      "summary": "Simulations reveal that colliding sunspots generate massive amounts of energy that fuel powerful solar explosions. This research deepens our understanding of solar dynamics and space weather phenomena."
+    },
+    {
+      "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+      "description": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The potatoes maintained their nutritional quality and showed no significant increase in naturally occurring toxins.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Tue, 01 Dec 2026 22:25:23 EST",
+      "category": "Futurism",
+      "quality": 4,
+      "summary": "Scientists have successfully grown potatoes in simulated lunar soil, demonstrating the viability of food cultivation for future Moon missions. This achievement is a significant step toward sustaining human presence on the lunar surface."
+    },
+    {
+      "title": "A star exploded nearly 850 years ago but somehow survived",
+      "description": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots resembling pearls on a string, each spanning several times the width of our solar system’s planetary region. A surviving “zombie star” sits almost perfectly at its center, providing intriguing clues about the rare explosion.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Tue, 01 Dec 2026 08:26:31 EST",
       "category": "Astrophysics",
       "quality": 4,
-      "summary": "The Chandra X-Ray Observatory has revealed the distinction between Luminous Blue Variables and supernovae explosions, advancing stellar classification science."
+      "summary": "Astronomers have captured detailed images of a mysterious supernova remnant from a stellar explosion nearly 850 years ago, revealing surprising details about the star's survival. This discovery challenges conventional understanding of supernovae mechanisms."
     },
     {
-      "title": "APOD: 2026 November 19 – The Horsehead and Flame Nebulas",
-      "description": "APODScienceAPODAPOD: 2026 November 19 – The…Today’s APODArchiveSubmissionsIndexSearchCalendarRSSEducationAboutDiscuss  APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated The Horsehead and Flame Nebulas Explanation: Today’s image could have been a painting. But what […]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-19-the-horsehead-and-flame-nebulas/",
+      "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
+      "description": "The ice at Mars’ north pole contains far less dust than scientists previously believed, potentially revealing new clues about the planet’s ancient climate. Researchers discovered layers of relatively clean ice separated by dustier layers, with dust concentrations closer to 3% rather than 25% in exposed older ice. These frozen deposits could hold valuable records of dramatic Martian ice ages.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Sun, 29 Nov 2026 07:55:28 EST",
+      "category": "Solar System",
+      "quality": 4,
+      "summary": "New analysis reveals that Mars' north polar ice is significantly cleaner than previously thought, containing far less dust. This discovery may provide crucial insights into Martian climate history and geological processes."
+    },
+    {
+      "title": "Black hole collisions may obey a surprisingly simple law of nature",
+      "description": "Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions. Instead of relying on enormously complex calculations, researchers found that the principle of maximizing entropy could predict the mass and spin of the resulting black hole with remarkable accuracy.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Sun, 29 Nov 2026 06:03:12 EST",
+      "category": "Black Holes",
+      "quality": 4,
+      "summary": "Physicists have discovered a surprisingly elegant mathematical rule governing black hole collisions, one of the universe's most violent phenomena. This breakthrough simplifies understanding of gravitational wave generation from mergers."
+    },
+    {
+      "title": "Deep beneath Australia, hidden caves could unlock the secrets of alien worlds",
+      "description": "Scientists have solved the mystery of strange trenches scattered across Australia’s vast Nullarbor Plain, revealing an extensive hidden world beneath the surface. These subtle landscape features are created as deeply buried cave systems slowly collapse upward over millions of years. The discovery could help researchers locate unexplored caves containing ancient environmental records and unusual life forms.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261124055901.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Thu, 26 Nov 2026 06:06:15 EST",
+      "category": "Futurism",
+      "quality": 4,
+      "summary": "Scientists have solved the mystery of strange trenches beneath Australia's Nullarbor Plain, revealing underground caves that could help unlock secrets of extraterrestrial worlds. This geological discovery has profound implications for astrobiology and planetary science."
+    },
+    {
+      "title": "Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today",
+      "description": "While the European Space Agency's Gaia star-mapping mission ceased in 2025, science continues with its largest-ever science release on Dec. 2.",
+      "url": "https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today",
+      "source": "Latest from Space.com",
+      "date": "Wed, 02 Dec 2026 05:05:00 +0000",
+      "category": "Astronomy",
+      "quality": 4,
+      "summary": "The European Space Agency releases the largest scientific data catalog from the Gaia star-mapping mission, providing an unprecedented goldmine of cosmic information for researchers."
+    },
+    {
+      "title": "The heart of Starmind: NVIDIA announces new computing platform for SpaceX AI satellites",
+      "description": "NVIDIA just unveiled a new orbital-compute platform, which will be integrated into SpaceX's Starmind satellites and, potentially, other AI spacecraft as well.",
+      "url": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites",
+      "source": "Latest from Space.com",
+      "date": "Tue, 01 Dec 2026 21:00:00 +0000",
+      "category": "SpaceX",
+      "quality": 4,
+      "summary": "NVIDIA announces a groundbreaking orbital-compute platform that will be integrated into SpaceX's Starmind satellites, advancing AI capabilities in space."
+    },
+    {
+      "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
+      "description": "APOD Science APOD APOD: 2026 December 2 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Curious [&#8230;]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
       "source": "NASA",
-      "date": "Thu, 19 Nov 2026 05:05:00 +0000",
+      "date": "Wed, 02 Dec 2026 05:05:00 +0000",
       "category": "Astronomy",
       "quality": 3,
-      "summary": "An APOD feature showcases the stunning Horsehead and Flame Nebulas, capturing the beauty of stellar nurseries in our galaxy."
+      "summary": "NASA's Astronomy Picture of the Day features Abell 35, an intriguing galaxy cluster with unusual characteristics."
     },
     {
-      "title": "NASA Sets Coverage for Northrop Grumman CRS-25 Launch, Prelaunch",
-      "description": "NASA, Northrop Grumman, and SpaceX are targeting no earlier than 10:47 a.m. EST, Sunday, Nov. 29, for the next launch delivering science investigations, supplies, and equipment to the International Space Station. The agency also will hold a prelaunch media teleconference on Monday, Nov. 23. Filled with approximately 11,000 pounds of cargo, the Northrop Grumman Cygnus […]",
-      "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-northrop-grumman-crs-25-launch-prelaunch/",
+      "title": "Hubble Spots Sea of Stars",
+      "description": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA&#8217;s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These Hubble observations [&#8230;]",
+      "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
       "source": "NASA",
-      "date": "Wed, 18 Nov 2026 22:19:17 +0000",
-      "category": "SpaceX",
+      "date": "Tue, 01 Dec 2026 16:13:32 +0000",
+      "category": "Astronomy",
       "quality": 3,
-      "summary": "NASA, Northrop Grumman, and SpaceX coordinate the CRS-25 cargo launch to the International Space Station, continuing vital supply missions."
+      "summary": "The Hubble Space Telescope captures a spectacular region filled with stars in a rainbow of colors, showcasing cosmic beauty."
     },
     {
-      "title": "Empire State Building Goes Gold for Voyager",
-      "description": "The Empire State Building is seen illuminated in gold to celebrate NASA’s Voyager 1 spacecraft as it was about to pass one light-day away from Earth, a distance reached by no other human-made object, Nov. 17, 2026. The color gold represents the gold-plated copper phonograph record that is flying on Voyager; the Golden Record contains […]",
-      "url": "https://www.nasa.gov/image-article/empire-state-building-goes-gold-for-voyager/",
-      "source": "NASA",
-      "date": "Wed, 18 Nov 2026 17:50:26 +0000",
+      "title": "How an Ancient Asteroid Cooked Interstellar Chemicals Before Crashing Onto a UK Driveway",
+      "description": "On February 28th, 2021, a massive fireball streaked across the skies of Gloucestershire in the UK. Flying over such a populated area, it was tracked by 16 dedicated meteor cameras and thousands of doorbell videos, before finally crashing to Earth after 4.6 billion years floating through the emptiness of space. And now new research from Douglas Morrison of the University of Glasgow and his co-authors uses a new advanced mass spectrometer from Thermo Fisher Scientific to unlock the rock’s history more effectively than ever before.",
+      "url": "https://www.universetoday.com/articles/how-an-ancient-asteroid-cooked-interstellar-chemicals-before-crashing-onto-a-uk-driveway",
+      "source": "Universe Today",
+      "date": "Wed, 02 Dec 2026 18:05:41 +0000",
+      "category": "Astrophysics",
+      "quality": 3,
+      "summary": "An ancient asteroid that underwent chemical transformation through heating before striking the UK provides insights into interstellar chemistry and solar system history."
+    },
+    {
+      "title": "ESA’s Hera Spies an Unusual ‘Asteroid Eclipse’",
+      "description": "ESA’s Hera mission team gave us our first good looks at asteroid Didymos and its moonlet Dimorphos last month, showing the handiwork of NASA’s DART mission, which impacted Dimorphos in 2022. To our eye, it looks like the impact took a good chunk off of the tiny moon Dimorphos during its historic impact. But I’m still fascinated by the image showing Dimorphos casting its shadow back on Didymos. Hera’s Framing Camera captured the strange view on November 3-4th, as Dimorphos slid past Didymos on its 11-hour orbit.",
+      "url": "https://www.universetoday.com/articles/esas-hera-spies-an-unusual-asteroid-eclipse",
+      "source": "Universe Today",
+      "date": "Tue, 01 Dec 2026 12:15:00 +0000",
       "category": "Missions",
       "quality": 3,
-      "summary": "The Empire State Building illuminates in gold to celebrate NASA's Voyager 1 spacecraft, honoring humanity's greatest exploration achievement."
+      "summary": "ESA's Hera mission provides unprecedented observations of asteroid Didymos and its moonlet Dimorphos, capturing a rare 'asteroid eclipse.'"
     },
     {
-      "title": "Are Uranus and Neptune Secretly \"Rock Giants\"? A Noble Gas Might Hold the Answer",
-      "description": "For decades, astronomers have divided the planets in the outer solar system into two distinct camps. Jupiter and Saturn were the “gas giants” made up primarily of hydrogen and helium. Uranus and Neptune were the “ice giants”, and were much smaller but were packed with heavier elements. A new paper from Olivier Mousis of the Southwest Research Institute and his co-authors, available in The Planetary Science Journal, explores whether we can use an isotope of a noble gas - argon-40 - to determine whether there are hidden mountains of rock under the ice giant’s thick atmospheres.",
-      "url": "https://www.universetoday.com/articles/are-uranus-and-neptune-secretly-rock-giants-a-noble-gas-might-hold-the-answer",
+      "title": "Chandra Uncovers Dust-Shrouded Details in a High-Mass X-ray Binary",
+      "description": "Astronomers used NASA's Chandra X-ray Observatory to examine a particularly dusty High-Mass X-ray Binary (HMXB). These systems feature a supergiant star and a compact companion, either a black hole or a neutron star. Their interactions create a dusty cocoon that shrouds both. Chandra can see through that dust, but can it help them determine the nature of the companion?",
+      "url": "https://www.universetoday.com/articles/chandra-uncovers-dust-shrouded-details-in-a-high-mass-x-ray-binary",
       "source": "Universe Today",
-      "date": "Wed, 18 Nov 2026 19:11:15 +0000",
-      "category": "Solar System",
+      "date": "Tue, 01 Dec 2026 12:14:33 +0000",
+      "category": "Astrophysics",
       "quality": 3,
-      "summary": "New research suggests Uranus and Neptune may be rock giants with noble gas atmospheres, challenging traditional classifications of outer planets."
+      "summary": "NASA's Chandra X-ray Observatory reveals hidden details in a dust-obscured high-mass X-ray binary system, advancing understanding of extreme stellar environments."
+    },
+    {
+      "title": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
+      "description": "A spectacular photograph taken in Brazil captures the Milky Way forming what appears to be a giant cosmic eye. Colorful nebulae and dark dust lanes illuminate the sky above a landscape of white sand dunes and dark lagoons. Clever framing and wide-angle photography create the extraordinary illusion of an eye that is half celestial and half terrestrial.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129061045.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Wed, 02 Dec 2026 07:58:22 EST",
+      "category": "Astronomy",
+      "quality": 3,
+      "summary": "A stunning photograph captured in Brazil shows the Milky Way forming a remarkable cosmic eye illusion. This breathtaking image exemplifies the visual wonder of observing our galaxy from Earth."
+    },
+    {
+      "title": "Could satellites be made of wood? 'ArboSat' experiment arrives at ISS for an in-space test",
+      "description": "Compressed wood could one day replace aluminum in satellites, reducing the amount of toxic reentry pollution.",
+      "url": "https://www.space.com/space-exploration/satellites/could-satellites-be-made-of-wood-arbosat-experiment-arrives-at-iss-for-an-in-space-test",
+      "source": "Latest from Space.com",
+      "date": "Wed, 02 Dec 2026 18:00:00 +0000",
+      "category": "Missions",
+      "quality": 3,
+      "summary": "The ArboSat experiment is testing compressed wood as a sustainable alternative to aluminum for satellites, potentially reducing toxic pollution from spacecraft reentry."
+    },
+    {
+      "title": "Can Russia make a lunar comeback in 2028? What to know about the Luna-26 moon mission",
+      "description": "Russia is aiming to return to the moon by the end of the decade with its Luna-26 mission and lunar orbiter.",
+      "url": "https://www.space.com/astronomy/moon/can-russia-make-a-lunar-comeback-in-2028-what-to-know-about-the-luna-26-moon-mission",
+      "source": "Latest from Space.com",
+      "date": "Wed, 02 Dec 2026 13:00:00 +0000",
+      "category": "Missions",
+      "quality": 3,
+      "summary": "Russia is preparing to return to lunar exploration with the Luna-26 mission and lunar orbiter, aiming for a successful return to the moon by the end of the decade."
     }
   ]
 }
