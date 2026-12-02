@@ -1,17 +1,7 @@
 {
-  "generated": "2026-12-02T19:20:32.990Z",
-  "count": 29,
+  "generated": "2026-12-02T22:46:08.892Z",
+  "count": 28,
   "articles": [
-    {
-      "title": "Hidden Black Holes, Giant Planets, and a Sky in Motion — Gaia Presents Its Newest Data",
-      "description": "In its “first principal data release,” the Gaia mission delivers what scientists have been waiting for more than three decades. The data will keep astronomers busy for years.\nThe post Hidden Black Holes, Giant Planets, and a Sky in Motion — Gaia Presents Its Newest Data appeared first on Sky & Telescope.",
-      "url": "https://skyandtelescope.org/astronomy-news/hidden-black-holes-giant-planets-and-a-sky-in-motion-gaia-presents-its-newest-data/",
-      "source": "Sky & Telescope",
-      "date": "Wed, 02 Dec 2026 14:59:14 +0000",
-      "category": "Astrophysics",
-      "quality": 5,
-      "summary": "The Gaia mission releases its first principal data publication, delivering transformative insights on hidden black holes, giant planets, and stellar dynamics."
-    },
     {
       "title": "NASA's DART Mission Created a Huge Crater on the Asteroid Dimorphos",
       "description": "After NASA launched its DART mission to slam into the asteroid Dimorphos, the ESA launched its complementary Hera mission. Hera has now reached Dimorphos and its larger binary partner Didymos, and has returned its first images. The images show that DART flatttened one side of Dimorphos, left a stadium-sized crater, and may have launched hundreds of boulders into orbit.",
@@ -20,7 +10,17 @@
       "date": "Wed, 02 Dec 2026 17:56:17 +0000",
       "category": "Missions",
       "quality": 5,
-      "summary": "NASA's DART mission successfully impacted asteroid Dimorphos and created a substantial crater, with ESA's Hera mission following up to study the results of this landmark planetary defense test."
+      "summary": "NASA's DART mission successfully created a massive crater on asteroid Dimorphos, demonstrating planetary defense capabilities followed by ESA's Hera mission."
+    },
+    {
+      "title": "Astronomers unveil the most precise 3D map of the Milky Way ever compiled",
+      "description": "Our galaxy, the Milky Way, home to more than 100 billion stars and a trillion planets, emerged from the hot Big Bang more than 13 billion years ago. How that happened is one of the big questions in modern astrophysics.",
+      "url": "https://phys.org/news/2026-12-astronomers-unveil-precise-3d-milky.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Wed, 02 Dec 2026 13:20:04 EST",
+      "category": "Astronomy",
+      "quality": 5,
+      "summary": "Astronomers have compiled the most precise 3D map of the Milky Way ever created, revealing unprecedented details about our home galaxy's structure and composition."
     },
     {
       "title": "DART shaved 33 minutes off Dimorphos&#039;s orbit. Now Hera shows the crater",
@@ -30,7 +30,7 @@
       "date": "Wed, 02 Dec 2026 13:20:02 EST",
       "category": "Missions",
       "quality": 5,
-      "summary": "Follow-up observations confirm that DART's impact altered Dimorphos's orbit by 33 minutes and created a clearly visible crater, validating planetary defense capabilities."
+      "summary": "The ESA's Hera mission captures images of the crater created by NASA's DART impact on Dimorphos, confirming the successful planetary defense test that altered the asteroid's orbit."
     },
     {
       "title": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
@@ -40,7 +40,7 @@
       "date": "Wed, 02 Dec 2026 07:40:02 EST",
       "category": "Missions",
       "quality": 5,
-      "summary": "NASA's Europa Clipper is executing a critical Earth gravity assist maneuver to reach Jupiter and investigate the hidden ocean beneath the icy moon Europa."
+      "summary": "NASA's Europa Clipper is executing a critical Earth flyby maneuver to gain velocity for its journey to Jupiter's moon Europa and its subsurface ocean."
     },
     {
       "title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
@@ -50,7 +50,7 @@
       "date": "Fri, 27 Nov 2026 20:30:16 EST",
       "category": "Cosmology",
       "quality": 5,
-      "summary": "The James Webb Space Telescope discovered an exceptionally primitive galaxy from 13 billion years ago that may preserve chemical fingerprints of the early universe."
+      "summary": "James Webb Space Telescope has discovered an extraordinarily primitive galaxy from 13 billion years ago, potentially revealing pristine chemical composition from the early universe. This discovery provides crucial insights into galaxy formation and the universe's earliest epochs."
     },
     {
       "title": "Here's what 2.8 billion stars look like: Inside Gaia spacecraft's massive new map of the universe (video)",
@@ -60,27 +60,17 @@
       "date": "Wed, 02 Dec 2026 16:14:31 +0000",
       "category": "Astronomy",
       "quality": 5,
-      "summary": "The Gaia spacecraft's latest data release provides a comprehensive map of 2.8 billion stars, thousands of exoplanets, and unprecedented cosmic detail."
+      "summary": "The retired Gaia spacecraft's latest data release maps 2.8 billion stars and thousands of exoplanets, creating the most comprehensive universal catalog ever compiled. This monumental dataset opens new frontiers for exoplanet discovery and stellar science."
     },
     {
-      "title": "Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today",
-      "description": "While the European Space Agency's Gaia star-mapping mission ceased in 2025, science continues with its largest-ever science release on Dec. 2.",
-      "url": "https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today",
-      "source": "Latest from Space.com",
-      "date": "Wed, 02 Dec 2026 05:05:00 +0000",
-      "category": "Astronomy",
-      "quality": 5,
-      "summary": "The European Space Agency releases the Gaia spacecraft's largest dataset yet, containing unprecedented cosmic measurements and scientific discoveries."
-    },
-    {
-      "title": "Hera&#039;s Images of Smashed Asteroid Moon Dimorphos, Unveiled",
-      "description": "On November 25th, Hera revealed new images of Didymos and its moon Dimorphos.\nThe post Hera&#039;s Images of Smashed Asteroid Moon Dimorphos, Unveiled appeared first on Sky & Telescope.",
-      "url": "https://skyandtelescope.org/astronomy-news/hera-images-dimorphos-unveiled/",
-      "source": "Sky & Telescope",
-      "date": "Wed, 25 Nov 2026 21:54:31 +0000",
-      "category": "Missions",
+      "title": "A Supernova's First Flash Lights Up Its Complex Surroundings",
+      "description": "A supernova's first light is called its shock breakout. It's extremely hard to observe, so astrophysicists ran some detailed simulations of supernova explosions. The simulations were the most detailed yet, and they showed how the SBO is altered by its surroundings, resulting in a new understanding of supernovae's electromagnetic fingerprints.",
+      "url": "https://www.universetoday.com/articles/a-supernovas-first-flash-lights-up-its-complex-surroundings",
+      "source": "Universe Today",
+      "date": "Wed, 02 Dec 2026 20:00:37 +0000",
+      "category": "Astrophysics",
       "quality": 4,
-      "summary": "The Hera spacecraft unveils new images of the asteroid Didymos and its moon Dimorphos following the successful DART planetary defense impact test."
+      "summary": "Astrophysicists study a supernova's shock breakout—its first flash of light—revealing complex dynamics in the star's surroundings."
     },
     {
       "title": "Designing the \"Eyes\" of NASA’s Next Great Space Telescope",
@@ -90,17 +80,7 @@
       "date": "Wed, 02 Dec 2026 17:55:33 +0000",
       "category": "NASA",
       "quality": 4,
-      "summary": "NASA's upcoming Habitable Worlds Observatory telescope is being designed with advanced optical systems to search for signs of life on distant exoplanets."
-    },
-    {
-      "title": "Astronomers unveil the most precise 3D map of the Milky Way ever compiled",
-      "description": "Our galaxy, the Milky Way, home to more than 100 billion stars and a trillion planets, emerged from the hot Big Bang more than 13 billion years ago. How that happened is one of the big questions in modern astrophysics.",
-      "url": "https://phys.org/news/2026-12-astronomers-unveil-precise-3d-milky.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Wed, 02 Dec 2026 13:20:04 EST",
-      "category": "Astronomy",
-      "quality": 4,
-      "summary": "Astronomers have created the most precise three-dimensional map of the Milky Way ever compiled, revealing the structure of our galaxy with unprecedented detail."
+      "summary": "Engineers design advanced optical systems for NASA's upcoming Habitable Worlds Observatory, the next great space telescope to search for signs of life."
     },
     {
       "title": "Gaia catalog adds stars, exoplanets and black holes",
@@ -110,7 +90,7 @@
       "date": "Wed, 02 Dec 2026 11:20:01 EST",
       "category": "Astronomy",
       "quality": 4,
-      "summary": "The Gaia space telescope's latest catalog expands its observational reach to include over 2 billion celestial sources including stars, exoplanets, and black holes."
+      "summary": "The Gaia space telescope's expanded catalog now includes observations of over 2 billion celestial sources including stars, exoplanets, and black holes, revolutionizing our cosmic census."
     },
     {
       "title": "Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope",
@@ -120,7 +100,17 @@
       "date": "Wed, 02 Dec 2026 05:19:40 EST",
       "category": "Astronomy",
       "quality": 4,
-      "summary": "The Gaia space telescope has released a comprehensive new map of the Milky Way revealing billions of stars and providing unprecedented clarity on our galaxy's structure."
+      "summary": "Europe's Gaia space telescope releases its long-awaited comprehensive map of the Milky Way, revealing billions of stars in unprecedented detail and beauty."
+    },
+    {
+      "title": "Companies are manufacturing medicines in space and returning them to Earth at 29,000 km/h",
+      "description": "On Oct. 20, U.S. company Varda Space Industries launched a small capsule into space with a special kind of cargo: a new drug to treat cancer.",
+      "url": "https://phys.org/news/2026-12-companies-medicines-space-earth-kmh.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Tue, 01 Dec 2026 21:00:03 EST",
+      "category": "Futurism",
+      "quality": 4,
+      "summary": "Commercial companies are successfully manufacturing medicines in the microgravity environment of space and returning them to Earth, opening new possibilities for pharmaceutical innovation."
     },
     {
       "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
@@ -130,17 +120,7 @@
       "date": "Tue, 01 Dec 2026 22:25:23 EST",
       "category": "Futurism",
       "quality": 4,
-      "summary": "Scientists successfully grew potatoes in simulated lunar soil, demonstrating that future Moon colonists could cultivate their own food using native regolith and recycled organic waste."
-    },
-    {
-      "title": "A star exploded nearly 850 years ago but somehow survived",
-      "description": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots resembling pearls on a string, each spanning several times the width of our solar system’s planetary region. A surviving “zombie star” sits almost perfectly at its center, providing intriguing clues about the rare explosion.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Tue, 01 Dec 2026 08:26:31 EST",
-      "category": "Astrophysics",
-      "quality": 4,
-      "summary": "Astronomers captured unprecedented detailed images of a mysterious supernova remnant from a stellar explosion nearly 850 years ago that defies conventional understanding of stellar death."
+      "summary": "Scientists have successfully grown potatoes in simulated lunar soil, demonstrating the feasibility of food production on the Moon for future human missions."
     },
     {
       "title": "Black hole collisions may obey a surprisingly simple law of nature",
@@ -150,27 +130,27 @@
       "date": "Sun, 29 Nov 2026 06:03:12 EST",
       "category": "Black Holes",
       "quality": 4,
-      "summary": "Physicists have identified a surprisingly simple mathematical principle governing black hole collisions, one of the universe's most violent phenomena."
+      "summary": "Physicists discover that black hole collisions may follow a surprisingly simple natural law, deepening our understanding of the universe's most violent phenomena."
     },
     {
-      "title": "Could satellites be made of wood? 'ArboSat' experiment arrives at ISS for an in-space test",
-      "description": "Compressed wood could one day replace aluminum in satellites, reducing the amount of toxic reentry pollution.",
-      "url": "https://www.space.com/space-exploration/satellites/could-satellites-be-made-of-wood-arbosat-experiment-arrives-at-iss-for-an-in-space-test",
+      "title": "Dark energy may emerge from the same force that holds the universe together",
+      "description": "For decades, scientists have hunted new physics to explain dark energy, the mysterious force driving the universe's accelerated expansion, but the answer could have been under their noses the whole time.",
+      "url": "https://www.space.com/astronomy/dark-universe/dark-energy-may-emerge-from-the-same-force-that-holds-the-universe-together",
       "source": "Latest from Space.com",
-      "date": "Wed, 02 Dec 2026 18:00:00 +0000",
-      "category": "Futurism",
+      "date": "Wed, 02 Dec 2026 20:00:00 +0000",
+      "category": "Cosmology",
       "quality": 4,
-      "summary": "An innovative ArboSat experiment aboard the ISS tests whether compressed wood could replace aluminum in satellites, reducing toxic reentry pollution."
+      "summary": "Scientists propose that dark energy may originate from the same fundamental force that holds the universe together, potentially unifying two major physics mysteries. This breakthrough could revolutionize our understanding of cosmic acceleration and fundamental forces."
     },
     {
-      "title": "The heart of Starmind: NVIDIA announces new computing platform for SpaceX AI satellites",
-      "description": "NVIDIA just unveiled a new orbital-compute platform, which will be integrated into SpaceX's Starmind satellites and, potentially, other AI spacecraft as well.",
-      "url": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites",
-      "source": "Latest from Space.com",
-      "date": "Tue, 01 Dec 2026 21:00:00 +0000",
-      "category": "SpaceX",
-      "quality": 4,
-      "summary": "NVIDIA announces a groundbreaking orbital-compute platform designed for integration into SpaceX's Starmind satellites, advancing onboard AI capabilities for space-based systems."
+      "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+      "description": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and successful mission.&#160;&#160; The evening began with remarks from [&#8230;]",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
+      "source": "NASA",
+      "date": "Wed, 02 Dec 2026 20:22:56 +0000",
+      "category": "NASA",
+      "quality": 3,
+      "summary": "Expedition 74 astronauts and cosmonauts gathered at Space Center Houston to reflect on their mission and honor the teams supporting them on Earth."
     },
     {
       "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
@@ -180,17 +160,7 @@
       "date": "Wed, 02 Dec 2026 05:05:00 +0000",
       "category": "Astronomy",
       "quality": 3,
-      "summary": "NASA's Astronomy Picture of the Day features Abell 35, an intriguing astronomical object showcasing the cosmos's fascinating diversity."
-    },
-    {
-      "title": "Hubble Spots Sea of Stars",
-      "description": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA&#8217;s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These Hubble observations [&#8230;]",
-      "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
-      "source": "NASA",
-      "date": "Tue, 01 Dec 2026 16:13:32 +0000",
-      "category": "Astronomy",
-      "quality": 3,
-      "summary": "The Hubble Space Telescope captures a stunning sea of colorful stars in a breathtaking November 2026 image of the cosmos."
+      "summary": "APOD features Abell 35, a curious astronomical object showcasing the wonder of deep-space observations."
     },
     {
       "title": "How an Ancient Asteroid Cooked Interstellar Chemicals Before Crashing Onto a UK Driveway",
@@ -198,9 +168,9 @@
       "url": "https://www.universetoday.com/articles/how-an-ancient-asteroid-cooked-interstellar-chemicals-before-crashing-onto-a-uk-driveway",
       "source": "Universe Today",
       "date": "Wed, 02 Dec 2026 18:05:41 +0000",
-      "category": "Astronomy",
+      "category": "Solar System",
       "quality": 3,
-      "summary": "A meteorite that fell in Gloucestershire, UK in 2021 contains ancient interstellar chemicals that offer insights into the chemical composition of space before it arrived on Earth."
+      "summary": "An ancient asteroid that crashed in Gloucestershire in 2021 preserved interstellar chemicals, offering insights into the early solar system."
     },
     {
       "title": "A 30-Year Movie of Tycho's Supernova's Expanding Blast Wave",
@@ -208,9 +178,9 @@
       "url": "https://www.universetoday.com/articles/a-30-year-movie-of-tychos-supernovas-expanding-blast-wave",
       "source": "Universe Today",
       "date": "Tue, 01 Dec 2026 18:07:40 +0000",
-      "category": "Astrophysics",
+      "category": "Astronomy",
       "quality": 3,
-      "summary": "A 30-year observational sequence captures the expanding blast wave from Tycho's supernova, providing unprecedented insights into stellar explosions and their evolution."
+      "summary": "A 30-year observational movie reveals the expanding blast wave of Tycho's supernova, demonstrating modern astronomy's power to track cosmic events."
     },
     {
       "title": "ESA’s Hera Spies an Unusual ‘Asteroid Eclipse’",
@@ -220,47 +190,47 @@
       "date": "Tue, 01 Dec 2026 12:15:00 +0000",
       "category": "Missions",
       "quality": 3,
-      "summary": "ESA's Hera mission captures detailed images of asteroid Didymos and its moonlet Dimorphos, revealing an unusual eclipse event and providing crucial follow-up data to DART's impact."
+      "summary": "ESA's Hera mission captures an unusual 'asteroid eclipse' while observing the binary asteroid system Didymos and its moonlet Dimorphos."
     },
     {
-      "title": "Exoplanet Hazes May Fuel Prebiotic Chemistry",
-      "description": "Insights into exoplanet habitability has grown substantially since the first exoplanet was confirmed in 1995. While the longstanding notion was habitable exoplanets are Earth-sized and orbit in the habitable zone of their stars like Earth, planets and moons in our solar system combined with the thousands of confirmed exoplanets, have challenged that notion. This includes an exoplanet’s atmosphere, as observational enhancements have enables scientists to learn about atmospheric composition and its habitability potential. But how can an exoplanet atmospheric haze influence its habitability?",
-      "url": "https://www.universetoday.com/articles/exoplanet-hazes-may-fuel-prebiotic-chemistry",
+      "title": "Chandra Uncovers Dust-Shrouded Details in a High-Mass X-ray Binary",
+      "description": "Astronomers used NASA's Chandra X-ray Observatory to examine a particularly dusty High-Mass X-ray Binary (HMXB). These systems feature a supergiant star and a compact companion, either a black hole or a neutron star. Their interactions create a dusty cocoon that shrouds both. Chandra can see through that dust, but can it help them determine the nature of the companion?",
+      "url": "https://www.universetoday.com/articles/chandra-uncovers-dust-shrouded-details-in-a-high-mass-x-ray-binary",
       "source": "Universe Today",
-      "date": "Tue, 01 Dec 2026 06:58:39 +0000",
-      "category": "Exoplanets",
+      "date": "Tue, 01 Dec 2026 12:14:33 +0000",
+      "category": "Astrophysics",
       "quality": 3,
-      "summary": "Research suggests that atmospheric hazes on exoplanets may facilitate prebiotic chemistry, expanding our understanding of potential habitability beyond Earth."
+      "summary": "NASA's Chandra X-ray Observatory reveals new details about a dust-shrouded high-mass X-ray binary system, advancing our understanding of these extreme stellar objects."
     },
     {
-      "title": "Companies are manufacturing medicines in space and returning them to Earth at 29,000 km/h",
-      "description": "On Oct. 20, U.S. company Varda Space Industries launched a small capsule into space with a special kind of cargo: a new drug to treat cancer.",
-      "url": "https://phys.org/news/2026-12-companies-medicines-space-earth-kmh.html",
+      "title": "How dark matter could hide in cosmic reionization",
+      "description": "A new study led by the Shanghai Astronomical Observatory of the Chinese Academy of Sciences has established a theoretical framework that connects the properties of dark matter to early galaxy formation and to observables of cosmic reionization. The researchers tested the framework&#039;s physical implications against extensive numerical simulations and existing observational data sets and proposed a new strategy for probing dark matter with neutral hydrogen 21-cm measurements, yielding testable predictions for the future Square Kilometre Array (SKA).",
+      "url": "https://phys.org/news/2026-12-dark-cosmic-reionization.html",
       "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Tue, 01 Dec 2026 21:00:03 EST",
+      "date": "Wed, 02 Dec 2026 17:20:06 EST",
+      "category": "Dark Matter",
+      "quality": 3,
+      "summary": "A new theoretical study from the Shanghai Astronomical Observatory explores how dark matter may be hidden within cosmic reionization, offering fresh insights into this cosmic mystery."
+    },
+    {
+      "title": "Dehydrated &#039;water bears&#039; may be able to survive a millennium on Mars",
+      "description": "A stubby creature no bigger than the period at the end of this sentence is a pioneer for life beyond Earth, according to a team co-led by scientists at Penn State. The lumbering, microscopic animals called tardigrades, which are studied by the researchers to test the limits of survival across the cosmos, can endure extreme temperatures, starvation, the vacuum of space and more.",
+      "url": "https://phys.org/news/2026-12-dehydrated-survive-millennium-mars.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Wed, 02 Dec 2026 17:00:07 EST",
       "category": "Futurism",
       "quality": 3,
-      "summary": "Commercial companies are now manufacturing specialized medicines in the microgravity environment of space and returning them to Earth, opening new possibilities for pharmaceutical innovation."
+      "summary": "Tardigrades (water bears) show remarkable resilience and could potentially survive extended periods on Mars, making them pioneers for studying extraterrestrial life."
     },
     {
-      "title": "When sunspots collide: Simulation captures massive solar explosions",
-      "description": "Colliding sunspots create vast amounts of energy that can fuel some of the strongest explosions produced by the sun, according to a comprehensive new simulation of a series of solar flares that includes an incredibly powerful X-class flare.",
-      "url": "https://phys.org/news/2026-12-sunspots-collide-simulation-captures-massive.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Tue, 01 Dec 2026 19:00:08 EST",
-      "category": "Solar System",
-      "quality": 3,
-      "summary": "New simulations reveal that colliding sunspots generate enormous amounts of energy that fuel powerful solar explosions, advancing our understanding of solar dynamics."
-    },
-    {
-      "title": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
-      "description": "A spectacular photograph taken in Brazil captures the Milky Way forming what appears to be a giant cosmic eye. Colorful nebulae and dark dust lanes illuminate the sky above a landscape of white sand dunes and dark lagoons. Clever framing and wide-angle photography create the extraordinary illusion of an eye that is half celestial and half terrestrial.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129061045.htm",
+      "title": "A star exploded nearly 850 years ago but somehow survived",
+      "description": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots resembling pearls on a string, each spanning several times the width of our solar system’s planetary region. A surviving “zombie star” sits almost perfectly at its center, providing intriguing clues about the rare explosion.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
       "source": "Space & Time News -- ScienceDaily",
-      "date": "Wed, 02 Dec 2026 07:58:22 EST",
-      "category": "Astronomy",
+      "date": "Tue, 01 Dec 2026 08:26:31 EST",
+      "category": "Astrophysics",
       "quality": 3,
-      "summary": "A striking photograph captured in Brazil shows the Milky Way appearing as a cosmic eye in a remarkable celestial illusion."
+      "summary": "Astronomers capture exceptional new details of a mysterious supernova remnant from a stellar explosion nearly 850 years ago, revealing surprising information about its survival."
     },
     {
       "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
@@ -270,7 +240,7 @@
       "date": "Sun, 29 Nov 2026 07:55:28 EST",
       "category": "Solar System",
       "quality": 3,
-      "summary": "New analysis reveals that Martian polar ice contains significantly less dust than previously believed, offering fresh insights into Mars' climate and geology."
+      "summary": "New analysis reveals that ice at Mars' north pole contains significantly less dust than previously thought, providing valuable insights for future Mars exploration."
     },
     {
       "title": "Deep beneath Australia, hidden caves could unlock the secrets of alien worlds",
@@ -280,7 +250,27 @@
       "date": "Thu, 26 Nov 2026 06:06:15 EST",
       "category": "Futurism",
       "quality": 3,
-      "summary": "Scientists have decoded the mystery of strange trenches beneath Australia's Nullarbor Plain, revealing underground features that could help understand alien worlds."
+      "summary": "Scientists have solved the mystery of unusual trenches across Australia's Nullarbor Plain, with findings applicable to understanding geological formations on other worlds. This research enhances our ability to study and predict alien planetary geology."
+    },
+    {
+      "title": "On this day in space! Dec. 2, 1995: NASA launches SOHO satellite to watch the sun like never before",
+      "description": "On Dec. 2, 1995, NASA launched the Solar and Heliospheric Observatory, also known as SOHO, on an ongoing mission to study the sun. Here's why it still matters.",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-2-2026",
+      "source": "Latest from Space.com",
+      "date": "Wed, 02 Dec 2026 19:25:07 +0000",
+      "category": "NASA",
+      "quality": 3,
+      "summary": "On December 2, 1995, NASA launched the Solar and Heliospheric Observatory (SOHO) to study the sun with unprecedented capability. This landmark mission continues providing revolutionary insights into solar physics and space weather."
+    },
+    {
+      "title": "Could satellites be made of wood? 'ArboSat' experiment arrives at ISS for an in-space test",
+      "description": "Compressed wood could one day replace aluminum in satellites, reducing the amount of toxic reentry pollution.",
+      "url": "https://www.space.com/space-exploration/satellites/could-satellites-be-made-of-wood-arbosat-experiment-arrives-at-iss-for-an-in-space-test",
+      "source": "Latest from Space.com",
+      "date": "Wed, 02 Dec 2026 18:00:00 +0000",
+      "category": "SpaceX",
+      "quality": 3,
+      "summary": "An innovative ArboSat experiment aboard the ISS tests compressed wood as a sustainable satellite material, potentially replacing aluminum. This breakthrough could dramatically reduce toxic reentry pollution and advance sustainable space technology."
     },
     {
       "title": "Can Russia make a lunar comeback in 2028? What to know about the Luna-26 moon mission",
@@ -290,7 +280,7 @@
       "date": "Wed, 02 Dec 2026 13:00:00 +0000",
       "category": "Missions",
       "quality": 3,
-      "summary": "Russia plans to return to the Moon by decade's end with the Luna-26 lunar orbiter mission as part of renewed lunar exploration efforts."
+      "summary": "Russia plans the Luna-26 lunar orbiter mission targeting a return to the moon by the end of the decade. This ambitious mission represents renewed international interest in lunar exploration and scientific discovery."
     }
   ]
 }
