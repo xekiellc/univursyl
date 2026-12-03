@@ -1,7 +1,17 @@
 {
-  "generated": "2026-12-03T18:46:56.515Z",
-  "count": 30,
+  "generated": "2026-12-03T22:46:20.204Z",
+  "count": 23,
   "articles": [
+    {
+      "title": "After More Than 8 Years and Nine Flybys, Bepi-Colombo is Orbiting Mercury",
+      "description": "Bepi-Colombo is finally in orbit around Mercury. The combined ESA/JAXA mission features a unique two-orbiter design. Among the many question it hopes to answer is the mystery of Mercury's shrinkage.",
+      "url": "https://www.universetoday.com/articles/after-more-than-8-years-and-nine-flybys-bepi-colombo-is-orbiting-mercury",
+      "source": "Universe Today",
+      "date": "Thu, 03 Dec 2026 20:57:35 +0000",
+      "category": "Missions",
+      "quality": 5,
+      "summary": "After more than eight years and nine strategic flybys, the ESA/JAXA Bepi-Colombo mission has successfully entered orbit around Mercury, marking a landmark achievement in planetary exploration. This dual-orbiter spacecraft will revolutionize our understanding of the Sun's innermost planet."
+    },
     {
       "title": "NASA's DART Mission Created a Huge Crater on the Asteroid Dimorphos",
       "description": "After NASA launched its DART mission to slam into the asteroid Dimorphos, the ESA launched its complementary Hera mission. Hera has now reached Dimorphos and its larger binary partner Didymos, and has returned its first images. The images show that DART flatttened one side of Dimorphos, left a stadium-sized crater, and may have launched hundreds of boulders into orbit.",
@@ -10,7 +20,17 @@
       "date": "Wed, 02 Dec 2026 17:56:17 +0000",
       "category": "Missions",
       "quality": 5,
-      "summary": "NASA's DART mission successfully creates a massive crater on asteroid Dimorphos, demonstrating planetary defense capabilities as the complementary Hera mission follows."
+      "summary": "NASA's groundbreaking DART mission successfully impacted asteroid Dimorphos, creating a massive crater and demonstrating planetary defense technology, with ESA's complementary Hera mission following to assess the results. This landmark achievement proves humanity can alter asteroid trajectories to protect Earth."
+    },
+    {
+      "title": "Designing the \"Eyes\" of NASA’s Next Great Space Telescope",
+      "description": "The upcoming Habitable Worlds Observatory (HWO) telescope has a lot on its plate. In addition to searching for signs of life on Earth-sized planets around nearby stars, it also needs to explore everything from the earliest galaxies to the ocean moons in our own solar system. To do all of that, it will need some great instrumentation, and its main instrument, known as the High Resolution Imager (HRI), was recently described in a design study posted in preprint form on arXiv by Vincent Van Eylen at University College London and Richard Massey of Durham University and their team of astronomers and engineers.",
+      "url": "https://www.universetoday.com/articles/designing-the-eyes-of-nasas-next-great-space-telescope",
+      "source": "Universe Today",
+      "date": "Wed, 02 Dec 2026 17:55:33 +0000",
+      "category": "NASA",
+      "quality": 5,
+      "summary": "NASA's upcoming Habitable Worlds Observatory (HWO) telescope represents a major advancement in space exploration technology designed to search for signs of habitable exoplanets."
     },
     {
       "title": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
@@ -18,19 +38,9 @@
       "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
       "source": "Space & Time News -- ScienceDaily",
       "date": "Wed, 02 Dec 2026 07:40:02 EST",
-      "category": "NASA",
+      "category": "Missions",
       "quality": 5,
-      "summary": "NASA's Europa Clipper performs a critical Earth flyby maneuver on its journey to Jupiter's moon Europa, preparing for groundbreaking exploration of a potentially habitable alien ocean."
-    },
-    {
-      "title": "NASA's Europa Clipper slingshots around Earth today on its way to the Jupiter system",
-      "description": "Europa Clipper will fly by Earth on Thursday (Dec. 3) and test out its instruments ahead of its historic arrival at Jupiter’s moon.",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/nasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system",
-      "source": "Latest from Space.com",
-      "date": "Thu, 03 Dec 2026 11:00:00 +0000",
-      "category": "NASA",
-      "quality": 5,
-      "summary": "NASA's groundbreaking Europa Clipper mission performs a critical Earth flyby to test its instruments before beginning its historic exploration of Jupiter's mysterious moon."
+      "summary": "NASA's Europa Clipper spacecraft is performing an Earth flyby maneuver to redirect itself toward Jupiter and investigate the hidden ocean beneath Europa's icy surface."
     },
     {
       "title": "I Am Artemis: Patricia Ortiz",
@@ -40,7 +50,7 @@
       "date": "Thu, 03 Dec 2026 17:00:00 +0000",
       "category": "NASA",
       "quality": 4,
-      "summary": "Patricia Ortiz played a crucial role in the Artemis II mission as the Orion capsule successfully reentered Earth's atmosphere during this historic test flight."
+      "summary": "Patricia Ortiz played a crucial role during the historic Artemis II test flight, monitoring the Orion capsule's reentry into Earth's atmosphere. Her work exemplifies the dedication of NASA teams advancing human spaceflight exploration."
     },
     {
       "title": "Zapping Moon Dirt With Electricity Could Keep Future Astronauts Breathing",
@@ -50,7 +60,7 @@
       "date": "Thu, 03 Dec 2026 18:18:22 +0000",
       "category": "Futurism",
       "quality": 4,
-      "summary": "Scientists explore innovative methods using electrical charge to extract oxygen from lunar regolith, enabling sustainable life support for future Moon missions."
+      "summary": "Innovative technology using electrical charges on lunar regolith could enable future astronauts to generate oxygen directly from Moon dirt, reducing the need for heavy resupply missions. This breakthrough promises to make lunar habitation more sustainable and efficient."
     },
     {
       "title": "A Dim, Long-Lasting Supernova That Defies Expectations",
@@ -60,7 +70,7 @@
       "date": "Thu, 03 Dec 2026 13:52:45 +0000",
       "category": "Astrophysics",
       "quality": 4,
-      "summary": "Astronomers discover an unusually dim and long-lasting Type Ia supernova that challenges existing models of white dwarf explosions and stellar evolution."
+      "summary": "Astronomers have discovered an unusually dim and long-lasting Type Ia supernova that challenges existing models of white dwarf explosions and cosmic distance measurement. This unexpected finding opens new avenues for understanding stellar endpoints."
     },
     {
       "title": "A Supernova's First Flash Lights Up Its Complex Surroundings",
@@ -70,47 +80,7 @@
       "date": "Wed, 02 Dec 2026 20:00:37 +0000",
       "category": "Astrophysics",
       "quality": 4,
-      "summary": "Detailed study of a supernova's shock breakout illuminates its complex surroundings, providing rare observational insights into stellar explosion dynamics."
-    },
-    {
-      "title": "Designing the \"Eyes\" of NASA’s Next Great Space Telescope",
-      "description": "The upcoming Habitable Worlds Observatory (HWO) telescope has a lot on its plate. In addition to searching for signs of life on Earth-sized planets around nearby stars, it also needs to explore everything from the earliest galaxies to the ocean moons in our own solar system. To do all of that, it will need some great instrumentation, and its main instrument, known as the High Resolution Imager (HRI), was recently described in a design study posted in preprint form on arXiv by Vincent Van Eylen at University College London and Richard Massey of Durham University and their team of astronomers and engineers.",
-      "url": "https://www.universetoday.com/articles/designing-the-eyes-of-nasas-next-great-space-telescope",
-      "source": "Universe Today",
-      "date": "Wed, 02 Dec 2026 17:55:33 +0000",
-      "category": "NASA",
-      "quality": 4,
-      "summary": "Engineers design advanced optical systems for NASA's upcoming Habitable Worlds Observatory, a next-generation telescope designed to search for signs of life on exoplanets."
-    },
-    {
-      "title": "A 30-Year Movie of Tycho's Supernova's Expanding Blast Wave",
-      "description": "Tycho Brahe was an astronomer from before the invention of the telescope, known for his strong observational skills. He observed a supernova explosion in 1572 and now it's named after him. Tycho's supernova remnant is only several thousand light years away and has been extensively observed as its shock wave travels outward. Now there's a new movie of the SNR's expansion based on 30 years of observations from Chandra and other observatories.",
-      "url": "https://www.universetoday.com/articles/a-30-year-movie-of-tychos-supernovas-expanding-blast-wave",
-      "source": "Universe Today",
-      "date": "Tue, 01 Dec 2026 18:07:40 +0000",
-      "category": "Astronomy",
-      "quality": 4,
-      "summary": "A 30-year observational study captures the expanding blast wave of Tycho's supernova, providing unprecedented insights into stellar explosions and their evolution over decades."
-    },
-    {
-      "title": "Hundreds of black holes are revealing secrets of the universe",
-      "description": "Gravitational waves are ripples in spacetime, created by massive accelerating objects. They are particularly powerful when extremely dense objects, like black holes, orbit one another and collide. These waves were long deemed undetectable. They were even dismissed as mathematical coordinate artifacts and thought to be too weak to measure.",
-      "url": "https://phys.org/news/2026-12-hundreds-black-holes-revealing-secrets.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Wed, 02 Dec 2026 20:20:01 EST",
-      "category": "Black Holes",
-      "quality": 4,
-      "summary": "Hundreds of black holes detected through gravitational waves are revealing fundamental secrets about the universe and advancing our understanding of extreme cosmic objects."
-    },
-    {
-      "title": "Phosphorus compounds in Bennu samples hint at how organic molecules may have formed for life on Earth",
-      "description": "Samples from asteroid Bennu contain an important compound for the formation of life, according to international researchers, who say the presence of phosphorus compounds on Bennu provides more evidence that they can be created inorganically. The compounds, known as phosphoesters, are important components of the individual building blocks of DNA known as nucleotides, and other important molecules for life.",
-      "url": "https://phys.org/news/2026-12-phosphorus-compounds-bennu-samples-hint.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Wed, 02 Dec 2026 19:10:01 EST",
-      "category": "Missions",
-      "quality": 4,
-      "summary": "Phosphorus compounds discovered in samples from asteroid Bennu suggest how organic molecules essential for life may have formed on early Earth."
+      "summary": "Astrophysicists have used advanced techniques to study a supernova's shock breakout—its first light—revealing complex structures in its surroundings that were previously difficult to observe. This research provides unprecedented insight into the violent birth of stellar explosions."
     },
     {
       "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
@@ -120,7 +90,7 @@
       "date": "Tue, 01 Dec 2026 22:25:23 EST",
       "category": "Futurism",
       "quality": 4,
-      "summary": "Scientists successfully grow potatoes in simulated lunar soil using recycled organic waste, demonstrating a viable approach for future lunar agriculture and long-term habitation."
+      "summary": "Scientists successfully demonstrate the ability to grow potatoes in simulated lunar soil using recycled organic waste, paving the way for sustainable food production during future Moon missions."
     },
     {
       "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
@@ -130,7 +100,17 @@
       "date": "Thu, 03 Dec 2026 04:34:08 EST",
       "category": "Exoplanets",
       "quality": 4,
-      "summary": "Astronomers discover a rare triple-star system just 28 light-years away that challenges conventional planetary formation models, expanding our understanding of stellar systems."
+      "summary": "Astronomers discover a rare triple-star system just 28 light-years from Earth that challenges existing theoretical models of stellar formation and planetary dynamics."
+    },
+    {
+      "title": "A star exploded nearly 850 years ago but somehow survived",
+      "description": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots resembling pearls on a string, each spanning several times the width of our solar system’s planetary region. A surviving “zombie star” sits almost perfectly at its center, providing intriguing clues about the rare explosion.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Tue, 01 Dec 2026 08:26:31 EST",
+      "category": "Astrophysics",
+      "quality": 4,
+      "summary": "New high-resolution observations of a supernova remnant from an 850-year-old stellar explosion reveal a star that mysteriously survived its own detonation."
     },
     {
       "title": "Black hole collisions may obey a surprisingly simple law of nature",
@@ -140,27 +120,17 @@
       "date": "Sun, 29 Nov 2026 06:03:12 EST",
       "category": "Black Holes",
       "quality": 4,
-      "summary": "Physicists have discovered a surprisingly elegant mathematical principle governing black hole collisions, one of the universe's most extreme and violent phenomena."
+      "summary": "Physicists discover that black hole collisions may follow a surprisingly simple natural law, advancing understanding of the universe's most violent phenomena."
     },
     {
-      "title": "Dark energy may emerge from the same force that holds the universe together",
-      "description": "For decades, scientists have hunted new physics to explain dark energy, the mysterious force driving the universe's accelerated expansion, but the answer could have been under their noses the whole time.",
-      "url": "https://www.space.com/astronomy/dark-universe/dark-energy-may-emerge-from-the-same-force-that-holds-the-universe-together",
+      "title": "On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth",
+      "description": "On Dec. 3, 2014, Japan launched the Hayabusa2 spacecraft on a mission to fetch a sample from an asteroid. Here's why it mattered.",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026",
       "source": "Latest from Space.com",
-      "date": "Wed, 02 Dec 2026 20:00:00 +0000",
-      "category": "Cosmology",
+      "date": "Thu, 03 Dec 2026 20:54:01 +0000",
+      "category": "Missions",
       "quality": 4,
-      "summary": "Scientists propose a revolutionary theory that dark energy and the fundamental force binding the universe together may originate from the same source."
-    },
-    {
-      "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
-      "description": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five years [&#8230;]",
-      "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
-      "source": "NASA",
-      "date": "Thu, 03 Dec 2026 18:00:00 +0000",
-      "category": "NASA",
-      "quality": 3,
-      "summary": "NASA's hybrid jet engine project with industry partners achieves successful milestones in developing more efficient aircraft propulsion technology."
+      "summary": "Japan's Hayabusa2 spacecraft, launched on December 3, 2014, successfully executed a historic mission to collect and return asteroid samples to Earth."
     },
     {
       "title": "Astronaut Installs IROSA",
@@ -168,9 +138,9 @@
       "url": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
       "source": "NASA",
       "date": "Thu, 03 Dec 2026 15:40:36 +0000",
-      "category": "Missions",
+      "category": "NASA",
       "quality": 3,
-      "summary": "NASA astronaut Anil Menon successfully installs a Roll-Out Solar Array panel on the International Space Station, enhancing the station's power capabilities."
+      "summary": "NASA astronaut Anil Menon successfully installed an undeployed International Space Station Roll-Out Solar Array (IROSA) panel, enhancing the station's power generation capabilities. This upgrade represents continued progress in maintaining and improving humanity's orbital outpost."
     },
     {
       "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
@@ -180,7 +150,7 @@
       "date": "Thu, 03 Dec 2026 07:56:43 +0000",
       "category": "Missions",
       "quality": 3,
-      "summary": "The Curiosity rover conducts extensive scientific investigations on Mars during sols 5084-5090, with the team planning thanksgiving-themed research activities."
+      "summary": "The Curiosity rover's latest operations on Mars include exciting scientific investigations, with research scientist Catherine O'Connell-Cooper leading strategic planning for the mission. The rover continues to deliver groundbreaking discoveries from the Martian surface."
     },
     {
       "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
@@ -190,17 +160,7 @@
       "date": "Thu, 03 Dec 2026 07:12:31 +0000",
       "category": "Missions",
       "quality": 3,
-      "summary": "Curiosity rover's research team investigates layered geological structures on Mars, advancing understanding of the planet's subsurface composition and history."
-    },
-    {
-      "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
-      "description": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and successful mission.&#160;&#160; The evening began with remarks from [&#8230;]",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
-      "source": "NASA",
-      "date": "Wed, 02 Dec 2026 20:22:56 +0000",
-      "category": "Missions",
-      "quality": 3,
-      "summary": "Expedition 74 crew members gather to reflect on their International Space Station mission and celebrate the collaborative efforts of teams supporting their work."
+      "summary": "Research scientist Amelie Roberts reports on Curiosity's investigation of layered geological structures on Mars, advancing our understanding of the planet's composition and history. The rover's ongoing analysis reveals new insights into Martian geology."
     },
     {
       "title": "Colliding Sunspots Generate Powerful Flares",
@@ -210,7 +170,7 @@
       "date": "Thu, 03 Dec 2026 18:04:41 +0000",
       "category": "Astrophysics",
       "quality": 3,
-      "summary": "Research reveals how colliding sunspots generate powerful solar flares and coronal mass ejections, deepening understanding of solar magnetic field dynamics."
+      "summary": "Scientists have made new discoveries about how the Sun's magnetic fields generate sunspots, flares, and coronal mass ejections, deepening our understanding of stellar dynamics. These insights advance solar physics and space weather prediction."
     },
     {
       "title": "How an Ancient Asteroid Cooked Interstellar Chemicals Before Crashing Onto a UK Driveway",
@@ -220,57 +180,17 @@
       "date": "Wed, 02 Dec 2026 18:05:41 +0000",
       "category": "Astronomy",
       "quality": 3,
-      "summary": "An ancient asteroid that crashed in the UK provides a remarkable specimen showing how interstellar chemical compounds were transformed during space travel."
+      "summary": "An ancient asteroid that struck the UK in 2021 carried interstellar chemicals that were heated during its journey through space, providing a rare sample of pre-solar material. This meteorite offers extraordinary clues about the chemical composition of the early universe."
     },
     {
-      "title": "Simulations reveal the likely fate of Mercury&#039;s ejected mantle",
-      "description": "Through new simulations, a team of astronomers in the U.K. has gathered promising evidence that Mercury was once far more massive than it is today and that much of its mantle was stripped away by a dramatic impact in the distant past. Led by Tuhin Ghosh at the University of Cambridge, the team&#039;s calculations suggest that collisions within the mantle ejected by the impact would have broken the material down into tiny dust grains, which were then swept out into space before they could fall back onto the planet.",
-      "url": "https://phys.org/news/2026-12-simulations-reveal-fate-mercury-ejected.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Thu, 03 Dec 2026 13:10:04 EST",
-      "category": "Solar System",
-      "quality": 3,
-      "summary": "New simulations suggest Mercury was once larger and lost its mantle, revealing important clues about the solar system's early planetary formation and evolution."
-    },
-    {
-      "title": "Milky Way&#039;s gravity is quietly making &#039;hot Jupiters,&#039; study finds",
-      "description": "The gentle gravitational pull of the galaxy on widely separated pairs of stars could explain up to 40% of \"hot Jupiters\" and some of the planets that drift between the stars, according to astronomers from Monash University and Australian Astronomical Optics, Macquarie University.",
-      "url": "https://phys.org/news/2026-12-milky-gravity-quietly-hot-jupiters.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Thu, 03 Dec 2026 13:10:02 EST",
-      "category": "Exoplanets",
-      "quality": 3,
-      "summary": "Research shows the Milky Way's gravity may explain up to 40% of 'hot Jupiter' exoplanets, demonstrating how galactic dynamics shape planetary systems."
-    },
-    {
-      "title": "How dark matter could hide in cosmic reionization",
-      "description": "A new study led by the Shanghai Astronomical Observatory of the Chinese Academy of Sciences has established a theoretical framework that connects the properties of dark matter to early galaxy formation and to observables of cosmic reionization. The researchers tested the framework&#039;s physical implications against extensive numerical simulations and existing observational data sets and proposed a new strategy for probing dark matter with neutral hydrogen 21-cm measurements, yielding testable predictions for the future Square Kilometre Array (SKA).",
-      "url": "https://phys.org/news/2026-12-dark-cosmic-reionization.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Wed, 02 Dec 2026 17:20:06 EST",
-      "category": "Dark Matter",
-      "quality": 3,
-      "summary": "A new theoretical framework reveals how dark matter may interact with cosmic reionization, opening new avenues for understanding dark matter's role in the early universe."
-    },
-    {
-      "title": "Dehydrated &#039;water bears&#039; may be able to survive a millennium on Mars",
-      "description": "A stubby creature no bigger than the period at the end of this sentence is a pioneer for life beyond Earth, according to a team co-led by scientists at Penn State. The lumbering, microscopic animals called tardigrades, which are studied by the researchers to test the limits of survival across the cosmos, can endure extreme temperatures, starvation, the vacuum of space and more.",
-      "url": "https://phys.org/news/2026-12-dehydrated-survive-millennium-mars.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Wed, 02 Dec 2026 17:00:07 EST",
-      "category": "Futurism",
-      "quality": 3,
-      "summary": "Tardigrades (water bears) may survive extended periods on Mars in dehydrated form, offering promising insights for future life support systems on the Red Planet."
-    },
-    {
-      "title": "A star exploded nearly 850 years ago but somehow survived",
-      "description": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots resembling pearls on a string, each spanning several times the width of our solar system’s planetary region. A surviving “zombie star” sits almost perfectly at its center, providing intriguing clues about the rare explosion.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+      "title": "Galileo may have built a remarkable telescope that history forgot",
+      "description": "A forgotten 1666 manuscript may reveal a previously unknown technological achievement by Galileo Galilei. A researcher discovered detailed descriptions and drawings of a four-lens telescope explicitly attributed to the famous scientist. If confirmed, the finding would push back the known history of four-lens telescopes by more than a decade. It could also provide unprecedented insight into Galileo’s experiments with optical technology.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
       "source": "Space & Time News -- ScienceDaily",
-      "date": "Tue, 01 Dec 2026 08:26:31 EST",
-      "category": "Astrophysics",
+      "date": "Wed, 02 Dec 2026 20:50:52 EST",
+      "category": "Astronomy",
       "quality": 3,
-      "summary": "A mysterious supernova remnant from an explosion 850 years ago reveals a star that survived its own explosion, providing rare insights into stellar death and rebirth."
+      "summary": "A newly discovered 1666 manuscript may reveal an unknown technological achievement by Galileo involving an advanced telescope design previously lost to history."
     },
     {
       "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
@@ -280,7 +200,27 @@
       "date": "Sun, 29 Nov 2026 07:55:28 EST",
       "category": "Solar System",
       "quality": 3,
-      "summary": "New analysis reveals Mars' north polar ice is significantly cleaner than previously thought, potentially unlocking fresh insights into Martian geology and climate history."
+      "summary": "New analysis reveals that ice deposits at Mars' north pole contain significantly less dust than previously thought, offering fresh insights into the planet's geological history."
+    },
+    {
+      "title": "Tiny tardigrades could survive on Mars for 1,000 years, scientists say",
+      "description": "Tardigrades, which are gummy-bear-like microscopic creatures, could persist for a millennium on Mars as long as they face favorable conditions.",
+      "url": "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say",
+      "source": "Latest from Space.com",
+      "date": "Thu, 03 Dec 2026 22:00:00 +0000",
+      "category": "Futurism",
+      "quality": 3,
+      "summary": "Research suggests tardigrades, microscopic resilient organisms, could survive on Mars for up to 1,000 years, opening possibilities for microbial life detection studies."
+    },
+    {
+      "title": "Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn",
+      "description": "Amazon has ordered 120 launches on Blue Origin's New Glenn rocket, which will help build and maintain the Amazon Leo broadband constellation in low Earth orbit.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn",
+      "source": "Latest from Space.com",
+      "date": "Thu, 03 Dec 2026 20:00:00 +0000",
+      "category": "SpaceX",
+      "quality": 3,
+      "summary": "Amazon commits to purchasing 120 launches on Blue Origin's New Glenn rocket to deploy and maintain its ambitious Amazon Leo broadband satellite constellation."
     },
     {
       "title": "Robotic arm snags cargo spacecraft high above Earth | Space photo of the day for Dec. 3, 2026",
@@ -290,17 +230,7 @@
       "date": "Thu, 03 Dec 2026 15:00:00 +0000",
       "category": "Missions",
       "quality": 3,
-      "summary": "Astronauts successfully conduct a complex robotic arm maneuver to capture a cargo spacecraft in orbit above Earth, showcasing precision spaceflight operations."
-    },
-    {
-      "title": "On this day in space! Dec. 2, 1995: NASA launches SOHO satellite to watch the sun like never before",
-      "description": "On Dec. 2, 1995, NASA launched the Solar and Heliospheric Observatory, also known as SOHO, on an ongoing mission to study the sun. Here's why it still matters.",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-2-2026",
-      "source": "Latest from Space.com",
-      "date": "Wed, 02 Dec 2026 19:25:07 +0000",
-      "category": "NASA",
-      "quality": 3,
-      "summary": "NASA's SOHO satellite, launched in 1995, revolutionized solar observation with an ongoing mission to study the sun and heliosphere in unprecedented detail."
+      "summary": "Astronauts successfully capture a cargo spacecraft using a robotic arm in a delicate orbital maneuver above Earth. This demonstrates the precision and coordination required for modern space station resupply operations."
     }
   ]
 }
