@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T14:46:34.726Z",
-  "count": 21,
+  "generated": "2026-12-03T18:46:56.515Z",
+  "count": 18,
   "videos": [
     {
       "videoId": "oPgE-ECuJEs",
@@ -181,36 +181,6 @@
       "date": "2026-11-19T20:15:33Z",
       "thumbnail": "https://img.youtube.com/vi/1zvKzVyP8XA/maxresdefault.jpg",
       "url": "https://www.youtube.com/watch?v=1zvKzVyP8XA"
-    },
-    {
-      "videoId": "zXiB0zTzark",
-      "title": "The Moon Is Almost Half Oxygen",
-      "description": "Nearly half the Moon's rocky material is oxygen by mass, but it isn't breathable air. It's locked inside minerals and could become ...",
-      "channel": "Isaac Arthur",
-      "channelId": "UCZFipeZtQM5CKUjx6grh54g",
-      "date": "2026-12-01T19:00:14Z",
-      "thumbnail": "https://img.youtube.com/vi/zXiB0zTzark/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=zXiB0zTzark"
-    },
-    {
-      "videoId": "YsudvTe7gmc",
-      "title": "What Is a No Space Vacuum?",
-      "description": "A normal vacuum is space without particles. But some quantum-gravity models begin with something stranger: no ordinary space ...",
-      "channel": "Isaac Arthur",
-      "channelId": "UCZFipeZtQM5CKUjx6grh54g",
-      "date": "2026-11-24T19:00:32Z",
-      "thumbnail": "https://img.youtube.com/vi/YsudvTe7gmc/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=YsudvTe7gmc"
-    },
-    {
-      "videoId": "MyJ9zJznAWM",
-      "title": "How Early Could Civilizations Appear in the Universe?",
-      "description": "The universe may have been ready for intelligent life long before Earth existed. How early could the first civilization have ...",
-      "channel": "Isaac Arthur",
-      "channelId": "UCZFipeZtQM5CKUjx6grh54g",
-      "date": "2026-11-24T13:59:31Z",
-      "thumbnail": "https://img.youtube.com/vi/MyJ9zJznAWM/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=MyJ9zJznAWM"
     }
   ]
 }
