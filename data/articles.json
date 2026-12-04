@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T06:46:49.929Z",
-  "count": 24,
+  "generated": "2026-12-04T10:46:13.243Z",
+  "count": 28,
   "articles": [
     {
       "title": "After More Than 8 Years and Nine Flybys, Bepi-Colombo is Orbiting Mercury",
@@ -10,7 +10,27 @@
       "date": "Thu, 03 Dec 2026 20:57:35 +0000",
       "category": "Missions",
       "quality": 5,
-      "summary": "After over eight years and nine gravity assists, BepiColombo achieves its historic orbit around Mercury in a groundbreaking ESA/JAXA collaboration. This landmark achievement unlocks unprecedented scientific discoveries about the solar system's innermost world."
+      "summary": "After over 8 years and nine flybys, the ESA/JAXA Bepi-Colombo mission successfully enters orbit around Mercury. This landmark achievement unlocks new scientific discoveries about the solar system's innermost world."
+    },
+    {
+      "title": "NASA&#039;s Europa Clipper buzzes Earth on its way to Jupiter and its icy moon",
+      "description": "NASA&#039;s Europa Clipper buzzed Earth on Thursday on its way to Jupiter&#039;s icy moon, where an underground ocean could hold the tantalizing ingredients for life.",
+      "url": "https://phys.org/news/2026-12-nasa-europa-clipper-earth-jupiter.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Fri, 04 Dec 2026 04:19:27 EST",
+      "category": "NASA",
+      "quality": 5,
+      "summary": "NASA's Europa Clipper completes an Earth gravity assist on its landmark mission to Jupiter's moon Europa, which harbors a potentially habitable subsurface ocean."
+    },
+    {
+      "title": "Hundreds of black holes are revealing secrets of the universe",
+      "description": "Gravitational waves are ripples in spacetime, created by massive accelerating objects. They are particularly powerful when extremely dense objects, like black holes, orbit one another and collide. These waves were long deemed undetectable. They were even dismissed as mathematical coordinate artifacts and thought to be too weak to measure.",
+      "url": "https://phys.org/news/2026-12-hundreds-black-holes-revealing-secrets.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Wed, 02 Dec 2026 20:20:01 EST",
+      "category": "Black Holes",
+      "quality": 5,
+      "summary": "Hundreds of black hole detections through gravitational waves are unveiling fundamental secrets about the universe and extreme cosmic phenomena."
     },
     {
       "title": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
@@ -18,9 +38,9 @@
       "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
       "source": "Space & Time News -- ScienceDaily",
       "date": "Wed, 02 Dec 2026 07:40:02 EST",
-      "category": "Missions",
+      "category": "NASA",
       "quality": 5,
-      "summary": "NASA's Europa Clipper spacecraft is performing a gravity assist flyby of Earth en route to Jupiter's moon Europa, home to a hidden subsurface ocean. This landmark mission will conduct unprecedented close-up studies of one of the solar system's most promising candidates for extraterrestrial life."
+      "summary": "NASA's Europa Clipper performs a critical Earth gravity assist maneuver, advancing toward Jupiter's moon Europa and its subsurface alien ocean."
     },
     {
       "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
@@ -28,9 +48,9 @@
       "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
       "source": "NASA",
       "date": "Fri, 04 Dec 2026 05:05:00 +0000",
-      "category": "Missions",
+      "category": "Astronomy",
       "quality": 4,
-      "summary": "BepiColombo captures stunning northern views of Mercury during its groundbreaking ESA/JAXA mission. The spacecraft's unique observations reveal new details about the solar system's innermost planet."
+      "summary": "BepiColombo captures stunning northern views of Mercury during its historic orbital mission. This ESA/JAXA collaboration provides unprecedented perspectives of the solar system's innermost planet."
     },
     {
       "title": "I Am Artemis: Patricia Ortiz",
@@ -40,7 +60,7 @@
       "date": "Thu, 03 Dec 2026 17:00:00 +0000",
       "category": "NASA",
       "quality": 4,
-      "summary": "Patricia Ortiz played a critical role in NASA's historic Artemis II test flight, monitoring the Orion capsule's reentry. Her work represents the dedication behind humanity's return to lunar exploration."
+      "summary": "Patricia Ortiz played a critical role in the historic Artemis II test flight, monitoring the Orion capsule's reentry. Her work advances NASA's mission to return humans to the Moon."
     },
     {
       "title": "Searching for the \"Fingerprints\" of Dark Matter in the Universe",
@@ -50,7 +70,17 @@
       "date": "Fri, 04 Dec 2026 01:30:50 +0000",
       "category": "Dark Matter",
       "quality": 4,
-      "summary": "Physicists have developed new methods to detect dark matter's subtle signatures through its gravitational effects on galaxies and galaxy clusters. This breakthrough brings us closer to understanding the universe's invisible architecture."
+      "summary": "Physicists have developed new methods to detect dark matter's subtle signatures within galaxies and galaxy clusters. This breakthrough brings us closer to unveiling one of the universe's greatest mysteries."
+    },
+    {
+      "title": "Zapping Moon Dirt With Electricity Could Keep Future Astronauts Breathing",
+      "description": "Oxygen doesn’t usually seem like it’s heavy. But when you have to haul literal tons of it up to the Moon for astronauts to breathe and power their rockets, it quickly becomes apparent that it’d be better not to. Enter the idea of in-situ resource utilization (ISRU), where scientists and engineers make use of the resources available in space – and in this particular case, the massive amount of oxygen held in the “dirt” on the Moon. Back in July, a team from NASA and Lunar Resources, Inc., a Houston-based startup, presented a paper to the International Conference on Environmental Systems about their first-ever successful mass production of oxygen from simulated lunar dirt using a technique called Molten Regolith Electrolysis (MRE).",
+      "url": "https://www.universetoday.com/articles/zapping-moon-dirt-with-electricity-could-keep-future-astronauts-breathing",
+      "source": "Universe Today",
+      "date": "Thu, 03 Dec 2026 18:18:22 +0000",
+      "category": "Futurism",
+      "quality": 4,
+      "summary": "Scientists develop innovative methods to generate oxygen from lunar regolith using electrical currents, promising sustainable life support for future Moon bases. This technology could revolutionize long-term human lunar exploration."
     },
     {
       "title": "A Dim, Long-Lasting Supernova That Defies Expectations",
@@ -60,7 +90,7 @@
       "date": "Thu, 03 Dec 2026 13:52:45 +0000",
       "category": "Astrophysics",
       "quality": 4,
-      "summary": "Astronomers discover an unexpected dim, long-lasting Type Ia supernova that challenges existing models of white dwarf explosions. This unusual object expands our understanding of stellar death and cosmic distance measurements."
+      "summary": "Astronomers discover a rare Type Ia supernova that defies conventional models of white dwarf explosions. This unexpected observation expands our knowledge of cosmic distance measurements and stellar physics."
     },
     {
       "title": "A Supernova's First Flash Lights Up Its Complex Surroundings",
@@ -70,7 +100,7 @@
       "date": "Wed, 02 Dec 2026 20:00:37 +0000",
       "category": "Astrophysics",
       "quality": 4,
-      "summary": "Detailed observations of a supernova's shock breakout reveal the complex environment surrounding the explosion. This rare glimpse provides critical insights into the mechanisms driving these cosmic events."
+      "summary": "Astrophysicists model a supernova's initial shock breakout to understand the complex environment surrounding stellar explosions. This research illuminates the violent physics that shapes our universe's chemical composition."
     },
     {
       "title": "How an Ancient Asteroid Cooked Interstellar Chemicals Before Crashing Onto a UK Driveway",
@@ -80,7 +110,27 @@
       "date": "Wed, 02 Dec 2026 18:05:41 +0000",
       "category": "Astronomy",
       "quality": 4,
-      "summary": "A massive fireball streaked across Gloucestershire, UK on February 28, 2021, delivering an ancient asteroid containing interstellar chemicals to Earth's surface. This rare meteorite impact provides scientists with pristine samples of cosmic materials formed in space."
+      "summary": "A meteorite that fell in Gloucestershire in 2021 preserved ancient interstellar chemicals, offering insights into the chemical composition of space before impact."
+    },
+    {
+      "title": "Milky Way&#039;s gravity is quietly making &#039;hot Jupiters,&#039; study finds",
+      "description": "The gentle gravitational pull of the galaxy on widely separated pairs of stars could explain up to 40% of \"hot Jupiters\" and some of the planets that drift between the stars, according to astronomers from Monash University and Australian Astronomical Optics, Macquarie University.",
+      "url": "https://phys.org/news/2026-12-milky-gravity-quietly-hot-jupiters.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Thu, 03 Dec 2026 13:10:02 EST",
+      "category": "Exoplanets",
+      "quality": 4,
+      "summary": "Gravitational interactions within the Milky Way may account for up to 40% of 'hot Jupiter' exoplanets, revealing a hidden mechanism of planetary migration."
+    },
+    {
+      "title": "Phosphorus compounds in Bennu samples hint at how organic molecules may have formed for life on Earth",
+      "description": "Samples from asteroid Bennu contain an important compound for the formation of life, according to international researchers, who say the presence of phosphorus compounds on Bennu provides more evidence that they can be created inorganically. The compounds, known as phosphoesters, are important components of the individual building blocks of DNA known as nucleotides, and other important molecules for life.",
+      "url": "https://phys.org/news/2026-12-phosphorus-compounds-bennu-samples-hint.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Wed, 02 Dec 2026 19:10:01 EST",
+      "category": "Missions",
+      "quality": 4,
+      "summary": "Phosphorus compounds discovered in samples from asteroid Bennu suggest crucial pathways for how organic molecules necessary for life may have formed."
     },
     {
       "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
@@ -90,7 +140,7 @@
       "date": "Tue, 01 Dec 2026 22:25:23 EST",
       "category": "Futurism",
       "quality": 4,
-      "summary": "Scientists have successfully grown potatoes in simulated lunar soil using recycled organic waste, demonstrating a promising pathway for future Moon colonization. This breakthrough suggests astronauts could become self-sufficient in food production during long-term lunar missions."
+      "summary": "Scientists successfully cultivate potatoes in simulated lunar soil, demonstrating the feasibility of food production for future Moon colonies."
     },
     {
       "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
@@ -100,7 +150,7 @@
       "date": "Thu, 03 Dec 2026 04:34:08 EST",
       "category": "Exoplanets",
       "quality": 4,
-      "summary": "Astronomers discovered an unexpected triple-star system located just 28 light-years from Earth that challenges existing formation theories. This remarkable find expands our understanding of stellar configurations in nearby space."
+      "summary": "Astronomers discover a rare triple-star system just 28 light-years away that defies current theoretical predictions about stellar formation."
     },
     {
       "title": "A star exploded nearly 850 years ago but somehow survived",
@@ -110,7 +160,7 @@
       "date": "Tue, 01 Dec 2026 08:26:31 EST",
       "category": "Astrophysics",
       "quality": 4,
-      "summary": "New observations reveal the most detailed view yet of a supernova remnant from a stellar explosion nearly 850 years ago that mysteriously survived. This discovery provides insights into the extreme physics governing stellar death and resurrection."
+      "summary": "High-resolution observations reveal a mysterious supernova remnant from an explosion nearly 850 years ago, providing new insights into stellar death."
     },
     {
       "title": "Black hole collisions may obey a surprisingly simple law of nature",
@@ -120,7 +170,7 @@
       "date": "Sun, 29 Nov 2026 06:03:12 EST",
       "category": "Black Holes",
       "quality": 4,
-      "summary": "Physicists have uncovered a surprisingly simple mathematical law governing the collisions of black holes, one of the universe's most violent and extreme phenomena. This breakthrough may unlock deeper understanding of gravitational physics."
+      "summary": "Physicists have discovered a surprisingly simple law governing black hole collisions, one of the universe's most violent phenomena. This breakthrough reveals elegant mathematical principles underlying extreme cosmic events."
     },
     {
       "title": "On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth",
@@ -130,17 +180,7 @@
       "date": "Thu, 03 Dec 2026 20:54:01 +0000",
       "category": "Missions",
       "quality": 4,
-      "summary": "Japan's Hayabusa2 spacecraft launched on December 3, 2014, on a mission to collect pristine samples from asteroid Ryugu and return them to Earth. This groundbreaking mission has advanced our understanding of asteroid composition and early solar system formation."
-    },
-    {
-      "title": "Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn",
-      "description": "Amazon has ordered 120 launches on Blue Origin's New Glenn rocket, which will help build and maintain the Amazon Leo broadband constellation in low Earth orbit.",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn",
-      "source": "Latest from Space.com",
-      "date": "Thu, 03 Dec 2026 20:00:00 +0000",
-      "category": "SpaceX",
-      "quality": 4,
-      "summary": "Amazon has ordered 120 launches on Blue Origin's New Glenn rocket to build and maintain its Leo satellite broadband constellation. This megadeal represents a major milestone in commercial spaceflight and the expansion of space infrastructure."
+      "summary": "Japan's Hayabusa2 spacecraft launched on December 3, 2014, on a groundbreaking mission to collect samples from asteroid Ryugu and return them to Earth. This landmark mission advanced our understanding of asteroid composition and early solar system formation."
     },
     {
       "title": "Astronaut Installs IROSA",
@@ -148,9 +188,9 @@
       "url": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
       "source": "NASA",
       "date": "Thu, 03 Dec 2026 15:40:36 +0000",
-      "category": "NASA",
+      "category": "Missions",
       "quality": 3,
-      "summary": "Astronaut Anil Menon successfully installs the IROSA solar array panel on the International Space Station. This upgrade enhances the ISS's power generation capabilities for ongoing research."
+      "summary": "NASA astronaut Anil Menon successfully installs new Roll-Out Solar Array panels on the International Space Station. This upgrade enhances power generation for ongoing orbital research."
     },
     {
       "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
@@ -160,7 +200,7 @@
       "date": "Thu, 03 Dec 2026 07:56:43 +0000",
       "category": "Missions",
       "quality": 3,
-      "summary": "NASA's Curiosity rover continues groundbreaking Mars science with an ambitious Thanksgiving-period research plan. The mission advances our understanding of Martian geology and habitability."
+      "summary": "NASA's Curiosity rover continues groundbreaking scientific investigations on Mars with a ambitious Thanksgiving-week research plan. The rover advances our understanding of Martian geology and habitability."
     },
     {
       "title": "Long Live the Water Bears, Maybe!",
@@ -170,17 +210,7 @@
       "date": "Fri, 04 Dec 2026 00:59:24 +0000",
       "category": "Futurism",
       "quality": 3,
-      "summary": "Scientists explore extremophile organisms like tardigrades to understand potential habitats for life throughout the universe. These resilient creatures offer insights into where life might thrive beyond Earth."
-    },
-    {
-      "title": "Zapping Moon Dirt With Electricity Could Keep Future Astronauts Breathing",
-      "description": "Oxygen doesn’t usually seem like it’s heavy. But when you have to haul literal tons of it up to the Moon for astronauts to breathe and power their rockets, it quickly becomes apparent that it’d be better not to. Enter the idea of in-situ resource utilization (ISRU), where scientists and engineers make use of the resources available in space – and in this particular case, the massive amount of oxygen held in the “dirt” on the Moon. Back in July, a team from NASA and Lunar Resources, Inc., a Houston-based startup, presented a paper to the International Conference on Environmental Systems about their first-ever successful mass production of oxygen from simulated lunar dirt using a technique called Molten Regolith Electrolysis (MRE).",
-      "url": "https://www.universetoday.com/articles/zapping-moon-dirt-with-electricity-could-keep-future-astronauts-breathing",
-      "source": "Universe Today",
-      "date": "Thu, 03 Dec 2026 18:18:22 +0000",
-      "category": "Futurism",
-      "quality": 3,
-      "summary": "Innovative electrolysis techniques could enable future lunar astronauts to extract oxygen directly from Moon regolith. This breakthrough reduces supply requirements and supports sustainable human exploration."
+      "summary": "Scientists explore extremophile organisms like tardigrades to identify the most resilient habitats for life throughout the universe. This research expands our understanding of where life might flourish beyond Earth."
     },
     {
       "title": "Colliding Sunspots Generate Powerful Flares",
@@ -188,9 +218,29 @@
       "url": "https://www.universetoday.com/articles/colliding-sunspots-generate-powerful-flares",
       "source": "Universe Today",
       "date": "Thu, 03 Dec 2026 18:04:41 +0000",
-      "category": "Astronomy",
+      "category": "Astrophysics",
       "quality": 3,
-      "summary": "New research reveals how colliding sunspots generate powerful solar flares through magnetic field interactions. This discovery enhances our understanding of solar dynamics and space weather."
+      "summary": "Researchers reveal how the Sun's magnetic fields generate sunspots, flares, and coronal mass ejections. This deeper understanding of solar dynamics advances space weather prediction and heliophysics."
+    },
+    {
+      "title": "Swarm unveils the impacts of different geomagnetic storms",
+      "description": "The sun is far more than a blazing ball of light. It is a dynamic and constantly changing star, capable of hurling enormous bursts of energy and electrically charged particles into space. These events, collectively known as solar activity, include solar flares—sudden bursts of energy and radiation; coronal mass ejections—which launch vast clouds of magnetized plasma into space; and fast streams of solar wind—a continuous flow of charged particles from the sun.",
+      "url": "https://phys.org/news/2026-12-swarm-unveils-impacts-geomagnetic-storms.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Thu, 03 Dec 2026 15:00:06 EST",
+      "category": "Solar System",
+      "quality": 3,
+      "summary": "The Swarm satellite constellation reveals how geomagnetic storms generated by the Sun impact Earth's magnetic environment."
+    },
+    {
+      "title": "Simulations reveal the likely fate of Mercury&#039;s ejected mantle",
+      "description": "Through new simulations, a team of astronomers in the U.K. has gathered promising evidence that Mercury was once far more massive than it is today and that much of its mantle was stripped away by a dramatic impact in the distant past. Led by Tuhin Ghosh at the University of Cambridge, the team&#039;s calculations suggest that collisions within the mantle ejected by the impact would have broken the material down into tiny dust grains, which were then swept out into space before they could fall back onto the planet.",
+      "url": "https://phys.org/news/2026-12-simulations-reveal-fate-mercury-ejected.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Thu, 03 Dec 2026 13:10:04 EST",
+      "category": "Solar System",
+      "quality": 3,
+      "summary": "New simulations suggest Mercury experienced significant geological upheaval in its past, with evidence of mantle ejection reshaping our understanding of planetary evolution."
     },
     {
       "title": "Galileo may have built a remarkable telescope that history forgot",
@@ -200,17 +250,7 @@
       "date": "Wed, 02 Dec 2026 20:50:52 EST",
       "category": "Astronomy",
       "quality": 3,
-      "summary": "A 1666 manuscript suggests Galileo Galilei may have designed a previously unknown advanced telescope, potentially rewriting the history of optical instrumentation. This historical discovery highlights the genius of one of astronomy's greatest pioneers."
-    },
-    {
-      "title": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
-      "description": "A spectacular photograph taken in Brazil captures the Milky Way forming what appears to be a giant cosmic eye. Colorful nebulae and dark dust lanes illuminate the sky above a landscape of white sand dunes and dark lagoons. Clever framing and wide-angle photography create the extraordinary illusion of an eye that is half celestial and half terrestrial.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129061045.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Wed, 02 Dec 2026 07:58:22 EST",
-      "category": "Astronomy",
-      "quality": 3,
-      "summary": "A spectacular photograph captured in Brazil shows the Milky Way forming a stunning cosmic eye illusion in the night sky. This breathtaking image reveals the extraordinary beauty and wonder of our galaxy."
+      "summary": "A newly uncovered 1666 manuscript may reveal an unknown technological innovation by Galileo in telescope design, expanding his scientific legacy."
     },
     {
       "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
@@ -220,7 +260,7 @@
       "date": "Sun, 29 Nov 2026 07:55:28 EST",
       "category": "Solar System",
       "quality": 3,
-      "summary": "New analysis reveals that the ice at Mars' north pole contains far less dust than previously believed, offering fresh insights into Martian geology. This discovery may help scientists better understand Mars' climate and water history."
+      "summary": "New analysis reveals that Mars' polar ice is significantly cleaner than previously thought, potentially unlocking new understanding of Martian geology and climate."
     },
     {
       "title": "Tiny tardigrades could survive on Mars for 1,000 years, scientists say",
@@ -230,17 +270,17 @@
       "date": "Thu, 03 Dec 2026 22:00:00 +0000",
       "category": "Futurism",
       "quality": 3,
-      "summary": "Scientists have discovered that tardigrades—microscopic, gummy-bear-like organisms—could survive on Mars for up to 1,000 years under certain conditions. This finding expands possibilities for understanding life's resilience and potential Martian colonization strategies."
+      "summary": "Scientists have determined that tardigrades, microscopic organisms, could potentially survive on Mars for up to 1,000 years under certain conditions. This discovery opens possibilities for understanding life's resilience and Mars colonization challenges."
     },
     {
-      "title": "Robotic arm snags cargo spacecraft high above Earth | Space photo of the day for Dec. 3, 2026",
-      "description": "Hanging in the balance between Earth and the final frontier, astronauts watch the complicated dance of a spacecraft arriving at the International Space Station.",
-      "url": "https://www.space.com/space-exploration/international-space-station/robotic-arm-snags-cargo-spacecraft-high-above-earth-space-photo-of-the-day-for-dec-3-2026",
+      "title": "Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn",
+      "description": "Amazon has ordered 120 launches on Blue Origin's New Glenn rocket, which will help build and maintain the Amazon Leo broadband constellation in low Earth orbit.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn",
       "source": "Latest from Space.com",
-      "date": "Thu, 03 Dec 2026 15:00:00 +0000",
-      "category": "Missions",
+      "date": "Thu, 03 Dec 2026 20:00:00 +0000",
+      "category": "SpaceX",
       "quality": 3,
-      "summary": "Astronauts successfully capture an arriving cargo spacecraft using a robotic arm in orbital operations. The delicate maneuver demonstrates advanced techniques for managing vehicles in space."
+      "summary": "Amazon has committed to 120 launches on Blue Origin's New Glenn rocket to build and maintain its Amazon Leo broadband constellation. This major commercial partnership demonstrates growing confidence in next-generation launch capabilities."
     }
   ]
 }
