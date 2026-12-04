@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T22:46:20.204Z",
-  "count": 23,
+  "generated": "2026-12-04T02:46:20.615Z",
+  "count": 25,
   "articles": [
     {
       "title": "After More Than 8 Years and Nine Flybys, Bepi-Colombo is Orbiting Mercury",
@@ -10,27 +10,17 @@
       "date": "Thu, 03 Dec 2026 20:57:35 +0000",
       "category": "Missions",
       "quality": 5,
-      "summary": "After more than eight years and nine strategic flybys, the ESA/JAXA Bepi-Colombo mission has successfully entered orbit around Mercury, marking a landmark achievement in planetary exploration. This dual-orbiter spacecraft will revolutionize our understanding of the Sun's innermost planet."
+      "summary": "After more than eight years and nine flybys, the ESA/JAXA Bepi-Colombo mission finally achieved orbit around Mercury with its innovative dual-orbiter design. This landmark accomplishment enables unprecedented study of the solar system's innermost planet."
     },
     {
-      "title": "NASA's DART Mission Created a Huge Crater on the Asteroid Dimorphos",
-      "description": "After NASA launched its DART mission to slam into the asteroid Dimorphos, the ESA launched its complementary Hera mission. Hera has now reached Dimorphos and its larger binary partner Didymos, and has returned its first images. The images show that DART flatttened one side of Dimorphos, left a stadium-sized crater, and may have launched hundreds of boulders into orbit.",
-      "url": "https://www.universetoday.com/articles/nasas-dart-mission-created-a-huge-crater-on-the-asteroid-dimorphos",
-      "source": "Universe Today",
-      "date": "Wed, 02 Dec 2026 17:56:17 +0000",
-      "category": "Missions",
+      "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
+      "description": "Astronomers hunting for exoplanets have discovered a bizarre triple-star system just 28 light-years from Earth that seemingly should not exist. The system contains two dead stars and a red dwarf that somehow survived the dramatic transformation of its closest stellar companion. Its unexpected orbital arrangement challenges existing theories of stellar evolution.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Thu, 03 Dec 2026 04:34:08 EST",
+      "category": "Exoplanets",
       "quality": 5,
-      "summary": "NASA's groundbreaking DART mission successfully impacted asteroid Dimorphos, creating a massive crater and demonstrating planetary defense technology, with ESA's complementary Hera mission following to assess the results. This landmark achievement proves humanity can alter asteroid trajectories to protect Earth."
-    },
-    {
-      "title": "Designing the \"Eyes\" of NASA’s Next Great Space Telescope",
-      "description": "The upcoming Habitable Worlds Observatory (HWO) telescope has a lot on its plate. In addition to searching for signs of life on Earth-sized planets around nearby stars, it also needs to explore everything from the earliest galaxies to the ocean moons in our own solar system. To do all of that, it will need some great instrumentation, and its main instrument, known as the High Resolution Imager (HRI), was recently described in a design study posted in preprint form on arXiv by Vincent Van Eylen at University College London and Richard Massey of Durham University and their team of astronomers and engineers.",
-      "url": "https://www.universetoday.com/articles/designing-the-eyes-of-nasas-next-great-space-telescope",
-      "source": "Universe Today",
-      "date": "Wed, 02 Dec 2026 17:55:33 +0000",
-      "category": "NASA",
-      "quality": 5,
-      "summary": "NASA's upcoming Habitable Worlds Observatory (HWO) telescope represents a major advancement in space exploration technology designed to search for signs of habitable exoplanets."
+      "summary": "Astronomers discovered a surprising triple-star system just 28 light-years away that defies conventional formation models. This unusual configuration challenges our understanding of how stellar systems can develop."
     },
     {
       "title": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
@@ -38,9 +28,9 @@
       "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
       "source": "Space & Time News -- ScienceDaily",
       "date": "Wed, 02 Dec 2026 07:40:02 EST",
-      "category": "Missions",
+      "category": "NASA",
       "quality": 5,
-      "summary": "NASA's Europa Clipper spacecraft is performing an Earth flyby maneuver to redirect itself toward Jupiter and investigate the hidden ocean beneath Europa's icy surface."
+      "summary": "NASA's Europa Clipper is executing a high-speed Earth flyby to slingshot toward Jupiter's moon Europa and its subsurface ocean. This groundbreaking mission could reveal whether conditions exist for life beyond Earth."
     },
     {
       "title": "I Am Artemis: Patricia Ortiz",
@@ -50,7 +40,17 @@
       "date": "Thu, 03 Dec 2026 17:00:00 +0000",
       "category": "NASA",
       "quality": 4,
-      "summary": "Patricia Ortiz played a crucial role during the historic Artemis II test flight, monitoring the Orion capsule's reentry into Earth's atmosphere. Her work exemplifies the dedication of NASA teams advancing human spaceflight exploration."
+      "summary": "Patricia Ortiz served as a critical team member during the historic Artemis II test flight, monitoring systems during the Orion capsule's reentry into Earth's atmosphere. Her work exemplifies the dedication of NASA teams enabling lunar exploration."
+    },
+    {
+      "title": "Searching for the \"Fingerprints\" of Dark Matter in the Universe",
+      "description": "Dark matter may reveal itself through fingerprints left behind in galaxies and galaxy clusters. Physicists have now developed new tools to investigate what such signatures might look like, potentially bringing us a step closer to understanding the elusive nature of dark matter.",
+      "url": "https://www.universetoday.com/articles/searching-for-the-fingerprints-of-dark-matter-in-the-universe",
+      "source": "Universe Today",
+      "date": "Fri, 04 Dec 2026 01:30:50 +0000",
+      "category": "Dark Matter",
+      "quality": 4,
+      "summary": "Physicists have developed new methods to detect dark matter's fingerprints through its effects on galaxies and galaxy clusters. This breakthrough approach advances our understanding of the universe's mysterious dark matter component."
     },
     {
       "title": "Zapping Moon Dirt With Electricity Could Keep Future Astronauts Breathing",
@@ -60,7 +60,7 @@
       "date": "Thu, 03 Dec 2026 18:18:22 +0000",
       "category": "Futurism",
       "quality": 4,
-      "summary": "Innovative technology using electrical charges on lunar regolith could enable future astronauts to generate oxygen directly from Moon dirt, reducing the need for heavy resupply missions. This breakthrough promises to make lunar habitation more sustainable and efficient."
+      "summary": "Scientists develop technology to generate oxygen from lunar regolith using electrical processes, reducing the need to transport breathable air to the Moon. This innovation supports sustainable human lunar exploration and long-term settlement."
     },
     {
       "title": "A Dim, Long-Lasting Supernova That Defies Expectations",
@@ -70,7 +70,7 @@
       "date": "Thu, 03 Dec 2026 13:52:45 +0000",
       "category": "Astrophysics",
       "quality": 4,
-      "summary": "Astronomers have discovered an unusually dim and long-lasting Type Ia supernova that challenges existing models of white dwarf explosions and cosmic distance measurement. This unexpected finding opens new avenues for understanding stellar endpoints."
+      "summary": "Astronomers discover a dim, long-lasting supernova from a white dwarf explosion that challenges conventional Type Ia supernova models. This unexpected finding expands our knowledge of stellar explosions and cosmic distance measurements."
     },
     {
       "title": "A Supernova's First Flash Lights Up Its Complex Surroundings",
@@ -80,7 +80,17 @@
       "date": "Wed, 02 Dec 2026 20:00:37 +0000",
       "category": "Astrophysics",
       "quality": 4,
-      "summary": "Astrophysicists have used advanced techniques to study a supernova's shock breakout—its first light—revealing complex structures in its surroundings that were previously difficult to observe. This research provides unprecedented insight into the violent birth of stellar explosions."
+      "summary": "Astrophysicists study a supernova's shock breakout—its first observable flash—revealing complex surrounding environments through detailed observations. This research illuminates the dramatic first moments of stellar explosions and their interactions with nearby material."
+    },
+    {
+      "title": "How an Ancient Asteroid Cooked Interstellar Chemicals Before Crashing Onto a UK Driveway",
+      "description": "On February 28th, 2021, a massive fireball streaked across the skies of Gloucestershire in the UK. Flying over such a populated area, it was tracked by 16 dedicated meteor cameras and thousands of doorbell videos, before finally crashing to Earth after 4.6 billion years floating through the emptiness of space. And now new research from Douglas Morrison of the University of Glasgow and his co-authors uses a new advanced mass spectrometer from Thermo Fisher Scientific to unlock the rock’s history more effectively than ever before.",
+      "url": "https://www.universetoday.com/articles/how-an-ancient-asteroid-cooked-interstellar-chemicals-before-crashing-onto-a-uk-driveway",
+      "source": "Universe Today",
+      "date": "Wed, 02 Dec 2026 18:05:41 +0000",
+      "category": "Astronomy",
+      "quality": 4,
+      "summary": "A massive fireball streaked across Gloucestershire, UK on February 28th, 2021, delivering an ancient asteroid containing interstellar chemicals to Earth. This rare meteorite offers scientists a glimpse into pristine materials from before our solar system formed."
     },
     {
       "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
@@ -90,17 +100,7 @@
       "date": "Tue, 01 Dec 2026 22:25:23 EST",
       "category": "Futurism",
       "quality": 4,
-      "summary": "Scientists successfully demonstrate the ability to grow potatoes in simulated lunar soil using recycled organic waste, paving the way for sustainable food production during future Moon missions."
-    },
-    {
-      "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
-      "description": "Astronomers hunting for exoplanets have discovered a bizarre triple-star system just 28 light-years from Earth that seemingly should not exist. The system contains two dead stars and a red dwarf that somehow survived the dramatic transformation of its closest stellar companion. Its unexpected orbital arrangement challenges existing theories of stellar evolution.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Thu, 03 Dec 2026 04:34:08 EST",
-      "category": "Exoplanets",
-      "quality": 4,
-      "summary": "Astronomers discover a rare triple-star system just 28 light-years from Earth that challenges existing theoretical models of stellar formation and planetary dynamics."
+      "summary": "Scientists successfully grew potatoes in simulated Moon soil using minimal resources and recycled organic waste, demonstrating the viability of food production for future lunar missions. This breakthrough paves the way for sustainable human habitation on the Moon."
     },
     {
       "title": "A star exploded nearly 850 years ago but somehow survived",
@@ -110,7 +110,7 @@
       "date": "Tue, 01 Dec 2026 08:26:31 EST",
       "category": "Astrophysics",
       "quality": 4,
-      "summary": "New high-resolution observations of a supernova remnant from an 850-year-old stellar explosion reveal a star that mysteriously survived its own detonation."
+      "summary": "Astronomers captured the most detailed view yet of a mysterious supernova remnant from a stellar explosion nearly 850 years ago that somehow survived. This discovery reveals new insights into stellar physics and extreme cosmic events."
     },
     {
       "title": "Black hole collisions may obey a surprisingly simple law of nature",
@@ -120,7 +120,7 @@
       "date": "Sun, 29 Nov 2026 06:03:12 EST",
       "category": "Black Holes",
       "quality": 4,
-      "summary": "Physicists discover that black hole collisions may follow a surprisingly simple natural law, advancing understanding of the universe's most violent phenomena."
+      "summary": "Physicists have uncovered a surprisingly simple rule governing the collision of black holes, one of the universe's most violent phenomena. This breakthrough provides new insights into fundamental cosmic processes."
     },
     {
       "title": "On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth",
@@ -130,7 +130,27 @@
       "date": "Thu, 03 Dec 2026 20:54:01 +0000",
       "category": "Missions",
       "quality": 4,
-      "summary": "Japan's Hayabusa2 spacecraft, launched on December 3, 2014, successfully executed a historic mission to collect and return asteroid samples to Earth."
+      "summary": "Japan's Hayabusa2 spacecraft launched on December 3, 2014, on a historic mission to collect samples from asteroid Ryugu and return them to Earth. This pioneering sample-return mission expanded humanity's understanding of our solar system's origins."
+    },
+    {
+      "title": "Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn",
+      "description": "Amazon has ordered 120 launches on Blue Origin's New Glenn rocket, which will help build and maintain the Amazon Leo broadband constellation in low Earth orbit.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn",
+      "source": "Latest from Space.com",
+      "date": "Thu, 03 Dec 2026 20:00:00 +0000",
+      "category": "SpaceX",
+      "quality": 4,
+      "summary": "Amazon has ordered 120 launches on Blue Origin's powerful New Glenn rocket to build and maintain its Amazon Leo broadband constellation. This major commercial space megadeal demonstrates growing confidence in reusable rocket technology for satellite deployment."
+    },
+    {
+      "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+      "description": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five years [&#8230;]",
+      "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
+      "source": "NASA",
+      "date": "Thu, 03 Dec 2026 18:00:00 +0000",
+      "category": "NASA",
+      "quality": 3,
+      "summary": "NASA's hybrid jet engine project with industry partners achieves success in developing more efficient aircraft propulsion technology. This advancement demonstrates progress toward sustainable aviation innovations."
     },
     {
       "title": "Astronaut Installs IROSA",
@@ -138,9 +158,9 @@
       "url": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
       "source": "NASA",
       "date": "Thu, 03 Dec 2026 15:40:36 +0000",
-      "category": "NASA",
+      "category": "Missions",
       "quality": 3,
-      "summary": "NASA astronaut Anil Menon successfully installed an undeployed International Space Station Roll-Out Solar Array (IROSA) panel, enhancing the station's power generation capabilities. This upgrade represents continued progress in maintaining and improving humanity's orbital outpost."
+      "summary": "NASA astronaut Anil Menon successfully installed an undeployed International Space Station Roll-Out Solar Array (IROSA) panel during a spacewalk. This upgrade enhances the ISS's power generation capabilities."
     },
     {
       "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
@@ -150,7 +170,7 @@
       "date": "Thu, 03 Dec 2026 07:56:43 +0000",
       "category": "Missions",
       "quality": 3,
-      "summary": "The Curiosity rover's latest operations on Mars include exciting scientific investigations, with research scientist Catherine O'Connell-Cooper leading strategic planning for the mission. The rover continues to deliver groundbreaking discoveries from the Martian surface."
+      "summary": "The Curiosity rover team plans extensive scientific investigations on Mars during the Thanksgiving period, continuing groundbreaking research on the Red Planet. The mission demonstrates sustained discovery and rover operations."
     },
     {
       "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
@@ -160,7 +180,17 @@
       "date": "Thu, 03 Dec 2026 07:12:31 +0000",
       "category": "Missions",
       "quality": 3,
-      "summary": "Research scientist Amelie Roberts reports on Curiosity's investigation of layered geological structures on Mars, advancing our understanding of the planet's composition and history. The rover's ongoing analysis reveals new insights into Martian geology."
+      "summary": "The Curiosity rover team investigates layered geological formations on Mars, uncovering insights into the planet's ancient history and environmental conditions. This ongoing research advances our understanding of Martian geology."
+    },
+    {
+      "title": "Long Live the Water Bears, Maybe!",
+      "description": "The search for life in the Universe always faces a fundamental question: where are the safest habitats for life? The answer depends on what kind of life you're talking about and the habitats where it's already been found. For now, the safest one is still the only one we know about: Earth. And, at that, Earth has a bunch of different habitats where some of the hardiest forms of life thrive.",
+      "url": "https://www.universetoday.com/articles/long-live-the-water-bears-maybe",
+      "source": "Universe Today",
+      "date": "Fri, 04 Dec 2026 00:59:24 +0000",
+      "category": "Futurism",
+      "quality": 3,
+      "summary": "Scientists investigate extremophiles like tardigrades to identify potential habitats for life elsewhere in the universe. This research expands our understanding of where life might survive beyond Earth."
     },
     {
       "title": "Colliding Sunspots Generate Powerful Flares",
@@ -170,17 +200,7 @@
       "date": "Thu, 03 Dec 2026 18:04:41 +0000",
       "category": "Astrophysics",
       "quality": 3,
-      "summary": "Scientists have made new discoveries about how the Sun's magnetic fields generate sunspots, flares, and coronal mass ejections, deepening our understanding of stellar dynamics. These insights advance solar physics and space weather prediction."
-    },
-    {
-      "title": "How an Ancient Asteroid Cooked Interstellar Chemicals Before Crashing Onto a UK Driveway",
-      "description": "On February 28th, 2021, a massive fireball streaked across the skies of Gloucestershire in the UK. Flying over such a populated area, it was tracked by 16 dedicated meteor cameras and thousands of doorbell videos, before finally crashing to Earth after 4.6 billion years floating through the emptiness of space. And now new research from Douglas Morrison of the University of Glasgow and his co-authors uses a new advanced mass spectrometer from Thermo Fisher Scientific to unlock the rock’s history more effectively than ever before.",
-      "url": "https://www.universetoday.com/articles/how-an-ancient-asteroid-cooked-interstellar-chemicals-before-crashing-onto-a-uk-driveway",
-      "source": "Universe Today",
-      "date": "Wed, 02 Dec 2026 18:05:41 +0000",
-      "category": "Astronomy",
-      "quality": 3,
-      "summary": "An ancient asteroid that struck the UK in 2021 carried interstellar chemicals that were heated during its journey through space, providing a rare sample of pre-solar material. This meteorite offers extraordinary clues about the chemical composition of the early universe."
+      "summary": "Researchers uncover how the Sun's magnetic fields drive sunspots, flares, and coronal mass ejections through studies of colliding sunspots. This discovery enhances our understanding of solar dynamics and space weather."
     },
     {
       "title": "Galileo may have built a remarkable telescope that history forgot",
@@ -190,7 +210,17 @@
       "date": "Wed, 02 Dec 2026 20:50:52 EST",
       "category": "Astronomy",
       "quality": 3,
-      "summary": "A newly discovered 1666 manuscript may reveal an unknown technological achievement by Galileo involving an advanced telescope design previously lost to history."
+      "summary": "A 1666 manuscript may reveal a previously unknown technological achievement by Galileo Galilei, showcasing an advanced telescope design lost to history. This discovery highlights the remarkable innovation of one of astronomy's greatest pioneers."
+    },
+    {
+      "title": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
+      "description": "A spectacular photograph taken in Brazil captures the Milky Way forming what appears to be a giant cosmic eye. Colorful nebulae and dark dust lanes illuminate the sky above a landscape of white sand dunes and dark lagoons. Clever framing and wide-angle photography create the extraordinary illusion of an eye that is half celestial and half terrestrial.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129061045.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Wed, 02 Dec 2026 07:58:22 EST",
+      "category": "Astronomy",
+      "quality": 3,
+      "summary": "A spectacular photograph captured in Brazil shows the Milky Way forming a stunning cosmic eye illusion across the night sky. This striking image showcases the visual majesty of our galaxy."
     },
     {
       "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
@@ -200,7 +230,7 @@
       "date": "Sun, 29 Nov 2026 07:55:28 EST",
       "category": "Solar System",
       "quality": 3,
-      "summary": "New analysis reveals that ice deposits at Mars' north pole contain significantly less dust than previously thought, offering fresh insights into the planet's geological history."
+      "summary": "New analysis reveals that ice at Mars' north pole contains far less dust than previously believed, offering fresh insights into Martian geology. This finding may help scientists better understand Mars' climate history and water resources."
     },
     {
       "title": "Tiny tardigrades could survive on Mars for 1,000 years, scientists say",
@@ -210,17 +240,7 @@
       "date": "Thu, 03 Dec 2026 22:00:00 +0000",
       "category": "Futurism",
       "quality": 3,
-      "summary": "Research suggests tardigrades, microscopic resilient organisms, could survive on Mars for up to 1,000 years, opening possibilities for microbial life detection studies."
-    },
-    {
-      "title": "Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn",
-      "description": "Amazon has ordered 120 launches on Blue Origin's New Glenn rocket, which will help build and maintain the Amazon Leo broadband constellation in low Earth orbit.",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn",
-      "source": "Latest from Space.com",
-      "date": "Thu, 03 Dec 2026 20:00:00 +0000",
-      "category": "SpaceX",
-      "quality": 3,
-      "summary": "Amazon commits to purchasing 120 launches on Blue Origin's New Glenn rocket to deploy and maintain its ambitious Amazon Leo broadband satellite constellation."
+      "summary": "Tardigrades, microscopic gummy-bear-like creatures, could survive on Mars for up to 1,000 years under certain conditions. This discovery suggests that life's resilience may help inform strategies for exploring and potentially colonizing Mars."
     },
     {
       "title": "Robotic arm snags cargo spacecraft high above Earth | Space photo of the day for Dec. 3, 2026",
@@ -230,7 +250,7 @@
       "date": "Thu, 03 Dec 2026 15:00:00 +0000",
       "category": "Missions",
       "quality": 3,
-      "summary": "Astronauts successfully capture a cargo spacecraft using a robotic arm in a delicate orbital maneuver above Earth. This demonstrates the precision and coordination required for modern space station resupply operations."
+      "summary": "Astronauts successfully capture a cargo spacecraft using a robotic arm in a delicate orbital operation above Earth. The complex maneuver demonstrates continued precision in space station resupply missions."
     }
   ]
 }
