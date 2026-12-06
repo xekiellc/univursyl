@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T10:46:26.628Z",
+  "generated": "2026-12-06T14:46:05.748Z",
   "count": 30,
   "articles": [
     {
@@ -10,7 +10,7 @@
       "date": "Fri, 04 Dec 2026 17:19:39 +0000",
       "category": "NASA",
       "quality": 5,
-      "summary": "Artemis III crew members inspect the Orion spacecraft, bringing humanity closer to returning astronauts to the lunar surface."
+      "summary": "Artemis III crew members inspect the Orion spacecraft, marking a major milestone in humanity's return to lunar exploration and beyond."
     },
     {
       "title": "Gaia's Newest Data Release Cements Its Status As A \"Discovery Machine\"",
@@ -20,7 +20,7 @@
       "date": "Fri, 04 Dec 2026 16:20:58 +0000",
       "category": "Astronomy",
       "quality": 5,
-      "summary": "Gaia's latest data release confirms its status as a transformative discovery machine, with countless breakthroughs reshaping our galactic understanding."
+      "summary": "Gaia's latest data release showcases its role as a transformational discovery machine, producing foundational insights across stellar astronomy."
     },
     {
       "title": "After More Than 8 Years and Nine Flybys, Bepi-Colombo is Orbiting Mercury",
@@ -30,7 +30,7 @@
       "date": "Thu, 03 Dec 2026 20:57:35 +0000",
       "category": "Missions",
       "quality": 5,
-      "summary": "After an eight-year journey and nine flybys, BepiColombo achieves orbit around Mercury, marking a major triumph for ESA and JAXA collaboration."
+      "summary": "After over eight years and nine flybys, the ESA/JAXA Bepi-Colombo mission successfully enters orbit around Mercury with its unique dual-orbiter configuration."
     },
     {
       "title": "Gaia unveils 2-billion-star map of our galaxy and beyond",
@@ -40,7 +40,17 @@
       "date": "Sat, 05 Dec 2026 11:30:01 EST",
       "category": "Astronomy",
       "quality": 5,
-      "summary": "The European Space Agency's Gaia mission has released a landmark catalog mapping 2 billion stars across our galaxy and beyond. This unprecedented dataset opens new avenues for understanding galactic structure and stellar populations."
+      "summary": "The European Space Agency's Gaia mission has released an extraordinary dataset mapping 2 billion stars across the Milky Way and beyond. This landmark cosmic inventory enables unprecedented discoveries about our galaxy's structure and stellar populations."
+    },
+    {
+      "title": "Designing the &#039;eyes&#039; of NASA&#039;s next great space telescope",
+      "description": "The upcoming Habitable Worlds Observatory (HWO) telescope has a lot on its plate. In addition to searching for signs of life on Earth-sized planets around nearby stars, it also needs to explore everything from the earliest galaxies to the ocean moons in our own solar system. To do all of that, it will need some great instrumentation, and its main instrument, known as the High Resolution Imager (HRI), was recently described in a design study posted in preprint form on arXiv by Vincent Van Eylen at University College London, Richard Massey of Durham University and their team of astronomers and engineers.",
+      "url": "https://phys.org/news/2026-12-eyes-nasa-great-space-telescope.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Fri, 04 Dec 2026 11:10:01 EST",
+      "category": "NASA",
+      "quality": 5,
+      "summary": "NASA's Habitable Worlds Observatory (HWO) is being designed with advanced optical systems to search for biosignatures on distant exoplanets. This next-generation telescope represents a major step toward discovering potentially habitable worlds."
     },
     {
       "title": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
@@ -50,7 +60,17 @@
       "date": "Wed, 02 Dec 2026 07:40:02 EST",
       "category": "Missions",
       "quality": 5,
-      "summary": "NASA's Europa Clipper is executing a critical Earth flyby maneuver to slingshot toward Jupiter and explore Europa's hidden subsurface ocean. This landmark mission represents humanity's quest to discover potential life beyond Earth."
+      "summary": "NASA's Europa Clipper will conduct a critical Earth flyby to slingshot toward Jupiter's moon Europa and its subsurface ocean. This landmark mission represents humanity's quest to explore potential habitable worlds beyond Earth."
+    },
+    {
+      "title": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station",
+      "description": "On Dec. 6, 1998, astronauts on the space shuttle Endeavour officially began the construction of the International Space Station. Here's why it mattered.",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026",
+      "source": "Latest from Space.com",
+      "date": "Sun, 06 Dec 2026 14:07:22 +0000",
+      "category": "Missions",
+      "quality": 5,
+      "summary": "On December 6, 1998, astronauts aboard Space Shuttle Endeavour officially began construction of the International Space Station, a landmark milestone in human spaceflight. This achievement opened a new era of continuous human presence in orbit and international cooperation in space."
     },
     {
       "title": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
@@ -60,7 +80,7 @@
       "date": "Sat, 05 Dec 2026 15:50:33 +0000",
       "category": "NASA",
       "quality": 5,
-      "summary": "NASA's Orion spacecraft completed its first uncrewed test flight on December 5, 2014, marking a major milestone in humanity's return to lunar exploration. This successful mission validated critical systems for future crewed missions to the Moon and beyond."
+      "summary": "On December 5, 2014, NASA's Orion spacecraft completed its first uncrewed test flight, marking a critical milestone in developing the next-generation spacecraft for deep space exploration and lunar missions. This successful test validated key systems for humanity's return to the Moon."
     },
     {
       "title": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
@@ -70,7 +90,7 @@
       "date": "Fri, 04 Dec 2026 21:44:57 +0000",
       "category": "NASA",
       "quality": 5,
-      "summary": "On December 4, 1965, NASA's Gemini 7 astronauts launched on a historic two-week mission that achieved the first-ever orbital rendezvous, a critical capability for reaching the Moon. This pioneering spaceflight demonstrated essential techniques that would enable the Apollo program's success."
+      "summary": "On December 4, 1965, NASA launched Gemini 7 astronauts on a historic 2-week mission that achieved the first-ever orbital rendezvous in space. This pioneering achievement demonstrated critical techniques essential for the Apollo program and future space missions."
     },
     {
       "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
@@ -80,7 +100,7 @@
       "date": "Sun, 06 Dec 2026 05:05:00 +0000",
       "category": "Solar System",
       "quality": 4,
-      "summary": "The Parker Solar Probe captures fascinating audio recordings of solar wind phenomena, providing unprecedented insights into the dynamic environment near the Sun."
+      "summary": "NASA's Parker Solar Probe captures unprecedented audio recordings of the solar wind, revealing the dynamic acoustic environment of our solar system."
     },
     {
       "title": "NASA, Italy to Provide Update on Moon Base Plans",
@@ -90,17 +110,7 @@
       "date": "Fri, 04 Dec 2026 15:22:27 +0000",
       "category": "NASA",
       "quality": 4,
-      "summary": "NASA and Italy unveil collaborative plans for establishing a sustainable Moon base, advancing international space exploration efforts."
-    },
-    {
-      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
-      "description": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Northern Mercury from [&#8230;]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
-      "source": "NASA",
-      "date": "Fri, 04 Dec 2026 05:05:00 +0000",
-      "category": "Solar System",
-      "quality": 4,
-      "summary": "BepiColombo's latest data reveals stunning northern hemisphere imagery of Mercury, expanding our understanding of the planet's geology."
+      "summary": "NASA and Italy announce collaborative plans for establishing a lunar base, advancing international cooperation in space exploration."
     },
     {
       "title": "NASA Data Yields New Method for Hunting Hard-to-Find Pulsars",
@@ -110,7 +120,7 @@
       "date": "Sat, 05 Dec 2026 21:54:24 +0000",
       "category": "Astrophysics",
       "quality": 4,
-      "summary": "An international team develops a novel method using NASA data to detect previously elusive pulsars, revolutionizing neutron star discovery techniques."
+      "summary": "An international research team develops an innovative method using NASA data to discover elusive pulsars, advancing pulsar astronomy."
     },
     {
       "title": "Can The Milky Way's Gravitational Tides Explain The Puzzling Hot Jupiters?",
@@ -120,7 +130,7 @@
       "date": "Sat, 05 Dec 2026 16:33:29 +0000",
       "category": "Exoplanets",
       "quality": 4,
-      "summary": "Researchers investigate whether the Milky Way's gravitational forces can explain the mysterious formation of Hot Jupiters orbiting close to their stars."
+      "summary": "Astronomers investigate whether the Milky Way's gravitational tides explain the mysterious formation of Hot Jupiters orbiting close to their stars."
     },
     {
       "title": "Searching for the \"Fingerprints\" of Dark Matter in the Universe",
@@ -130,7 +140,7 @@
       "date": "Fri, 04 Dec 2026 01:30:50 +0000",
       "category": "Dark Matter",
       "quality": 4,
-      "summary": "Physicists develop innovative methods to detect dark matter's signature fingerprints within galaxies and galaxy clusters."
+      "summary": "Physicists develop new methods to detect dark matter fingerprints in galaxies and galaxy clusters, advancing our understanding of the universe's invisible structure."
     },
     {
       "title": "Zapping Moon Dirt With Electricity Could Keep Future Astronauts Breathing",
@@ -140,7 +150,7 @@
       "date": "Thu, 03 Dec 2026 18:18:22 +0000",
       "category": "Futurism",
       "quality": 4,
-      "summary": "Innovative electrostatic techniques could extract oxygen from lunar soil, enabling sustainable life support for future Moon-based astronauts."
+      "summary": "Scientists discover innovative methods to extract oxygen from lunar regolith using electrical processes, enabling sustainable life support for future Moon bases."
     },
     {
       "title": "Hidden glaciers inside Martian craters end in towering walls of ice and rock",
@@ -150,7 +160,7 @@
       "date": "Sat, 05 Dec 2026 06:00:01 EST",
       "category": "Solar System",
       "quality": 4,
-      "summary": "Hidden glaciers discovered within Martian impact craters reveal towering walls of ice and rock. This discovery enhances our understanding of Mars' geological features and water ice distribution."
+      "summary": "Hidden glaciers discovered inside Martian impact craters reveal towering walls of ice and rock, offering fascinating geological insights. These findings enhance our understanding of Mars' water ice distribution and climate history."
     },
     {
       "title": "Archive treasure hunt finds black holes aren&#039;t depleting their galaxies&#039; cores of star-forming gas",
@@ -160,17 +170,7 @@
       "date": "Fri, 04 Dec 2026 15:00:01 EST",
       "category": "Black Holes",
       "quality": 4,
-      "summary": "An archival study reveals that supermassive black holes are not depleting their host galaxies of star-forming gas as previously suspected. This finding reshapes our understanding of galaxy evolution and black hole dynamics."
-    },
-    {
-      "title": "Designing the &#039;eyes&#039; of NASA&#039;s next great space telescope",
-      "description": "The upcoming Habitable Worlds Observatory (HWO) telescope has a lot on its plate. In addition to searching for signs of life on Earth-sized planets around nearby stars, it also needs to explore everything from the earliest galaxies to the ocean moons in our own solar system. To do all of that, it will need some great instrumentation, and its main instrument, known as the High Resolution Imager (HRI), was recently described in a design study posted in preprint form on arXiv by Vincent Van Eylen at University College London, Richard Massey of Durham University and their team of astronomers and engineers.",
-      "url": "https://phys.org/news/2026-12-eyes-nasa-great-space-telescope.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Fri, 04 Dec 2026 11:10:01 EST",
-      "category": "NASA",
-      "quality": 4,
-      "summary": "NASA's upcoming Habitable Worlds Observatory telescope is being engineered with advanced optical systems to search for signs of life on exoplanets. This next-generation instrument represents a major leap in our quest to find habitable worlds."
+      "summary": "Archival research reveals that supermassive black holes are not responsible for depleting star-forming gas from galactic cores as previously suspected. This discovery reshapes our understanding of galactic evolution and black hole dynamics."
     },
     {
       "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
@@ -180,7 +180,17 @@
       "date": "Tue, 01 Dec 2026 22:25:23 EST",
       "category": "Futurism",
       "quality": 4,
-      "summary": "Scientists successfully grew potatoes in simulated lunar soil using recycled organic waste. This breakthrough demonstrates the feasibility of food production for future lunar colonies."
+      "summary": "Scientists have successfully grown potatoes in simulated lunar soil using recycled organic waste, paving the way for future lunar agriculture. This breakthrough demonstrates humanity's capability to sustain long-term lunar habitation."
+    },
+    {
+      "title": "The same physics that holds matter together could be driving the universe apart",
+      "description": "One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation. Researchers at the University of British Columbia and the University of Sheffield propose that dark energy, the mysterious force driving the accelerating expansion of the universe, could arise from the same fundamental physics that holds atomic nuclei together.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Sun, 06 Dec 2026 02:34:35 EST",
+      "category": "Cosmology",
+      "quality": 4,
+      "summary": "Researchers propose that the same fundamental physics governing matter may explain cosmic expansion and dark energy. This elegant unification could resolve one of modern physics' greatest mysteries."
     },
     {
       "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
@@ -188,29 +198,19 @@
       "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
       "source": "Space & Time News -- ScienceDaily",
       "date": "Thu, 03 Dec 2026 04:34:08 EST",
-      "category": "Exoplanets",
-      "quality": 4,
-      "summary": "Astronomers discovered an unexpected triple-star system just 28 light-years away that challenges conventional stellar formation models. This rare system offers invaluable insights into the diversity of stellar configurations."
-    },
-    {
-      "title": "A star exploded nearly 850 years ago but somehow survived",
-      "description": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots resembling pearls on a string, each spanning several times the width of our solar system’s planetary region. A surviving “zombie star” sits almost perfectly at its center, providing intriguing clues about the rare explosion.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Tue, 01 Dec 2026 08:26:31 EST",
       "category": "Astrophysics",
       "quality": 4,
-      "summary": "A mysterious supernova remnant from an explosion nearly 850 years ago reveals a star that survived a stellar explosion. This phenomenon provides unprecedented details about extreme stellar physics and cosmic mysteries."
+      "summary": "Astronomers have discovered an unusual triple-star system located just 28 light-years away that defies current formation models. This nearby anomaly opens new questions about stellar evolution and planetary system formation."
     },
     {
-      "title": "Black hole collisions may obey a surprisingly simple law of nature",
-      "description": "Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions. Instead of relying on enormously complex calculations, researchers found that the principle of maximizing entropy could predict the mass and spin of the resulting black hole with remarkable accuracy.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Sun, 29 Nov 2026 06:03:12 EST",
+      "title": "Do black holes destroy information?",
+      "description": "The universe needs to conserve information to satisfy quantum physics, and the loss of that information down black holes is a paradox that has puzzled theoretical physicists for decades.",
+      "url": "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information",
+      "source": "Latest from Space.com",
+      "date": "Sun, 06 Dec 2026 11:00:00 +0000",
       "category": "Black Holes",
       "quality": 4,
-      "summary": "Physicists have discovered a surprisingly elegant mathematical rule governing black hole collisions. This breakthrough simplifies our understanding of one of the universe's most violent phenomena."
+      "summary": "Scientists explore the profound question of whether black holes destroy information or preserve it in ways that satisfy quantum physics principles. This inquiry bridges fundamental physics and cosmology, addressing one of the universe's greatest mysteries."
     },
     {
       "title": "Where do fast radio bursts come from?",
@@ -220,7 +220,7 @@
       "date": "Sat, 05 Dec 2026 15:00:00 +0000",
       "category": "Astrophysics",
       "quality": 4,
-      "summary": "Scientists continue investigating the origins of fast radio bursts, some of the most energetic phenomena in the universe emanating from distant cosmic sources. Understanding these powerful cosmic radio signals helps unlock mysteries about the universe's most extreme events."
+      "summary": "Scientists investigate the origins of fast radio bursts, powerful cosmic radio signals that originate from distant regions of the universe, pushing the boundaries of our understanding of extreme astrophysical phenomena. These mysterious events continue to reveal new insights about the universe's most energetic processes."
     },
     {
       "title": "Hazy exoplanet atmospheres might fuel the chemistry of life, scientists say",
@@ -230,17 +230,7 @@
       "date": "Sat, 05 Dec 2026 11:00:00 +0000",
       "category": "Exoplanets",
       "quality": 4,
-      "summary": "New research suggests that atmospheric haze on exoplanets may actually support the chemistry necessary for life rather than obscure it. This discovery opens fascinating possibilities for identifying potentially habitable worlds beyond our solar system."
-    },
-    {
-      "title": "Private Blue Ghost moon lander passes critical review ahead of 2029 launch to the lunar south pole",
-      "description": "The company behind the first completely successful commercial moon landing mission just took a big step toward launching another one.",
-      "url": "https://www.space.com/space-exploration/private-blue-ghost-moon-lander-passes-critical-review-ahead-of-2029-launch-to-the-lunar-south-pole",
-      "source": "Latest from Space.com",
-      "date": "Fri, 04 Dec 2026 20:00:00 +0000",
-      "category": "Missions",
-      "quality": 4,
-      "summary": "Private lunar company Blue Ghost has passed a critical review milestone for its ambitious 2029 moon lander mission targeting the lunar south pole. This achievement represents exciting progress in commercial spaceflight and humanity's expanding presence on the Moon."
+      "summary": "Research suggests that hazy atmospheres on exoplanets may harbor complex chemistry and potentially support the conditions necessary for life. This discovery expands our understanding of habitability and the diverse environments where life might emerge across the galaxy."
     },
     {
       "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
@@ -248,9 +238,9 @@
       "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
       "source": "NASA",
       "date": "Sat, 05 Dec 2026 05:05:00 +0000",
-      "category": "NASA",
+      "category": "Missions",
       "quality": 3,
-      "summary": "MESSENGER's historic first day orbiting Mercury marked the beginning of a groundbreaking mission to study our solar system's innermost planet."
+      "summary": "MESSENGER's historic first day in orbit around Mercury marked the beginning of groundbreaking observations of the innermost planet."
     },
     {
       "title": "Sols 5091-5096: The Little Camera That Could",
@@ -260,7 +250,7 @@
       "date": "Sat, 05 Dec 2026 00:20:06 +0000",
       "category": "Missions",
       "quality": 3,
-      "summary": "NASA's Curiosity rover continues its remarkable journey on Mars, with the MAHLI camera capturing detailed scientific observations after years of exploration."
+      "summary": "NASA's Curiosity rover continues its remarkable journey on Mars, with the MAHLI camera capturing detailed scientific imagery after years of exploration."
     },
     {
       "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
@@ -270,7 +260,17 @@
       "date": "Fri, 04 Dec 2026 15:01:22 +0000",
       "category": "NASA",
       "quality": 3,
-      "summary": "NASA explores innovative volunteer tracking programs that supported Artemis II and could enhance future lunar mission operations."
+      "summary": "NASA expands volunteer programs to support Artemis missions, demonstrating how citizen scientists contribute to humanity's lunar return."
+    },
+    {
+      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+      "description": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Northern Mercury from [&#8230;]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+      "source": "NASA",
+      "date": "Fri, 04 Dec 2026 05:05:00 +0000",
+      "category": "Solar System",
+      "quality": 3,
+      "summary": "BepiColombo spacecraft captures stunning northern hemisphere imagery of Mercury, revealing geological features of the mysterious innermost planet."
     },
     {
       "title": "Long Live the Water Bears, Maybe!",
@@ -280,7 +280,7 @@
       "date": "Fri, 04 Dec 2026 00:59:24 +0000",
       "category": "Futurism",
       "quality": 3,
-      "summary": "Scientists study extremophile organisms like tardigrades to identify the most resilient habitats for life throughout the Universe."
+      "summary": "Researchers explore extremophile organisms like tardigrades to identify the most resilient habitats for life in space exploration."
     },
     {
       "title": "Colliding Sunspots Generate Powerful Flares",
@@ -290,17 +290,17 @@
       "date": "Thu, 03 Dec 2026 18:04:41 +0000",
       "category": "Astronomy",
       "quality": 3,
-      "summary": "Solar magnetic fields generate sunspots, flares, and coronal mass ejections through complex interactions. Understanding these phenomena deepens our knowledge of stellar physics and solar dynamics."
+      "summary": "Solar magnetic fields generate sunspots, flares, and coronal mass ejections through complex interactions. Understanding these phenomena deepens our knowledge of stellar dynamics and solar behavior."
     },
     {
-      "title": "Galileo may have built a remarkable telescope that history forgot",
-      "description": "A forgotten 1666 manuscript may reveal a previously unknown technological achievement by Galileo Galilei. A researcher discovered detailed descriptions and drawings of a four-lens telescope explicitly attributed to the famous scientist. If confirmed, the finding would push back the known history of four-lens telescopes by more than a decade. It could also provide unprecedented insight into Galileo’s experiments with optical technology.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Wed, 02 Dec 2026 20:50:52 EST",
-      "category": "Astronomy",
+      "title": "Solar gusts can disrupt GPS and power grids. A new model estimates their likely speeds four days ahead",
+      "description": "From electrical power grids to phone signals, from GPS satellites to radio communications, much of the infrastructure we rely on is vulnerable to high-speed solar wind streams. These streams occur when portions of the solar wind—charged particles constantly emitted by the sun in all directions—fly into space faster than the surrounding solar wind. They can reach speeds of 800 kilometers per second, compared with more typical speeds of around 400 kilometers per second.",
+      "url": "https://phys.org/news/2026-12-solar-gusts-disrupt-gps-power.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Fri, 04 Dec 2026 16:20:01 EST",
+      "category": "NASA",
       "quality": 3,
-      "summary": "A 1666 manuscript suggests Galileo Galilei designed a remarkable telescope previously unknown to history. This discovery illuminates the innovative legacy of one of astronomy's greatest pioneers."
+      "summary": "A new predictive model can estimate solar wind speeds four days in advance, helping protect critical infrastructure. This advancement in space weather forecasting safeguards GPS, power grids, and communications systems."
     }
   ]
 }
