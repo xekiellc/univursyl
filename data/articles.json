@@ -1,27 +1,7 @@
 {
-  "generated": "2026-12-08T18:46:52.681Z",
-  "count": 30,
+  "generated": "2026-12-08T22:46:03.345Z",
+  "count": 28,
   "articles": [
-    {
-      "title": "NASA&#8217;s Roman Space Telescope First Images Revealed",
-      "description": "NASA administrator Jared Isaacman presents one of the first images from NASA&#8217;s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed views yet of celestial scenes in [&#8230;]",
-      "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
-      "source": "NASA",
-      "date": "Mon, 07 Dec 2026 23:12:16 +0000",
-      "category": "NASA",
-      "quality": 5,
-      "summary": "NASA administrator Jared Isaacman reveals the first images from the Nancy Grace Roman Space Telescope, marking a landmark achievement in space-based astronomy."
-    },
-    {
-      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "description": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco. “The [&#8230;]",
-      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-      "source": "NASA",
-      "date": "Mon, 07 Dec 2026 20:37:09 +0000",
-      "category": "NASA",
-      "quality": 5,
-      "summary": "NASA releases seven inaugural images from the Nancy Grace Roman Space Telescope demonstrating its powerful capability to rapidly survey the universe in high-resolution detail."
-    },
     {
       "title": "Nancy Grace Roman's First Images: Surprises and Discoveries Everywhere",
       "description": "Stop doom-scrolling and lift your conciousness into the heavens with the first images from NASA's Nancy Grace Roman Space Telescope. These images of the Orion Nebula, the Milky Way's core, the Carina Nebula, and others, set a new standard for space telescope images.",
@@ -30,37 +10,27 @@
       "date": "Mon, 07 Dec 2026 22:19:27 +0000",
       "category": "NASA",
       "quality": 5,
-      "summary": "The Nancy Grace Roman Space Telescope's first images reveal unexpected discoveries across the universe, inspiring wonder and new scientific insights."
+      "summary": "The Nancy Grace Roman Space Telescope has released its first images, revealing surprises and discoveries across the cosmos."
     },
     {
-      "title": "Roman Space Telescope captures 300 million stars near Milky Way&#039;s center in under a day",
-      "description": "A new image from NASA&#039;s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
-      "url": "https://phys.org/news/2026-12-roman-space-telescope-captures-million.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Tue, 08 Dec 2026 12:00:11 EST",
-      "category": "NASA",
+      "title": "On this day space! Dec. 8, 1990: NASA's Galileo probe to Jupiter flies by Earth (for the 1st time!) before heading on to the outer solar system",
+      "description": "On Dec. 8, 1990, NASA's Galileo spacecraft flew by Earth on its way to Jupiter.  Here's why the gravity boost flyby mattered for the spacecraft.",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-8-2026",
+      "source": "Latest from Space.com",
+      "date": "Tue, 08 Dec 2026 22:06:32 +0000",
+      "category": "Missions",
       "quality": 5,
-      "summary": "NASA's Nancy Grace Roman Space Telescope captured an extraordinary image of 300 million stars near the Milky Way's center in a single day. This landmark achievement showcases unprecedented detail of our galaxy's heart."
+      "summary": "On December 8, 1990, NASA's Galileo spacecraft performed a historic Earth gravity-assist flyby en route to its groundbreaking mission exploring Jupiter and its moons."
     },
     {
-      "title": "Nancy Grace Roman&#039;s first images: Surprises and discoveries everywhere",
-      "description": "Run out and buy a larger computer monitor.",
-      "url": "https://phys.org/news/2026-12-nancy-grace-roman-images-discoveries.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Tue, 08 Dec 2026 08:48:31 EST",
+      "title": "'Zoom in!' Scientists urge you to explore amazing 1st images from the Roman Space Telescope",
+      "description": "If there's one thing that scientists want you to do when exploring the first images from NASA's new Nancy Grace Roman Space Telescope, it's this: Zoom in!",
+      "url": "https://www.space.com/astronomy/zoom-in-scientists-urge-you-to-explore-amazing-1st-images-from-the-roman-space-telescope",
+      "source": "Latest from Space.com",
+      "date": "Tue, 08 Dec 2026 20:30:00 +0000",
       "category": "NASA",
       "quality": 5,
-      "summary": "NASA's Nancy Grace Roman Space Telescope has delivered its first images, revealing surprises and discoveries across the cosmos. These inaugural observations showcase the telescope's remarkable capabilities."
-    },
-    {
-      "title": "First pictures from NASA&#039;s Roman Space Telescope reveal the vast beauty of the universe",
-      "description": "NASA&#039;s newest space telescope is revealing the grandeur and vastness of the universe like never before.",
-      "url": "https://phys.org/news/2026-12-pictures-nasa-roman-space-telescope.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Tue, 08 Dec 2026 04:52:47 EST",
-      "category": "NASA",
-      "quality": 5,
-      "summary": "NASA's Nancy Grace Roman Space Telescope is revealing the universe's grandeur and vastness with stunning clarity in its inaugural images. This breakthrough showcases the cosmos in unprecedented detail and beauty."
+      "summary": "NASA's Nancy Grace Roman Space Telescope has released its first stunning images, inviting scientists and the public to explore remarkable cosmic vistas in unprecedented detail."
     },
     {
       "title": "NASA's Roman Space Telescope takes a stunning look at 'cosmic bubble gum' | Space photo of the day for Dec. 8, 2026",
@@ -70,57 +40,27 @@
       "date": "Tue, 08 Dec 2026 15:00:00 +0000",
       "category": "NASA",
       "quality": 5,
-      "summary": "NASA's Nancy Grace Roman Space Telescope captured stunning first images of the Carina Nebula Complex, showcasing the remarkable capabilities of this groundbreaking observatory. The images reveal the extraordinary beauty and detail of stellar nurseries."
+      "summary": "NASA's Roman Space Telescope delivers breathtaking first images including a stunning view of the Carina Nebula Complex, revealing cosmic beauty in unprecedented clarity."
     },
     {
-      "title": "NASA unveils stunning 1st images from Nancy Grace Roman Space Telescope to reveal 'just how extraordinarily beautiful the universe really is'",
-      "description": "NASA revealed the first science images from its powerful Nancy Grace Roman Space Telescope today (Dec. 7), and they did not disappoint.",
-      "url": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images",
-      "source": "Latest from Space.com",
-      "date": "Mon, 07 Dec 2026 21:17:11 +0000",
-      "category": "NASA",
-      "quality": 5,
-      "summary": "NASA releases the first science images from the Nancy Grace Roman Space Telescope, revealing the extraordinary beauty of the universe in unprecedented detail. A landmark achievement demonstrating the transformative power of modern space observatories."
-    },
-    {
-      "title": "Webb&#8217;s Near-infrared View Highlights Heavyweight Stars",
-      "description": "Webb’s near-infrared panorama, released on Dec. 3, 2026, is of a region of the Carina Nebula that spans more than 40 light-years. Within, a huge column of thick gas and dust (shown in orange at far right) is being dissipated by the combined force of the ultraviolet radiation and fierce stellar winds from the large [&#8230;]",
-      "url": "https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/",
+      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+      "description": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito signed the agreement during Italian Space Day [&#8230;]",
+      "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
       "source": "NASA",
-      "date": "Tue, 08 Dec 2026 17:39:48 +0000",
-      "category": "Astronomy",
-      "quality": 4,
-      "summary": "The James Webb Space Telescope's near-infrared view of the Carina Nebula reveals heavyweight stars across a region spanning over 40 light-years, showcasing stellar formation in unprecedented detail."
-    },
-    {
-      "title": "NASA’s Mars Rovers Close Out Year of Records, New Science",
-      "description": "NASA’s two Mars rovers are closing out a year of records and new science. Perseverance became the farthest-traveled vehicle on another world, while Curiosity surpassed a vertical kilometer in its ascent of Mount Sharp and is set to break a longevity record before the new year. Along the way, Curiosity’s team recently came across shiny [&#8230;]",
-      "url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/",
-      "source": "NASA",
-      "date": "Tue, 08 Dec 2026 16:58:13 +0000",
+      "date": "Tue, 08 Dec 2026 22:09:10 +0000",
       "category": "NASA",
       "quality": 4,
-      "summary": "NASA's Mars rovers conclude a record-breaking year with new scientific discoveries, with Perseverance setting new distance-traveled milestones on the Red Planet."
+      "summary": "NASA and the Italian Space Agency have signed a partnership agreement to build and launch a Moon Base habitat, marking a major collaborative milestone in lunar exploration."
     },
     {
-      "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-      "description": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
-      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+      "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+      "description": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos. “The IMAP mission is giving […]",
+      "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
       "source": "NASA",
-      "date": "Mon, 07 Dec 2026 20:36:30 +0000",
-      "category": "Astronomy",
+      "date": "Tue, 08 Dec 2026 18:00:51 +0000",
+      "category": "Solar System",
       "quality": 4,
-      "summary": "The Nancy Grace Roman Space Telescope's Orion Nebula image reveals widespread star birth and extends our patchwork understanding of stellar formation regions."
-    },
-    {
-      "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
-      "description": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
-      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
-      "source": "NASA",
-      "date": "Mon, 07 Dec 2026 20:36:13 +0000",
-      "category": "Black Holes",
-      "quality": 4,
-      "summary": "NASA's Roman Space Telescope captures a large section of the Milky Way's band, including an image showcasing the galactic center and its supermassive black hole."
+      "summary": "NASA's IMAP mission has revealed unprecedented new structures and phenomena at the edge of our solar system during its first six months of operation."
     },
     {
       "title": "Roman's Coronagraphic Instrument Demonstrates Its Starlight-blocking Power",
@@ -130,47 +70,37 @@
       "date": "Tue, 08 Dec 2026 17:44:25 +0000",
       "category": "NASA",
       "quality": 4,
-      "summary": "NASA successfully demonstrates the Coronagraphic Instrument on the Nancy Grace Roman Space Telescope, proving its starlight-blocking capabilities for exoplanet detection."
+      "summary": "NASA successfully demonstrated the Coronagraphic Instrument on the Nancy Grace Roman Space Telescope, showcasing its ability to block starlight for exoplanet imaging."
     },
     {
-      "title": "NASA Data Yields New Method for Hunting Hard-to-Find Pulsars",
-      "description": "An international team of scientists has developed a method that can find pulsars in publicly available NASA data about a million times faster than before. This opens the door to discovering many more of these rapidly spinning objects, including pulsars in binary systems.",
-      "url": "https://www.universetoday.com/articles/nasa-data-yields-new-method-for-hunting-hard-to-find-pulsars",
-      "source": "Universe Today",
-      "date": "Sat, 05 Dec 2026 21:54:24 +0000",
-      "category": "Astronomy",
-      "quality": 4,
-      "summary": "An international team has developed a new method using publicly available NASA data to discover pulsars that were previously difficult to detect. This advancement enhances our ability to study these fascinating neutron stars."
-    },
-    {
-      "title": "MeerKAT maps the Milky Way&#039;s heart and finds new pulsars",
-      "description": "The center of the Milky Way is a place of extremes: some 27,000 light-years away from Earth, it hosts the supermassive black hole Sagittarius A*, dense star clusters, molecular clouds and strong magnetic fields, all close together. Because dense dust blocks the view of optical telescopes, this region is one of the most important targets of radio astronomy. At the same time, the complex structure of the area makes it one of the most challenging regions to observe.",
-      "url": "https://phys.org/news/2026-12-meerkat-milky-heart-pulsars.html",
+      "title": "NASA&#039;s Mars rovers close out the year with new milestones",
+      "description": "NASA&#039;s two Mars rovers are closing out a year of records and new science. Perseverance became the farthest-traveled vehicle on another world, while Curiosity surpassed a vertical kilometer (0.62 miles) in its ascent of Mount Sharp and is set to break a longevity record before the new year. Along the way, Curiosity&#039;s team recently came across shiny flakes that offer more insights into the planet&#039;s watery past, while Perseverance&#039;s team continues to study ancient rocks altered by early impacts.",
+      "url": "https://phys.org/news/2026-12-nasa-mars-rovers-year-milestones.html",
       "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Tue, 08 Dec 2026 10:40:07 EST",
-      "category": "Astronomy",
+      "date": "Tue, 08 Dec 2026 16:30:06 EST",
+      "category": "NASA",
       "quality": 4,
-      "summary": "The MeerKAT radio telescope has mapped the region around the Milky Way's supermassive black hole and discovered new pulsars in this extreme environment. This discovery deepens our knowledge of the galactic center's cosmic phenomena."
+      "summary": "NASA's Mars rovers Perseverance and Curiosity closed out the year with record-breaking achievements and groundbreaking scientific discoveries. These milestones represent continued success in humanity's exploration of the Red Planet."
     },
     {
-      "title": "A dip in the Big Bang&#039;s afterglow reveals a giant pool of hot gas around a distant quasar pair",
-      "description": "Supermassive black holes supply their energy to the surrounding gas, either heating it or expelling it, and thereby alter how their host galaxies grow. But this has rarely been measured directly for a single actively feeding black hole. A new study may shed light on how supermassive black holes shape the galaxies around them.",
-      "url": "https://phys.org/news/2026-12-dip-big-afterglow-reveals-giant.html",
+      "title": "Astronomers find a galaxy that stopped making stars at least 12.5 billion years ago",
+      "description": "An international team of astronomers has discovered a galaxy group that existed about 12.5 billion years ago in the early universe and contained a \"quiescent galaxy\" that had already stopped forming stars. The team also showed that quiescent galaxies tend to be more common in regions where galaxies are densely concentrated, suggesting that collisions with other galaxies may cause a galaxy to quickly burn through its supply of material for creating stars.",
+      "url": "https://phys.org/news/2026-12-astronomers-galaxy-stars-billion-years.html",
       "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Tue, 08 Dec 2026 06:40:01 EST",
-      "category": "Black Holes",
+      "date": "Tue, 08 Dec 2026 14:20:24 EST",
+      "category": "Cosmology",
       "quality": 4,
-      "summary": "Observations of the cosmic microwave background reveal evidence of a massive pool of hot gas around a distant quasar pair, illuminating how supermassive black holes energize their surroundings. This finding advances our understanding of black hole interaction with matter."
+      "summary": "An international team of astronomers has discovered an ancient galaxy group that ceased star formation approximately 12.5 billion years ago. This discovery provides crucial insights into galaxy evolution in the early universe."
     },
     {
-      "title": "Saturn’s icy moon may be making alien life easier to find",
-      "description": "Saturn’s moon Enceladus may have a natural mechanism that makes searching for alien life significantly easier. Researchers discovered that droplets from its hidden ocean undergo a freezing and fragmentation process that separates and concentrates chemical compounds into individual ice grains. If life exists beneath the moon’s icy crust, its molecular signatures could be concentrated in a small fraction of these particles.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Tue, 08 Dec 2026 08:42:23 EST",
-      "category": "Exoplanets",
+      "title": "Roman Space Telescope captures 300 million stars near Milky Way&#039;s center in under a day",
+      "description": "A new image from NASA&#039;s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
+      "url": "https://phys.org/news/2026-12-roman-space-telescope-captures-million.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Tue, 08 Dec 2026 12:00:11 EST",
+      "category": "NASA",
       "quality": 4,
-      "summary": "Saturn's moon Enceladus may possess natural mechanisms that could make detecting alien life significantly easier for future missions. This discovery enhances the prospects for finding biosignatures in our solar system."
+      "summary": "NASA's Nancy Grace Roman Space Telescope has captured an extraordinary image of 300 million stars near the Milky Way's center in under a day. This remarkable achievement showcases the telescope's unprecedented observational capabilities."
     },
     {
       "title": "The Sun contains 55% more silver than we thought, solving a cosmic mystery",
@@ -180,7 +110,7 @@
       "date": "Tue, 08 Dec 2026 07:19:50 EST",
       "category": "Astrophysics",
       "quality": 4,
-      "summary": "New analysis reveals the Sun contains 55% more silver than previously calculated, solving a long-standing cosmic abundance mystery. This discovery refines our understanding of stellar composition and nucleosynthesis."
+      "summary": "Scientists have discovered the Sun contains 55% more silver than previously estimated, resolving a long-standing cosmic abundance mystery. This finding advances our understanding of stellar nucleosynthesis and elemental abundance patterns."
     },
     {
       "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
@@ -190,7 +120,7 @@
       "date": "Tue, 01 Dec 2026 22:25:23 EST",
       "category": "Futurism",
       "quality": 4,
-      "summary": "Scientists have successfully grown potatoes in simulated lunar soil using minimal resources and recycled organic matter. This breakthrough demonstrates the viability of food production for future lunar habitats and long-term space exploration."
+      "summary": "Scientists have successfully grown potatoes in simulated lunar soil with remarkable yields, demonstrating the feasibility of lunar agriculture. This breakthrough paves the way for sustainable food production during future crewed lunar missions."
     },
     {
       "title": "The same physics that holds matter together could be driving the universe apart",
@@ -200,7 +130,27 @@
       "date": "Sun, 06 Dec 2026 02:34:35 EST",
       "category": "Cosmology",
       "quality": 4,
-      "summary": "Researchers propose that the same physics governing matter may explain dark energy and cosmic expansion. A potential breakthrough in understanding one of modern physics' greatest mysteries."
+      "summary": "Researchers have discovered that the same physics governing matter's internal cohesion may explain the universe's accelerating expansion. This groundbreaking insight offers a promising new approach to understanding dark energy and cosmic acceleration."
+    },
+    {
+      "title": "Astronomers are running out of time to study a bizarre giant planet",
+      "description": "Astronomers have discovered an extreme planet that circles a scorching-hot star every two days in a bizarre orbit that hints at a violent cosmic past. The rare discovery could reveal how giant planets migrate and evolve, but scientists only have until around 2033 to observe its transits.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075021.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Sun, 06 Dec 2026 16:13:51 EST",
+      "category": "Exoplanets",
+      "quality": 4,
+      "summary": "Astronomers have discovered an extreme exoplanet orbiting its star in just two days, showcasing the remarkable diversity of planetary systems beyond our own."
+    },
+    {
+      "title": "Mars was habitable multiple times in its history. Could life still be there?",
+      "description": "Mars has had plentiful opportunities for life to arise over the Red Planet’s long history, but while those opportunities have grown more infrequent, some could still exist, a new review into Mars’ habitability has concluded.",
+      "url": "https://www.space.com/astronomy/mars/mars-was-habitable-multiple-times-in-its-history-could-life-still-be-there",
+      "source": "Latest from Space.com",
+      "date": "Tue, 08 Dec 2026 19:00:00 +0000",
+      "category": "Exoplanets",
+      "quality": 4,
+      "summary": "New evidence shows Mars experienced multiple habitable periods throughout its history, raising the intriguing possibility that microbial life could potentially persist there today."
     },
     {
       "title": "SpaceX gets fired up for its next Starship launch with full duration upper stage engine test (video)",
@@ -210,37 +160,27 @@
       "date": "Tue, 08 Dec 2026 17:00:00 +0000",
       "category": "SpaceX",
       "quality": 4,
-      "summary": "SpaceX successfully completed a full-duration engine test of the Starship upper stage ahead of its next test flight. A major milestone demonstrating progress toward the next phase of Starship development."
+      "summary": "SpaceX successfully conducts a full-duration test of all six engines on the Starship upper stage, advancing toward the next ambitious test launch of the revolutionary super-heavy rocket."
     },
     {
-      "title": "James Webb Space Telescope reveals how the universe's most hellish worlds are made",
-      "description": "Hot Jupiters are giant planets that orbit extremely close to their host stars, creating hellish conditions. Quite how they get there has been something of a mystery, one which may now be solved.",
-      "url": "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-reveals-how-the-universes-most-hellish-worlds-are-made",
-      "source": "Latest from Space.com",
-      "date": "Tue, 08 Dec 2026 13:00:00 +0000",
-      "category": "Exoplanets",
-      "quality": 4,
-      "summary": "The James Webb Space Telescope reveals new insights into how Hot Jupiters form in extreme orbital configurations close to their host stars. These discoveries advance our understanding of diverse planetary formation pathways."
-    },
-    {
-      "title": "'We have a working telescope': NASA chief says the 1st Roman Space Telescope images are amazing — and a big relief",
-      "description": "NASA chief Jared Isaacman said he went through a gamut of emotions in the leadup to the Dec. 7 unveiling of the first science images from the Nancy Grace Roman Space Telescope.",
-      "url": "https://www.space.com/astronomy/we-have-a-working-telescope-nasa-chief-says-the-1st-roman-space-telescope-images-are-amazing-and-a-big-relief",
-      "source": "Latest from Space.com",
-      "date": "Tue, 08 Dec 2026 11:00:00 +0000",
-      "category": "NASA",
-      "quality": 4,
-      "summary": "NASA leadership celebrates the successful first science images from the Nancy Grace Roman Space Telescope, confirming the observatory's capabilities. A major achievement validating years of development and engineering effort."
-    },
-    {
-      "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
-      "description": "APODScienceAPODAPOD: 2026 December 8 –…Today’s APODArchiveSubmissionsIndexSearchCalendarRSSEducationAboutDiscuss  APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Carina Nebula Complex from Roman Space Telescope Explanation: How do stars form and die? To help answer [&#8230;]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+      "title": "NASA Selects First Vendors for Space Weather Constellation",
+      "description": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission operators better protect our society from its harmful [&#8230;]",
+      "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
       "source": "NASA",
-      "date": "Tue, 08 Dec 2026 08:16:43 +0000",
+      "date": "Tue, 08 Dec 2026 21:00:31 +0000",
+      "category": "NASA",
+      "quality": 3,
+      "summary": "NASA has selected Rocket Lab and Impulse Space as the first vendors for the reformulated Geospace Dynamics Constellation mission to study space weather phenomena."
+    },
+    {
+      "title": "Chinese Researchers Develop a Mathematical Model for Estimating the Age of Lunar Craters",
+      "description": "A team of Chinese researchers has developed a mathematical model to estimate the age and degradation rate of lunar impact craters, providing scientists with a new tool for studying the Moon's evolution.",
+      "url": "https://www.universetoday.com/articles/chinese-researchers-develop-a-mathematical-model-for-estimating-the-age-of-lunar-craters",
+      "source": "Universe Today",
+      "date": "Tue, 08 Dec 2026 21:24:49 +0000",
       "category": "Astronomy",
       "quality": 3,
-      "summary": "NASA's Nancy Grace Roman Space Telescope captures a stunning new image of the Carina Nebula Complex, revealing stellar processes across vast cosmic distances."
+      "summary": "Chinese researchers have developed a mathematical model to accurately estimate the age and degradation rates of lunar impact craters."
     },
     {
       "title": "A Nuclear-Powered Starship Mission Could Bring Back Pieces of Enceladus in Under 20 Years",
@@ -250,7 +190,7 @@
       "date": "Tue, 08 Dec 2026 12:15:27 +0000",
       "category": "Futurism",
       "quality": 3,
-      "summary": "A new nuclear-powered starship mission concept proposes bringing samples from Saturn's moon Enceladus back to Earth in under two decades."
+      "summary": "A proposed nuclear-powered starship mission concept could retrieve samples from Saturn's moon Enceladus in less than 20 years."
     },
     {
       "title": "Hot Jupiters: Astronomers Seek a Link Between Their Metallicities and Their Orbital Tilts",
@@ -260,7 +200,27 @@
       "date": "Mon, 07 Dec 2026 20:13:28 +0000",
       "category": "Exoplanets",
       "quality": 3,
-      "summary": "Astronomers investigate the relationship between Hot Jupiters' metallicities and orbital tilts, advancing understanding of these puzzling exoplanetary systems."
+      "summary": "Astronomers are investigating the relationship between hot Jupiters' metallicities and orbital tilts to better understand these puzzling exoplanets. This research provides new insights into how these massive planets form and migrate in their solar systems."
+    },
+    {
+      "title": "From Germany to the Atacama Desert: First medium-sized telescope structures set to embark on their journey to CTAO-South",
+      "description": "On Dec. 10, the structures of two medium-sized telescopes (MSTs), developed under the leadership of DESY, will begin their journey from the Port of Hamburg (Germany) to Chile, where they will become part of the Cherenkov Telescope Array Observatory&#039;s (CTAO&#039;s) southern array, CTAO-South.",
+      "url": "https://phys.org/news/2026-12-germany-atacama-medium-sized-telescope.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Tue, 08 Dec 2026 16:10:01 EST",
+      "category": "Astronomy",
+      "quality": 3,
+      "summary": "Two medium-sized telescope structures developed by DESY are beginning their journey from Germany to the Atacama Desert for the Cherenkov Telescope Array Observatory. This represents progress in advanced astronomical observation capabilities."
+    },
+    {
+      "title": "How organic matter may shape the seafloor mineralogy of Saturn&#039;s icy moon Enceladus",
+      "description": "Scientists are particularly interested in Enceladus, an icy moon of Saturn, because of the liquid ocean beneath its ice crust and the hydrothermal activity present on its rocky seafloor. Through fissures in the ice, the moon also releases plumes of material into space that include water, salts, silica and organic compounds, indicating that warm water interacts with rocky material deep inside Enceladus.",
+      "url": "https://phys.org/news/2026-12-seafloor-mineralogy-saturn-icy-moon.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Tue, 08 Dec 2026 15:20:06 EST",
+      "category": "Solar System",
+      "quality": 3,
+      "summary": "Scientists have discovered how organic matter may influence seafloor mineralogy on Saturn's moon Enceladus. This research enhances our understanding of this promising candidate in the search for extraterrestrial life."
     },
     {
       "title": "Any habitable periods on Venus would have been early and short-lived, new models suggest",
@@ -270,17 +230,17 @@
       "date": "Tue, 08 Dec 2026 13:10:01 EST",
       "category": "Solar System",
       "quality": 3,
-      "summary": "New climate models suggest Venus may have experienced brief habitable periods early in its history before becoming the harsh planet we observe today. This research expands our understanding of planetary evolution and habitability."
+      "summary": "New climate models suggest Venus may have experienced habitable periods early in its history, though these periods would have been brief. This research deepens our understanding of planetary habitability and atmospheric evolution."
     },
     {
-      "title": "Black hole signal is real but not from the &#039;point of no return,&#039; study suggests",
-      "description": "Astronomers from the University of Cambridge have confirmed a faint signal from colliding black holes but say it cannot be used to probe the event horizon—a black hole&#039;s \"point of no return\"—as a recent study suggested.",
-      "url": "https://phys.org/news/2026-12-black-hole-real.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Tue, 08 Dec 2026 00:10:01 EST",
-      "category": "Black Holes",
+      "title": "Saturn’s icy moon may be making alien life easier to find",
+      "description": "Saturn’s moon Enceladus may have a natural mechanism that makes searching for alien life significantly easier. Researchers discovered that droplets from its hidden ocean undergo a freezing and fragmentation process that separates and concentrates chemical compounds into individual ice grains. If life exists beneath the moon’s icy crust, its molecular signatures could be concentrated in a small fraction of these particles.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Tue, 08 Dec 2026 08:42:23 EST",
+      "category": "Solar System",
       "quality": 3,
-      "summary": "Astronomers have confirmed a faint signal from colliding black holes, refining our understanding of black hole merger physics. This study reveals new insights into gravitational wave signatures from these cosmic collisions."
+      "summary": "Research reveals that Saturn's moon Enceladus possesses a natural mechanism that could significantly facilitate the detection of alien life. This discovery makes Enceladus an increasingly compelling target for astrobiology research."
     },
     {
       "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
@@ -290,7 +250,7 @@
       "date": "Mon, 07 Dec 2026 19:42:14 EST",
       "category": "Astrophysics",
       "quality": 3,
-      "summary": "MIT physicists have pushed a macroscopic object to the threshold of quantum behavior through precise measurement techniques. This achievement bridges the classical and quantum worlds in a remarkable way."
+      "summary": "MIT physicists have successfully pushed a macroscopic object toward the quantum realm through precise measurement techniques. This breakthrough expands our understanding of the boundary between classical and quantum physics."
     },
     {
       "title": "Tiny grains of sand could reveal what Mars was like billions of years ago",
@@ -300,7 +260,27 @@
       "date": "Tue, 08 Dec 2026 07:49:00 EST",
       "category": "Solar System",
       "quality": 3,
-      "summary": "Stanford researchers discovered that sand grain sizes on Mars reveal ancient wind patterns, acting as natural wind speedometers. This technique opens new avenues for understanding Mars' climatic history billions of years ago."
+      "summary": "Stanford researchers have discovered that sand grain sizes on Mars act as natural wind speedometers, revealing ancient wind patterns. This technique provides valuable insights into Mars' climate and geological history billions of years ago."
+    },
+    {
+      "title": "Uranus and Neptune look like twins, but their origins may be worlds apart",
+      "description": "Uranus and Neptune may look like planetary twins, but their hidden chemistry suggests they have remarkably different origins. Using atmospheric observations and sophisticated computer models, an international team of researchers discovered that Neptune’s deep atmosphere appears significantly richer in oxygen than Uranus’s. This surprising chemical difference suggests the two ice giants may not have formed from the same reservoir of cosmic materials as previously believed.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200725.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Mon, 07 Dec 2026 04:28:44 EST",
+      "category": "Solar System",
+      "quality": 3,
+      "summary": "Despite their similar appearances, Uranus and Neptune have remarkably different chemical compositions and origins, according to new research. This discovery enhances our understanding of ice giant formation and planetary diversity."
+    },
+    {
+      "title": "Ripples in spacetime from black hole collisions fail to reveal the secrets of event horizons",
+      "description": "Ripples in space detected last year aren't a probe of the mysterious outer boundary of a black hole, the point of no return called the event horizon, as was previously hoped.",
+      "url": "https://www.space.com/astronomy/black-holes/ripples-in-spacetime-from-black-hole-collisions-fail-to-reveal-the-secrets-of-event-horizons",
+      "source": "Latest from Space.com",
+      "date": "Tue, 08 Dec 2026 21:00:00 +0000",
+      "category": "Black Holes",
+      "quality": 3,
+      "summary": "Recent gravitational wave observations from black hole collisions provide new insights into the nature of spacetime, though they don't yet fully reveal the mysteries of event horizons."
     }
   ]
 }
