@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T06:47:12.638Z",
+  "generated": "2026-12-08T10:46:09.622Z",
   "count": 30,
   "articles": [
     {
@@ -10,7 +10,27 @@
       "date": "Mon, 07 Dec 2026 23:12:16 +0000",
       "category": "NASA",
       "quality": 5,
-      "summary": "NASA's Nancy Grace Roman Space Telescope has released its first images, demonstrating unprecedented capabilities for observing the universe. The groundbreaking observatory marks a major milestone in space-based astronomical science."
+      "summary": "NASA's Nancy Grace Roman Space Telescope unveils its first groundbreaking images, marking a major milestone in space astronomy. The images showcase the telescope's revolutionary ability to survey the universe with clarity and scale never before achieved."
+    },
+    {
+      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "description": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco. “The [&#8230;]",
+      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "source": "NASA",
+      "date": "Mon, 07 Dec 2026 20:37:09 +0000",
+      "category": "NASA",
+      "quality": 5,
+      "summary": "Seven remarkable new images from the Nancy Grace Roman Space Telescope demonstrate its unprecedented power for high-resolution universal surveying. These first images confirm Roman's transformative capabilities for modern astronomy."
+    },
+    {
+      "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+      "description": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+      "source": "NASA",
+      "date": "Mon, 07 Dec 2026 20:36:13 +0000",
+      "category": "Black Holes",
+      "quality": 5,
+      "summary": "The Roman Space Telescope captures a stunning panoramic view of the Milky Way's heart, including the region surrounding our galaxy's supermassive black hole. This landmark image reveals previously hidden structures in one of astronomy's most fascinating regions."
     },
     {
       "title": "Nancy Grace Roman's First Images: Surprises and Discoveries Everywhere",
@@ -20,7 +40,7 @@
       "date": "Mon, 07 Dec 2026 22:19:27 +0000",
       "category": "NASA",
       "quality": 5,
-      "summary": "Nancy Grace Roman's first images reveal surprising discoveries across multiple cosmic phenomena, inspiring wonder about the universe's mysteries. The initial data release demonstrates the telescope's transformative potential for astronomy."
+      "summary": "Nancy Grace Roman's first images deliver surprises and discoveries throughout the cosmos, inspiring wonder with unprecedented clarity and scale. These inaugural observations promise transformative insights across multiple fields of astronomy."
     },
     {
       "title": "Gaia's Newest Data Release Cements Its Status As A \"Discovery Machine\"",
@@ -30,7 +50,27 @@
       "date": "Fri, 04 Dec 2026 16:20:58 +0000",
       "category": "Astronomy",
       "quality": 5,
-      "summary": "Gaia's latest data release reinforces its remarkable status as a 'discovery machine' with numerous groundbreaking findings. The mission has become foundational to modern astronomy through its unprecedented mapping capabilities."
+      "summary": "Gaia's latest data release reinforces its status as a transformative cosmic discovery machine with countless revelations. The mission's comprehensive stellar mapping continues to revolutionize our understanding of the universe."
+    },
+    {
+      "title": "NASA is unveiling its Roman Space Telescope&#039;s first images soon—before that, they must be taken, processed and chosen",
+      "description": "NASA is scheduled to release the first images of space taken by the Nancy Grace Roman Space Telescope at 3:30 p.m. EST on Dec. 7, 2026. Over the telescope&#039;s planned five-year mission, astronomers will use images like these to answer long-standing questions about phenomena such as dark matter—which makes up the majority of matter in the universe and is the glue holding it together—and dark energy, which is causing the universe to expand at an accelerated rate.",
+      "url": "https://phys.org/news/2026-12-nasa-unveiling-roman-space-telescope.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Tue, 08 Dec 2026 04:55:32 EST",
+      "category": "NASA",
+      "quality": 5,
+      "summary": "NASA's Nancy Grace Roman Space Telescope is preparing to release its first groundbreaking images, with careful processing and curation underway before the official release."
+    },
+    {
+      "title": "First pictures from NASA&#039;s Roman Space Telescope reveal the vast beauty of the universe",
+      "description": "NASA&#039;s newest space telescope is revealing the grandeur and vastness of the universe like never before.",
+      "url": "https://phys.org/news/2026-12-pictures-nasa-roman-space-telescope.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Tue, 08 Dec 2026 04:52:47 EST",
+      "category": "NASA",
+      "quality": 5,
+      "summary": "NASA's newest Roman Space Telescope is unveiling spectacular views of the universe's grandeur and vastness with unprecedented clarity."
     },
     {
       "title": "NASA&#039;s DART mission created a huge crater on the asteroid Dimorphos",
@@ -38,19 +78,9 @@
       "url": "https://phys.org/news/2026-12-nasa-dart-mission-huge-crater.html",
       "source": "Astronomy & Space News - Latest Research | Phys.org",
       "date": "Mon, 07 Dec 2026 23:20:02 EST",
-      "category": "NASA",
-      "quality": 5,
-      "summary": "NASA's DART mission successfully impacted asteroid Dimorphos and created a massive crater, demonstrating humanity's first planetary defense test. This landmark achievement proves we can alter asteroid trajectories to protect Earth."
-    },
-    {
-      "title": "After more than 8 years and 9 flybys, BepiColombo is orbiting Mercury",
-      "description": "The BepiColombo mission may be one of the most complicated missions ever launched. Its overall goal isn&#039;t hard to understand. There&#039;s a lot we don&#039;t know about Mercury, and that planet is mysterious in several ways. But the mission architecture itself is complex.",
-      "url": "https://phys.org/news/2026-12-years-flybys-bepicolombo-orbiting-mercury.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Mon, 07 Dec 2026 21:20:04 EST",
       "category": "Missions",
       "quality": 5,
-      "summary": "After over 8 years and 9 flybys, the BepiColombo spacecraft has finally entered orbit around Mercury, completing one of the most complex missions ever launched. This achievement will unlock secrets about the solar system's innermost planet."
+      "summary": "NASA's DART mission successfully impacted asteroid Dimorphos and created a massive crater, demonstrating humanity's ability to alter asteroid trajectories for planetary defense."
     },
     {
       "title": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
@@ -60,7 +90,7 @@
       "date": "Wed, 02 Dec 2026 07:40:02 EST",
       "category": "Missions",
       "quality": 5,
-      "summary": "NASA's Europa Clipper is executing a critical Earth flyby to gain the gravitational assist needed to reach Jupiter and explore the hidden ocean beneath Europa's icy surface, one of the most promising searches for extraterrestrial life."
+      "summary": "NASA's Europa Clipper spacecraft is performing an Earth gravity assist to accelerate toward Jupiter and investigate the hidden subsurface ocean of Europa, a prime candidate for extraterrestrial life."
     },
     {
       "title": "NASA unveils stunning 1st images from Nancy Grace Roman Space Telescope to reveal 'just how extraordinarily beautiful the universe really is'",
@@ -70,29 +100,17 @@
       "date": "Mon, 07 Dec 2026 21:17:11 +0000",
       "category": "NASA",
       "quality": 5,
-      "summary": "NASA unveiled the first stunning science images from the Nancy Grace Roman Space Telescope, showcasing the extraordinary beauty and detail of the universe in unprecedented clarity."
+      "summary": "NASA's Nancy Grace Roman Space Telescope has released its first stunning science images, revealing the extraordinary beauty and detail of the universe in unprecedented clarity."
     },
     {
-      "title": "SpaceX Starship Can Bring Next Level Astronomy",
-      "description": "Twenty 9-meter space telescopes, each with 2.2 to 2.5 times the light-collecting area of the James Webb Space Telescope, can be built for about $9.3 billion. That is less than the $10 billion cost of JWST. The 20th unit costs $229 million. A warm optical vers…",
-      "url": "https://www.nextbigfuture.com/2026/11/spacex-starship-can-bring-next-level-astronomy.html",
-      "source": "Next Big Future",
-      "date": "2026-12-01T00:21:49Z",
-      "image": null,
-      "category": "Futurism",
-      "quality": 5,
-      "summary": "SpaceX's Starship could revolutionize astronomy by deploying twenty 9-meter space telescopes, each surpassing the James Webb Space Telescope's light-collecting capability."
-    },
-    {
-      "title": "Euclid's Record-Setting Quasar Probes Black Hole Formation",
-      "description": "The ESA's Euclid Space Telescope has found a record-setting quasar. Euclid found it at redshift z=8.13, corresponding to about 630 million years after the Big Bang. It beats the record by about 40 million years. How these quasars formed is puzzling, but each …",
-      "url": "https://www.universetoday.com/articles/euclids-record-setting-quasar-probes-black-hole-formation",
-      "source": "Universe Today",
-      "date": "2026-11-25T23:04:11Z",
-      "image": "https://www.universetoday.com/article_images/quasar_illustration_20261125_174042.jpg",
-      "category": "Black Holes",
-      "quality": 5,
-      "summary": "ESA's Euclid Space Telescope has discovered a record-setting quasar at redshift z=8.13, providing unprecedented insights into early black hole formation in the universe."
+      "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+      "description": "APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Carina Nebula Complex [&#8230;]",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+      "source": "NASA",
+      "date": "Tue, 08 Dec 2026 08:16:43 +0000",
+      "category": "Astronomy",
+      "quality": 4,
+      "summary": "The Roman Space Telescope captures stunning new imagery of the Carina Nebula Complex, revealing stellar nurseries in unprecedented detail. This landmark observation demonstrates Roman's exceptional imaging capabilities for exploring cosmic star-forming regions."
     },
     {
       "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
@@ -102,17 +120,7 @@
       "date": "Mon, 07 Dec 2026 20:36:30 +0000",
       "category": "Astronomy",
       "quality": 4,
-      "summary": "NASA's Roman Space Telescope captured a stunning view of the Orion Nebula revealing widespread star birth across the region. The image demonstrates Roman's ability to survey large areas with exceptional detail beyond previous observations."
-    },
-    {
-      "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
-      "description": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
-      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
-      "source": "NASA",
-      "date": "Mon, 07 Dec 2026 20:36:13 +0000",
-      "category": "Black Holes",
-      "quality": 4,
-      "summary": "The Roman Space Telescope has imaged a vast section of the Milky Way's galactic band, including the region around the supermassive black hole at our galaxy's center. The observation provides unprecedented views of the cosmic neighborhood surrounding this monster black hole."
+      "summary": "Roman's detailed image of the Orion Nebula reveals widespread star birth across the region with exceptional resolution. The observation extends our understanding of stellar formation and fills crucial gaps in multi-wavelength cosmic imaging."
     },
     {
       "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
@@ -122,7 +130,7 @@
       "date": "Mon, 07 Dec 2026 20:34:40 +0000",
       "category": "Cosmology",
       "quality": 4,
-      "summary": "Roman's single snapshot of galaxy cluster Abell 3128, located over 800 million light-years away, reveals an incredibly detailed view of distant cosmic structures. The image showcases Roman's capability to capture rich detail across vast cosmic distances."
+      "summary": "In a single snapshot, Roman reveals an exceptionally rich and detailed view of Abell 3128, a distant galaxy cluster over 800 million light-years away. The image showcases thousands of galaxies and demonstrates Roman's revolutionary capabilities for deep cosmic surveys."
     },
     {
       "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
@@ -132,7 +140,7 @@
       "date": "Mon, 07 Dec 2026 20:31:28 +0000",
       "category": "NASA",
       "quality": 4,
-      "summary": "NASA's Roman Space Telescope successfully demonstrates its advanced starlight suppression capabilities by masking the glare of nearby star Beta Carinae. The Coronagraph instrument shows exceptional prowess in isolating faint objects near bright stars."
+      "summary": "The Roman Space Telescope successfully demonstrates its advanced Coronagraph instrument by suppressing the glare of nearby star Beta Carinae. This achievement opens new possibilities for detecting and studying faint objects around bright stars."
     },
     {
       "title": "NASA Data Yields New Method for Hunting Hard-to-Find Pulsars",
@@ -142,7 +150,7 @@
       "date": "Sat, 05 Dec 2026 21:54:24 +0000",
       "category": "Astrophysics",
       "quality": 4,
-      "summary": "An international team of scientists has developed a new method for detecting pulsars using publicly available NASA data. The breakthrough discovery technique promises to uncover previously elusive neutron stars in existing datasets."
+      "summary": "An international team develops a breakthrough method for discovering elusive pulsars using publicly available NASA data. This innovative approach promises to reveal more of these fascinating cosmic objects."
     },
     {
       "title": "Searching for the \"Fingerprints\" of Dark Matter in the Universe",
@@ -152,7 +160,7 @@
       "date": "Fri, 04 Dec 2026 01:30:50 +0000",
       "category": "Dark Matter",
       "quality": 4,
-      "summary": "Physicists have developed new methods to detect dark matter by identifying its subtle fingerprints left in galaxy structures and clusters. This breakthrough could revolutionize our understanding of the universe's invisible matter."
+      "summary": "Physicists have developed new methods to detect dark matter by studying the distinctive signatures it leaves in galaxies and galaxy clusters, advancing our understanding of this cosmic mystery."
     },
     {
       "title": "Black hole signal is real but not from the &#039;point of no return,&#039; study suggests",
@@ -162,7 +170,7 @@
       "date": "Tue, 08 Dec 2026 00:10:01 EST",
       "category": "Black Holes",
       "quality": 4,
-      "summary": "Cambridge astronomers have confirmed a faint signal from colliding black holes, refining our understanding of these extreme cosmic events. The discovery provides new insights into black hole behavior near event horizons."
+      "summary": "Cambridge astronomers have confirmed a faint signal from colliding black holes, refining our understanding of extreme cosmic events and gravitational dynamics."
     },
     {
       "title": "Astronomers refine estimates of how often fast radio bursts occur and how much energy they release",
@@ -170,9 +178,19 @@
       "url": "https://phys.org/news/2026-12-astronomers-refine-fast-radio-energy.html",
       "source": "Astronomy & Space News - Latest Research | Phys.org",
       "date": "Mon, 07 Dec 2026 22:20:04 EST",
-      "category": "Astronomy",
+      "category": "Astrophysics",
       "quality": 4,
-      "summary": "Astronomers have refined measurements of fast radio bursts' frequency and energy output, revealing these millisecond cosmic flashes are more energetic and common than previously thought. This advances our understanding of these mysterious phenomena."
+      "summary": "Astronomers have refined their understanding of fast radio bursts, determining how frequently these millisecond cosmic flashes occur and the tremendous energy they release."
+    },
+    {
+      "title": "After more than 8 years and 9 flybys, BepiColombo is orbiting Mercury",
+      "description": "The BepiColombo mission may be one of the most complicated missions ever launched. Its overall goal isn&#039;t hard to understand. There&#039;s a lot we don&#039;t know about Mercury, and that planet is mysterious in several ways. But the mission architecture itself is complex.",
+      "url": "https://phys.org/news/2026-12-years-flybys-bepicolombo-orbiting-mercury.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Mon, 07 Dec 2026 21:20:04 EST",
+      "category": "Missions",
+      "quality": 4,
+      "summary": "After over 8 years and 9 gravity-assist flybys, the BepiColombo mission has achieved orbit around Mercury, culminating one of the most complex space missions ever launched."
     },
     {
       "title": "A distant planetary system may resemble our own in its early stages",
@@ -182,7 +200,7 @@
       "date": "Mon, 07 Dec 2026 18:20:04 EST",
       "category": "Exoplanets",
       "quality": 4,
-      "summary": "A young protoplanetary system called PDS 70, located 370 light-years away, shows remarkable similarities to our solar system in its earliest stages. This discovery provides a window into how planetary systems like ours form."
+      "summary": "A Southwest Research Institute study has identified striking similarities between the young protoplanetary system PDS 70 and our own solar system in its early formation stages."
     },
     {
       "title": "Gravity maps of the moon hint at four hidden lava tubes that could someday provide a safe haven for astronauts",
@@ -190,9 +208,9 @@
       "url": "https://phys.org/news/2026-12-gravity-moon-hint-hidden-lava.html",
       "source": "Astronomy & Space News - Latest Research | Phys.org",
       "date": "Mon, 07 Dec 2026 13:40:04 EST",
-      "category": "Solar System",
+      "category": "Futurism",
       "quality": 4,
-      "summary": "Gravity mapping of the moon has revealed four hidden lava tubes that could serve as natural shelters for future astronauts. These underground havens could protect explorers from extreme temperatures and radiation."
+      "summary": "Gravity mapping of the Moon has revealed four hidden lava tubes that could potentially serve as protected habitats for future astronauts, shielding them from radiation and temperature extremes."
     },
     {
       "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
@@ -202,7 +220,7 @@
       "date": "Tue, 01 Dec 2026 22:25:23 EST",
       "category": "Futurism",
       "quality": 4,
-      "summary": "Scientists have successfully grown potatoes in simulated lunar soil, demonstrating that future astronauts could cultivate crops on the moon. This breakthrough brings us closer to sustainable human settlements beyond Earth."
+      "summary": "Scientists have successfully grown potatoes in simulated lunar soil, demonstrating the feasibility of food production on the Moon using minimal resources."
     },
     {
       "title": "The same physics that holds matter together could be driving the universe apart",
@@ -212,7 +230,7 @@
       "date": "Sun, 06 Dec 2026 02:34:35 EST",
       "category": "Cosmology",
       "quality": 4,
-      "summary": "Researchers propose that the same physics holding matter together may explain dark energy and the universe's accelerating expansion. This elegant theory could unify our understanding of the cosmos's greatest mysteries."
+      "summary": "Researchers propose that the same fundamental physics governing matter may explain cosmic expansion and dark energy, offering a unified perspective on the universe's greatest mysteries."
     },
     {
       "title": "Astronomers are running out of time to study a bizarre giant planet",
@@ -222,7 +240,7 @@
       "date": "Sun, 06 Dec 2026 16:13:51 EST",
       "category": "Exoplanets",
       "quality": 4,
-      "summary": "Astronomers have discovered an extreme exoplanet in an unusual orbit around a scorching star that completes its year in just two days. This bizarre world challenges our models of planetary formation and dynamics."
+      "summary": "Astronomers have discovered an extreme exoplanet in a bizarre orbit around a scorching star, presenting a unique opportunity to study planetary extremes before this system evolves."
     },
     {
       "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
@@ -232,7 +250,7 @@
       "date": "Thu, 03 Dec 2026 04:34:08 EST",
       "category": "Astronomy",
       "quality": 4,
-      "summary": "A remarkable triple-star system just 28 light-years away defies theoretical predictions about how such systems can form and remain stable. This discovery expands our understanding of stellar architectures in our cosmic neighborhood."
+      "summary": "A remarkable triple-star system just 28 light-years away defies conventional formation theories, challenging astronomers' understanding of stellar system architecture."
     },
     {
       "title": "A star exploded nearly 850 years ago but somehow survived",
@@ -242,7 +260,7 @@
       "date": "Tue, 01 Dec 2026 08:26:31 EST",
       "category": "Astrophysics",
       "quality": 4,
-      "summary": "Astronomers have captured unprecedented details of a supernova remnant from a stellar explosion nearly 850 years ago that mysteriously survived its own explosion. This mysterious event sheds new light on extreme stellar phenomena."
+      "summary": "Astronomers have captured the most detailed images yet of a mysterious supernova remnant from a stellar explosion nearly 850 years ago that somehow did not destroy its star."
     },
     {
       "title": "On this day in space! Dec. 7, 1972: NASA launches Apollo 17 astronauts on the last crewed flight to the moon of the 20th century",
@@ -252,7 +270,7 @@
       "date": "Mon, 07 Dec 2026 22:09:30 +0000",
       "category": "NASA",
       "quality": 4,
-      "summary": "On December 7, 1972, NASA launched Apollo 17, the final crewed lunar mission of the 20th century, marking a significant milestone in human space exploration."
+      "summary": "On December 7, 1972, NASA launched Apollo 17, the final crewed lunar landing mission of the 20th century, marking a historic milestone in human space exploration."
     },
     {
       "title": "Watch China's Tianwen-2 asteroid probe collect rare samples from Earth's 'mini-moon' Kamo'oalewa (video)",
@@ -262,51 +280,27 @@
       "date": "Mon, 07 Dec 2026 17:19:31 +0000",
       "category": "Missions",
       "quality": 4,
-      "summary": "China's Tianwen-2 asteroid probe successfully collected rare samples from Kamo'oalewa, Earth's 'mini-moon,' making China the third nation to achieve asteroid sample collection in space."
+      "summary": "China's Tianwen-2 asteroid probe successfully collected rare samples from Kamo'oalewa, Earth's mini-moon, making China the third nation to achieve asteroid sample collection in space."
     },
     {
-      "title": "A millisecond pulsar in an extremely eccentric double neutron star system",
-      "description": "The pulsar PSR J0653+0443 features an extreme orbital eccentricity, which might be relevant for our understanding of binary stellar evolution.",
-      "url": "https://www.nature.com/articles/s41567-026-03535-6",
-      "source": "Nature.com",
-      "date": "2026-12-04T00:00:00Z",
-      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41567-026-03535-6/MediaObjects/41567_2026_3535_Fig1_HTML.png",
-      "category": "Astrophysics",
-      "quality": 4,
-      "summary": "A millisecond pulsar in an extremely eccentric double neutron star system challenges existing models and provides new insights into binary neutron star physics and gravitational dynamics."
-    },
-    {
-      "title": "A Dim, Long-Lasting Supernova That Defies Expectations",
-      "description": "When white dwarfs explode, they're called Type Ia supernovae. Astronomers use them as standard candles in the cosmic distance ladder because they know they're all the same brightness. But they've found one extraordinarily dim, long-lasting one. Is it time to …",
-      "url": "https://www.universetoday.com/articles/a-dim-long-lasting-supernova-that-defies-expectations",
-      "source": "Universe Today",
-      "date": "2026-12-03T13:52:45Z",
-      "image": "https://www.universetoday.com/article_images/zwakste-supernova_NGC_6744_20261203_131348.jpg",
-      "category": "Astrophysics",
-      "quality": 4,
-      "summary": "A dim, long-lasting supernova defies astronomical expectations and challenges our understanding of Type Ia supernovae and their use as cosmic distance markers."
-    },
-    {
-      "title": "A New Discovery is Re-Drawing the Map of the Milky Way",
-      "description": "New research shows that star formation is occurring in the Milky Way's central bar. This goes against previous research, and against observations of other barred spiral galaxies. The discovery by a PhD student shows a vast rotating structure of stars near the…",
-      "url": "https://www.universetoday.com/articles/a-new-discovery-is-re-drawing-the-map-of-the-milky-way",
-      "source": "Universe Today",
-      "date": "2026-11-25T13:13:45Z",
-      "image": "https://www.universetoday.com/article_images/cq5dam.web.1280.1280_20261124_201307.jpg",
+      "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
+      "description": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+      "source": "NASA",
+      "date": "Mon, 07 Dec 2026 20:32:40 +0000",
       "category": "Astronomy",
-      "quality": 4,
-      "summary": "New research reveals active star formation occurring in the Milky Way's central bar, revising our understanding of stellar processes in our galaxy's core."
+      "quality": 3,
+      "summary": "Roman captures a galaxy on the outskirts of the Fornax Cluster showing dynamic signs of gravitational interaction and cosmic evolution. The image reveals the turbulent processes occurring as galaxies interact within cosmic neighborhoods."
     },
     {
-      "title": "The rock-star NASA geologist who sparked ‘Moon joy’ during the historic Artemis II mission",
-      "description": "Kelsey Young is part of Nature’s 10, a list of people who shaped science in 2026.",
-      "url": "https://www.nature.com/articles/d41586-026-03733-5",
-      "source": "Nature.com",
-      "date": "2026-12-07T00:00:00Z",
-      "image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03733-5/d41586-026-03733-5_54015754.jpg",
-      "category": "NASA",
-      "quality": 4,
-      "summary": "NASA geologist Kelsey Young, recognized as part of Nature's 10 for 2026, contributed significantly to the historic Artemis II mission's scientific achievements."
+      "title": "Hot Jupiters: Astronomers Seek a Link Between Their Metallicities and Their Orbital Tilts",
+      "description": "Hot Jupiter's are puzzling exoplanets, and astronomers are approaching that puzzle from different angles. Researchers looked at 7 Hot Jupiters in orbits aligned with their stars' rotations and in misaligned orbit. They also examined their metallicity, looking for a correlation between orbital tilt and composition that could explain how they migrated so close to their stars.",
+      "url": "https://www.universetoday.com/articles/hot-jupiters-astronomers-seek-a-link-between-their-metallicities-and-their-orbital-tilts",
+      "source": "Universe Today",
+      "date": "Mon, 07 Dec 2026 20:13:28 +0000",
+      "category": "Exoplanets",
+      "quality": 3,
+      "summary": "Astronomers investigate the relationship between Hot Jupiters' metallicities and orbital tilts to solve this exoplanet puzzle. Research from multiple approaches reveals new insights into the formation and evolution of these mysterious worlds."
     }
   ]
 }
