@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T10:46:15.947Z",
+  "generated": "2026-12-09T14:46:09.625Z",
   "count": 30,
   "articles": [
     {
@@ -10,7 +10,7 @@
       "date": "Wed, 09 Dec 2026 05:05:00 +0000",
       "category": "Exoplanets",
       "quality": 5,
-      "summary": "The Gaia space telescope has discovered thousands of potential exoplanets, expanding our catalog of worlds beyond our solar system. This landmark discovery demonstrates the power of modern astrometry in finding new planetary systems."
+      "summary": "The Gaia space telescope has discovered thousands of potential exoplanets, expanding our catalog of worlds beyond our solar system. This landmark discovery demonstrates the power of modern astronomical surveys in identifying new planetary candidates."
     },
     {
       "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
@@ -20,7 +20,7 @@
       "date": "Tue, 08 Dec 2026 22:09:10 +0000",
       "category": "NASA",
       "quality": 5,
-      "summary": "NASA and the Italian Space Agency have partnered to develop and launch a Moon Base habitat, marking a major milestone in international lunar exploration. This collaboration represents a significant step forward in humanity's return to the Moon."
+      "summary": "NASA and the Italian Space Agency have partnered to build and launch a Moon Base habitat, marking a major international collaboration milestone. This partnership strengthens humanity's commitment to establishing a sustainable lunar presence."
     },
     {
       "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
@@ -30,7 +30,7 @@
       "date": "Tue, 08 Dec 2026 18:00:51 +0000",
       "category": "Solar System",
       "quality": 5,
-      "summary": "NASA's IMAP mission has revealed new structures at the edge of our solar system where it transitions to interstellar space. These findings enhance our understanding of the heliosphere and the boundary between our Sun's influence and the broader galaxy."
+      "summary": "NASA's IMAP mission has revealed new structures at the edge of our solar system during its first six months of operation. These discoveries are transforming our understanding of the interstellar medium and solar system boundaries."
     },
     {
       "title": "Nancy Grace Roman's First Images: Surprises and Discoveries Everywhere",
@@ -40,7 +40,7 @@
       "date": "Mon, 07 Dec 2026 22:19:00 +0000",
       "category": "NASA",
       "quality": 5,
-      "summary": "NASA's Nancy Grace Roman Space Telescope has released its first images, revealing surprising discoveries across the cosmos. The groundbreaking observations showcase the telescope's exceptional capability to capture detailed views of distant galaxies and cosmic phenomena."
+      "summary": "NASA's Nancy Grace Roman Space Telescope has released its first images, revealing surprising discoveries across the cosmos. The inaugural observations showcase the telescope's remarkable capability to capture deep cosmic vistas."
     },
     {
       "title": "Roman&#039;s view of Abell 3128 captures galaxies near and far in a single image",
@@ -50,7 +50,7 @@
       "date": "Tue, 08 Dec 2026 19:20:03 EST",
       "category": "NASA",
       "quality": 5,
-      "summary": "NASA's Nancy Grace Roman Space Telescope captured a stunning single image of galaxy cluster Abell 3128 revealing an incredibly rich view of galaxies at various distances. The observation demonstrates the telescope's remarkable ability to capture complex cosmic structures in unprecedented detail."
+      "summary": "NASA's Nancy Grace Roman Space Telescope captured a single extraordinary image of galaxy cluster Abell 3128, revealing countless galaxies at varying distances. The snapshot demonstrates the telescope's unprecedented ability to see cosmic structure in rich detail."
     },
     {
       "title": "Roman&#039;s first images showcase &#039;delightful bestiary of galaxies&#039; and more",
@@ -60,7 +60,7 @@
       "date": "Tue, 08 Dec 2026 18:40:03 EST",
       "category": "NASA",
       "quality": 5,
-      "summary": "Roman's first images showcase a diverse collection of galaxies, revealing the wonders of the universe in sprawling cosmic vistas. The telescope's debut observations provide breathtaking new perspectives on the cosmos."
+      "summary": "The first images from NASA's Nancy Grace Roman Space Telescope showcase a diverse 'bestiary of galaxies' across sprawling cosmic vistas. The inaugural observations reveal the universe's remarkable variety and beauty."
     },
     {
       "title": "'Zoom in!' Scientists urge you to explore amazing 1st images from the Roman Space Telescope",
@@ -70,17 +70,7 @@
       "date": "Tue, 08 Dec 2026 20:30:00 +0000",
       "category": "NASA",
       "quality": 5,
-      "summary": "NASA's Nancy Grace Roman Space Telescope has released its first groundbreaking images, inviting scientists and the public to explore stunning new views of the cosmos."
-    },
-    {
-      "title": "NASA's Roman Space Telescope takes a stunning look at 'cosmic bubble gum' | Space photo of the day for Dec. 8, 2026",
-      "description": "The first images from the Roman Space Telescope have been dropped and this one of the Carina Nebula Complex really blew our minds.",
-      "url": "https://www.space.com/astronomy/nasas-roman-space-telescope-takes-a-stunning-look-at-cosmic-bubble-gum-space-photo-of-the-day-for-dec-8-2026",
-      "source": "Latest from Space.com",
-      "date": "Tue, 08 Dec 2026 15:00:00 +0000",
-      "category": "NASA",
-      "quality": 5,
-      "summary": "The Roman Space Telescope has captured stunning imagery of the Carina Nebula Complex, revealing breathtaking detail in stellar nurseries and cosmic structures."
+      "summary": "NASA's Nancy Grace Roman Space Telescope has released its first stunning images, inviting scientists and the public to explore unprecedented views of the cosmos. This major observatory promises revolutionary discoveries in cosmology and astrophysics."
     },
     {
       "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
@@ -90,7 +80,7 @@
       "date": "Wed, 09 Dec 2026 02:03:37 +0000",
       "category": "Missions",
       "quality": 4,
-      "summary": "NASA's Perseverance rover made an unexpected discovery on Mars, finding geological evidence that challenges initial assumptions about the region. The finding exemplifies how exploration can reveal surprising insights about the Red Planet."
+      "summary": "NASA's Perseverance rover made a surprising geological discovery on Mars, finding unexpected mineral compositions that challenge previous assumptions about Martian geology. The finding exemplifies how robotic exploration continues to unveil Mars' complex history."
     },
     {
       "title": "NASA Selects First Vendors for Space Weather Constellation",
@@ -100,7 +90,7 @@
       "date": "Tue, 08 Dec 2026 21:00:31 +0000",
       "category": "NASA",
       "quality": 4,
-      "summary": "NASA has selected Rocket Lab and Impulse Space as the first vendors for the Geospace Dynamics Constellation mission to monitor space weather. This mission will advance our understanding of Earth's magnetosphere and solar-terrestrial interactions."
+      "summary": "NASA has selected Rocket Lab and Impulse Space as the first vendors for the Geospace Dynamics Constellation mission to study space weather. This constellation will advance our understanding of Earth's magnetosphere and solar-terrestrial interactions."
     },
     {
       "title": "Roman's Coronagraphic Instrument Demonstrates Its Starlight-blocking Power",
@@ -110,7 +100,7 @@
       "date": "Tue, 08 Dec 2026 17:44:25 +0000",
       "category": "NASA",
       "quality": 4,
-      "summary": "NASA's Nancy Grace Roman Space Telescope has successfully demonstrated its advanced Coronagraphic Instrument for blocking starlight and imaging exoplanets. This technological achievement brings us closer to directly observing distant worlds."
+      "summary": "NASA successfully demonstrated the Coronagraphic Instrument on the Nancy Grace Roman Space Telescope, proving its ability to block starlight and reveal exoplanets. This achievement brings us closer to directly imaging distant worlds."
     },
     {
       "title": "A Nuclear-Powered Starship Mission Could Bring Back Pieces of Enceladus in Under 20 Years",
@@ -120,7 +110,7 @@
       "date": "Tue, 08 Dec 2026 12:15:27 +0000",
       "category": "Futurism",
       "quality": 4,
-      "summary": "A new mission concept proposes using nuclear propulsion to reach Saturn's moon Enceladus and return samples in under 20 years, showcasing innovative approaches to deep space exploration. This ambitious plan demonstrates humanity's expanding capabilities for future interplanetary missions."
+      "summary": "Scientists have proposed a nuclear-powered starship mission concept that could retrieve samples from Saturn's moon Enceladus in under 20 years. This ambitious concept showcases innovative approaches to deep space exploration and the search for extraterrestrial life."
     },
     {
       "title": "Before a star is born: Sniffing out benzonitrile in a prestellar core",
@@ -130,7 +120,7 @@
       "date": "Wed, 09 Dec 2026 05:00:30 EST",
       "category": "Astrophysics",
       "quality": 4,
-      "summary": "Scientists have discovered benzonitrile, a large carbon-ring molecule, in a prestellar core for the first time. This finding provides new insights into the chemical processes occurring before stars are born."
+      "summary": "Scientists have identified benzonitrile, a large carbon-ring molecule, in a prestellar core for the first time. The discovery provides insights into the complex chemistry occurring before stars are born."
     },
     {
       "title": "In single new image, NASA&#039;s Roman captures galaxy in flux",
@@ -138,9 +128,9 @@
       "url": "https://phys.org/news/2026-12-image-nasa-roman-captures-galaxy.html",
       "source": "Astronomy & Space News - Latest Research | Phys.org",
       "date": "Tue, 08 Dec 2026 18:20:06 EST",
-      "category": "NASA",
+      "category": "Astronomy",
       "quality": 4,
-      "summary": "NASA's Roman Space Telescope captured a new galaxy on the outskirts of the Fornax Cluster showing signs of turbulent motion into its cosmic neighborhood. The image reveals dynamic processes of galactic interaction and evolution."
+      "summary": "NASA's Roman Space Telescope captured a new member galaxy on the outskirts of the Fornax Cluster showing signs of cosmic migration. The image reveals dynamic galaxy evolution in action."
     },
     {
       "title": "NASA&#039;s Mars rovers close out the year with new milestones",
@@ -148,9 +138,9 @@
       "url": "https://phys.org/news/2026-12-nasa-mars-rovers-year-milestones.html",
       "source": "Astronomy & Space News - Latest Research | Phys.org",
       "date": "Tue, 08 Dec 2026 16:30:06 EST",
-      "category": "Missions",
+      "category": "NASA",
       "quality": 4,
-      "summary": "NASA's Mars rovers Perseverance and Curiosity closed out the year with new milestones and records in their exploration of the Red Planet. Perseverance achieved the distinction of being the farthest-traveled rover on Mars."
+      "summary": "NASA's Mars rovers Perseverance and Curiosity closed out the year with record-breaking milestones and groundbreaking science discoveries. The rovers continue advancing our understanding of the Red Planet."
     },
     {
       "title": "Saturn’s icy moon may be making alien life easier to find",
@@ -160,7 +150,17 @@
       "date": "Tue, 08 Dec 2026 08:42:23 EST",
       "category": "Exoplanets",
       "quality": 4,
-      "summary": "Saturn's moon Enceladus may possess a natural mechanism that makes detecting alien life significantly easier for future missions. Research suggests the icy moon offers promising prospects for astrobiology exploration."
+      "summary": "Saturn's moon Enceladus may possess a natural mechanism that significantly simplifies the search for alien life. Researchers have identified promising conditions for detecting extraterrestrial organisms."
+    },
+    {
+      "title": "James Webb reveals the surprisingly rocky past of giant gas planets",
+      "description": "James Webb observations reveal that seven giant exoplanets likely acquired most of their heavier elements by devouring asteroid-like objects. Their atmospheres preserve chemical clues to their formation and dramatic journeys across distant planetary systems billions of years ago.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182456.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Wed, 09 Dec 2026 06:01:58 EST",
+      "category": "Exoplanets",
+      "quality": 4,
+      "summary": "James Webb Space Telescope observations reveal that seven giant exoplanets likely accumulated most of their heavier elements by consuming rocky bodies. The discovery reshapes our understanding of planetary formation."
     },
     {
       "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
@@ -170,17 +170,7 @@
       "date": "Tue, 08 Dec 2026 22:53:33 EST",
       "category": "Astronomy",
       "quality": 4,
-      "summary": "Scientists may have solved a 50-year-old mystery about why the Sun's outer atmosphere is hotter than its surface by discovering hidden sound waves. This discovery advances our understanding of solar physics and stellar processes."
-    },
-    {
-      "title": "The Sun contains 55% more silver than we thought, solving a cosmic mystery",
-      "description": "The Sun is surprisingly rich in silver, containing 55% more than scientists previously estimated. The discovery solves a decades-old cosmic puzzle and could help reveal how precious elements are created and distributed throughout our galaxy.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261202080905.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Tue, 08 Dec 2026 07:19:50 EST",
-      "category": "Astronomy",
-      "quality": 4,
-      "summary": "Scientists have discovered that the Sun contains 55% more silver than previously estimated, solving a long-standing cosmic abundance mystery. This finding refines our understanding of stellar composition and nucleosynthesis."
+      "summary": "Scientists have made progress solving a 50-year-old solar mystery by discovering that hidden sound waves may explain why the Sun's outer atmosphere is unusually hot. The finding advances our understanding of stellar physics."
     },
     {
       "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
@@ -190,27 +180,17 @@
       "date": "Tue, 01 Dec 2026 22:25:23 EST",
       "category": "Futurism",
       "quality": 4,
-      "summary": "Scientists successfully grew potatoes in simulated lunar soil with remarkable results, demonstrating the feasibility of future food production on the Moon. This achievement opens promising possibilities for sustaining long-term human lunar exploration."
+      "summary": "Scientists have successfully grown potatoes in simulated lunar soil with impressive results, demonstrating potential for future Moon agriculture. The achievement brings lunar food cultivation closer to reality for astronauts."
     },
     {
-      "title": "The same physics that holds matter together could be driving the universe apart",
-      "description": "One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation. Researchers at the University of British Columbia and the University of Sheffield propose that dark energy, the mysterious force driving the accelerating expansion of the universe, could arise from the same fundamental physics that holds atomic nuclei together.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Sun, 06 Dec 2026 02:34:35 EST",
-      "category": "Cosmology",
-      "quality": 4,
-      "summary": "Researchers propose that the physics holding matter together may also explain the universe's accelerating expansion, potentially solving one of physics' greatest mysteries. This insight connects fundamental forces to cosmic-scale phenomena in an elegant new way."
-    },
-    {
-      "title": "On this day space! Dec. 8, 1990: NASA's Galileo probe to Jupiter flies by Earth (for the 1st time!) before heading on to the outer solar system",
-      "description": "On Dec. 8, 1990, NASA's Galileo spacecraft flew by Earth on its way to Jupiter.  Here's why the gravity boost flyby mattered for the spacecraft.",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-8-2026",
+      "title": "NASA's Mars Odyssey orbiter ends its record-setting 25-year mission at the Red Planet",
+      "description": "After more than 25 years in orbit around the Red Planet, NASA's Mars Odyssey orbiter has officially ended its mission due to hardware malfunctions.",
+      "url": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet",
       "source": "Latest from Space.com",
-      "date": "Tue, 08 Dec 2026 22:06:32 +0000",
+      "date": "Wed, 09 Dec 2026 13:00:00 +0000",
       "category": "NASA",
       "quality": 4,
-      "summary": "On December 8, 1990, NASA's Galileo spacecraft performed a historic gravity assist flyby of Earth en route to Jupiter, marking a pivotal moment in planetary exploration."
+      "summary": "NASA's Mars Odyssey orbiter completes a remarkable 25-year mission orbiting the Red Planet, setting a record for longevity in Mars exploration. This landmark achievement demonstrates the durability and scientific value of long-term planetary observation."
     },
     {
       "title": "Mars was habitable multiple times in its history. Could life still be there?",
@@ -220,17 +200,7 @@
       "date": "Tue, 08 Dec 2026 19:00:00 +0000",
       "category": "Exoplanets",
       "quality": 4,
-      "summary": "Mars has experienced multiple habitable periods throughout its history, raising intriguing possibilities about potential past or present microbial life on the Red Planet."
-    },
-    {
-      "title": "SpaceX gets fired up for its next Starship launch with full duration upper stage engine test (video)",
-      "description": "SpaceX ignited all six engines on the Starship upper stage that will fly the giant rocket's next test mission, which could launch before Christmas.",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-gets-fired-up-for-its-next-starship-launch-with-full-duration-upper-stage-engine-test-video",
-      "source": "Latest from Space.com",
-      "date": "Tue, 08 Dec 2026 17:00:00 +0000",
-      "category": "SpaceX",
-      "quality": 4,
-      "summary": "SpaceX successfully completed a full-duration engine test of the Starship upper stage, advancing preparations for the next ambitious test flight."
+      "summary": "Scientific evidence reveals that Mars maintained habitable conditions multiple times throughout its geological history, raising the intriguing possibility that life may have emerged and potentially persisted on the Red Planet. This research expands the search for life beyond Earth."
     },
     {
       "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
@@ -240,7 +210,7 @@
       "date": "Tue, 08 Dec 2026 18:04:11 +0000",
       "category": "Missions",
       "quality": 3,
-      "summary": "NASA's Perseverance rover has captured detailed images of the layered slopes in 'Singing Canyon' on Mars, revealing geological formations that tell the story of the planet's ancient past. The discovery provides new insights into Martian geology and water history."
+      "summary": "NASA's Perseverance rover has captured detailed imagery of layered geological formations in 'Singing Canyon' on Mars. These observations provide valuable insights into Mars' geological history and past water activity."
     },
     {
       "title": "Shenzhou-23 Crew Returns Safely to Earth",
@@ -250,7 +220,7 @@
       "date": "Tue, 08 Dec 2026 22:47:57 +0000",
       "category": "Missions",
       "quality": 3,
-      "summary": "The Shenzhou-23 crew has safely returned to Earth after completing their space station mission, demonstrating continued international collaboration in human spaceflight. This successful mission advances global space exploration capabilities."
+      "summary": "The Shenzhou-23 crew, including Chinese and Pakistani astronauts, returned safely to Earth from their space station mission. This successful crewed mission demonstrates international collaboration in human spaceflight."
     },
     {
       "title": "Chinese Researchers Develop a Mathematical Model for Estimating the Age of Lunar Craters",
@@ -260,7 +230,7 @@
       "date": "Tue, 08 Dec 2026 21:24:49 +0000",
       "category": "Solar System",
       "quality": 3,
-      "summary": "Chinese researchers have developed a new mathematical model to estimate the age and degradation of lunar craters, providing a valuable tool for understanding the Moon's impact history. This advance improves our ability to study lunar geology and chronology."
+      "summary": "Chinese researchers have developed a mathematical model to accurately estimate the age and degradation of lunar craters. This tool enhances our ability to understand the Moon's impact history and geological timeline."
     },
     {
       "title": "Massive Galaxy Groups Stifle the Flow of Star-forming Gas to Their Nearby, Isolated Neighbours",
@@ -270,7 +240,7 @@
       "date": "Tue, 08 Dec 2026 21:13:35 +0000",
       "category": "Cosmology",
       "quality": 3,
-      "summary": "New research reveals how massive galaxy groups influence the dynamics of nearby isolated galaxies and their star-formation potential. This discovery deepens our understanding of galaxy evolution and cosmic structure."
+      "summary": "New research reveals how massive galaxy groups influence star formation in nearby isolated galaxies through gravitational effects. This discovery deepens our understanding of galaxy evolution and cosmic structure formation."
     },
     {
       "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
@@ -280,7 +250,7 @@
       "date": "Mon, 07 Dec 2026 19:42:14 EST",
       "category": "Astrophysics",
       "quality": 3,
-      "summary": "MIT physicists have brought a surprisingly large object to the brink of the quantum world through precise measurement techniques. This achievement bridges the gap between the macroscopic and quantum realms."
+      "summary": "MIT physicists have brought a surprisingly large object to the edge of quantum behavior through precise measurement techniques. The achievement bridges the classical and quantum worlds in an unprecedented way."
     },
     {
       "title": "Tiny grains of sand could reveal what Mars was like billions of years ago",
@@ -290,7 +260,17 @@
       "date": "Tue, 08 Dec 2026 07:49:00 EST",
       "category": "Solar System",
       "quality": 3,
-      "summary": "Stanford researchers discovered that sand dunes on Mars can reveal the planet's ancient wind patterns and climate through grain size analysis. This finding provides new tools for understanding Mars' geological and atmospheric history."
+      "summary": "Stanford researchers discovered that sand grain size on Mars serves as a natural wind speedometer, revealing atmospheric conditions from billions of years ago. The technique offers new insights into Mars' ancient climate."
+    },
+    {
+      "title": "The Sun contains 55% more silver than we thought, solving a cosmic mystery",
+      "description": "The Sun is surprisingly rich in silver, containing 55% more than scientists previously estimated. The discovery solves a decades-old cosmic puzzle and could help reveal how precious elements are created and distributed throughout our galaxy.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080905.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Tue, 08 Dec 2026 07:19:50 EST",
+      "category": "Astronomy",
+      "quality": 3,
+      "summary": "New analysis reveals the Sun contains 55% more silver than previously thought, solving a long-standing cosmic abundance mystery. The discovery refines our understanding of stellar composition."
     },
     {
       "title": "Uranus and Neptune look like twins, but their origins may be worlds apart",
@@ -300,7 +280,27 @@
       "date": "Mon, 07 Dec 2026 04:28:44 EST",
       "category": "Solar System",
       "quality": 3,
-      "summary": "Uranus and Neptune may appear similar but their hidden chemistry reveals remarkably different origins and evolutionary histories. This discovery enhances our understanding of ice giant formation and development."
+      "summary": "Despite appearing as planetary twins, Uranus and Neptune exhibit remarkably different hidden chemistry suggesting distinct formation origins. The finding reveals surprising diversity among ice giants."
+    },
+    {
+      "title": "On this day space! Dec. 8, 1990: NASA's Galileo probe to Jupiter flies by Earth (for the 1st time!) before heading on to the outer solar system",
+      "description": "On Dec. 8, 1990, NASA's Galileo spacecraft flew by Earth on its way to Jupiter.  Here's why the gravity boost flyby mattered for the spacecraft.",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-8-2026",
+      "source": "Latest from Space.com",
+      "date": "Tue, 08 Dec 2026 22:06:32 +0000",
+      "category": "Missions",
+      "quality": 3,
+      "summary": "On December 8, 1990, NASA's Galileo spacecraft performed a historic Earth gravity-assist flyby en route to Jupiter, showcasing innovative trajectory techniques. This milestone moment paved the way for groundbreaking discoveries in the outer solar system."
+    },
+    {
+      "title": "Ripples in spacetime from black hole collisions fail to reveal the secrets of event horizons",
+      "description": "Ripples in space detected last year aren't a probe of the mysterious outer boundary of a black hole, the point of no return called the event horizon, as was previously hoped.",
+      "url": "https://www.space.com/astronomy/black-holes/ripples-in-spacetime-from-black-hole-collisions-fail-to-reveal-the-secrets-of-event-horizons",
+      "source": "Latest from Space.com",
+      "date": "Tue, 08 Dec 2026 21:00:00 +0000",
+      "category": "Black Holes",
+      "quality": 3,
+      "summary": "Recent gravitational wave detections from black hole collisions provide new insights into spacetime physics, though direct observations of event horizons remain elusive. This research advances our understanding of the universe's most extreme objects."
     }
   ]
 }
