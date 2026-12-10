@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T10:46:10.900Z",
+  "generated": "2026-12-10T14:46:20.114Z",
   "count": 30,
   "articles": [
     {
@@ -10,37 +10,17 @@
       "date": "Wed, 09 Dec 2026 19:46:11 +0000",
       "category": "Black Holes",
       "quality": 5,
-      "summary": "NASA's Chandra X-ray Observatory confirms the tightest orbiting pair of supermassive black holes ever found in the young universe. This record-breaking discovery provides unprecedented insights into black hole dynamics and galaxy evolution."
+      "summary": "NASA's Chandra X-ray Observatory discovers direct evidence of the closest-orbiting supermassive black hole pair ever detected in the young universe, reshaping understanding of black hole mergers."
     },
     {
-      "title": "Chandra confirms record-breaking black hole pair",
-      "description": "Astronomers found direct evidence for the closest confirmed pair of supermassive black holes in the young universe using NASA&#039;s Chandra X-ray Observatory, according to newly published research. These cosmic giants appear to be only 570 light-years apart, the smallest separation of any confirmed black hole pair at that distance, which corresponds to a time when the universe was about 2 billion years old. The system containing these close black holes is called MG B2016+112.",
-      "url": "https://phys.org/news/2026-12-chandra-black-hole-pair.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Wed, 09 Dec 2026 18:00:11 EST",
-      "category": "Black Holes",
-      "quality": 5,
-      "summary": "Astronomers using Chandra X-ray Observatory have confirmed direct evidence for the closest pair of supermassive black holes ever found in the young universe, a record-breaking discovery."
-    },
-    {
-      "title": "2 orbiters of European-Japanese BepiColombo mission separate at Mercury",
-      "description": "The two spacecraft that comprise the BepiColombo mission separated in orbit around Mercury today (Dec. 9), marking another big milestone for the European-Japanese project.",
-      "url": "https://www.space.com/space-exploration/missions/watch-live-bepicolombos-2-orbiters-to-separate-at-mercury-today",
+      "title": "Claude AI discovered a possible dwarf planet hiding in public data in just 5 hours",
+      "description": "Scientists spotted a possible dwarf planet with assistance from Claude AI, making sure to carefully confirm the result by other means before it was made public.",
+      "url": "https://www.space.com/astronomy/dwarf-planets/claude-ai-discovered-a-possible-dwarf-planet-hiding-in-public-data-in-just-5-hours",
       "source": "Latest from Space.com",
-      "date": "Wed, 09 Dec 2026 17:00:00 +0000",
-      "category": "Missions",
+      "date": "Thu, 10 Dec 2026 11:00:00 +0000",
+      "category": "Astronomy",
       "quality": 5,
-      "summary": "The European-Japanese BepiColombo mission successfully separated its two orbiters in Mercury's orbit on December 9, marking a major milestone in this landmark planetary science mission."
-    },
-    {
-      "title": "The James Webb Space Telescope may have just discovered the 1st-known moons outside of our solar system",
-      "description": "Using the James Webb Space Telescope, astronomers may have discovered three newborn exomoons around a Jupiter-sized world in the Orion Nebula.",
-      "url": "https://www.space.com/astronomy/exoplanets/the-james-webb-space-telescope-may-have-just-discovered-the-1st-known-moons-outside-of-our-solar-system",
-      "source": "Latest from Space.com",
-      "date": "Wed, 09 Dec 2026 15:18:55 +0000",
-      "category": "Exoplanets",
-      "quality": 5,
-      "summary": "The James Webb Space Telescope may have discovered the first known moons orbiting a Jupiter-sized exoplanet, representing a groundbreaking discovery in exomoon research."
+      "summary": "Claude AI assisted scientists in discovering a possible dwarf planet hidden within publicly available data in just 5 hours, demonstrating the powerful potential of AI in astronomical research."
     },
     {
       "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
@@ -50,7 +30,7 @@
       "date": "Thu, 10 Dec 2026 05:05:00 +0000",
       "category": "Astronomy",
       "quality": 4,
-      "summary": "NASA's Roman Space Telescope captures stunning imagery toward the galactic center, revealing new insights into our cosmic neighborhood. This observation demonstrates the telescope's remarkable capability to study dense stellar regions."
+      "summary": "NASA's Roman Space Telescope captures stunning imagery toward the galactic center, revealing unprecedented detail of stars and cosmic structures in our galaxy's heart."
     },
     {
       "title": "Enigmatic Planetary Nebulae Remain Key To Milky Way’s Chemical Enrichment",
@@ -60,7 +40,17 @@
       "date": "Thu, 10 Dec 2026 09:08:00 +0000",
       "category": "Cosmology",
       "quality": 4,
-      "summary": "Planetary nebulae play a crucial role in the chemical enrichment of the Milky Way and the broader universe. New research illuminates how these enigmatic objects contribute to cosmic evolution."
+      "summary": "Planetary nebulae emerge as crucial drivers of chemical enrichment throughout the Milky Way, playing a vital role in the universe's cosmic evolution."
+    },
+    {
+      "title": "Nearby Galaxies Present New Challenges for Dark Matter",
+      "description": "Galaxies appear to hold a surprise beneath their visible stars: their inner regions contain less dark matter than some of our most advanced simulations predict. A study of 136 nearby galaxies, involving the Instituto de Astrofísica de Canarias (IAC), reveals a discrepancy that grows more pronounced in more massive systems, offering new clues about how galaxies form and evolve.",
+      "url": "https://www.universetoday.com/articles/nearby-galaxies-present-new-challenges-for-dark-matter",
+      "source": "Universe Today",
+      "date": "Wed, 09 Dec 2026 23:28:47 +0000",
+      "category": "Dark Matter",
+      "quality": 4,
+      "summary": "New observations of nearby galaxies reveal unexpected dark matter distributions in galactic inner regions, challenging and refining our understanding of dark matter behavior."
     },
     {
       "title": "NASA’s IMAP Takes Its Turn in the Spotlight, Reveals New Structures in the Heliosphere",
@@ -68,9 +58,9 @@
       "url": "https://www.universetoday.com/articles/nasas-imap-takes-its-turn-in-the-spotlight-reveals-new-structures-in-the-heliosphere",
       "source": "Universe Today",
       "date": "Wed, 09 Dec 2026 22:37:40 +0000",
-      "category": "Missions",
+      "category": "NASA",
       "quality": 4,
-      "summary": "NASA's IMAP mission reveals new structures and dynamics within the Sun's heliosphere with unprecedented detail. This groundbreaking data advances our understanding of the solar wind and interstellar environment."
+      "summary": "NASA's IMAP mission reveals new structures and dynamics within the Sun's heliosphere, advancing knowledge of how stellar winds shape interstellar space."
     },
     {
       "title": "NASA and Italian Space Agency Partner to Build and Launch Lunar Base Habitat",
@@ -78,19 +68,39 @@
       "url": "https://www.universetoday.com/articles/nasa-and-italian-space-agency-partner-to-build-and-launch-lunar-base-habitat",
       "source": "Universe Today",
       "date": "Wed, 09 Dec 2026 20:55:21 +0000",
-      "category": "NASA",
+      "category": "Missions",
       "quality": 4,
-      "summary": "NASA and the Italian Space Agency partner to develop and launch a lunar base habitat, expanding international cooperation in space exploration. This collaboration marks significant progress toward sustained human presence on the Moon."
+      "summary": "NASA and the Italian Space Agency partner to develop and deploy a lunar base habitat, expanding international cooperation for sustained Moon exploration."
     },
     {
-      "title": "NASA&#039;s EXCITE balloon mission ready for Antarctic flight",
-      "description": "NASA&#039;s EXCITE (EXoplanet Climate Infrared TElescope) scientific balloon mission has completed preparations for a multiday flight from Antarctica to study the atmospheres of exoplanets, or worlds beyond our solar system. It will launch during NASA&#039;s austral summer 2026–2027 Antarctica Long-Duration Balloon campaign, near McMurdo Station, which is operated by the National Science Foundation.",
-      "url": "https://phys.org/news/2026-12-nasa-balloon-mission-ready-antarctic.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Wed, 09 Dec 2026 21:20:04 EST",
-      "category": "NASA",
+      "title": "Rogue Moons: The Next Frontier of Habitability?",
+      "description": "The Milky Way could host billions of free-floating or rogue planets. They're ejected by planet-planet scattering early in a solar system's life. Researchers have shown that some of them can hold onto their moons when ejected. New research shows how some of these moons could have liquid oceans under ice, like some of our Solar System's ocean moons. These oceans could persist and remain heated for billions of years. Could they host life?",
+      "url": "https://www.universetoday.com/articles/rogue-moons-the-next-frontier-of-habitability",
+      "source": "Universe Today",
+      "date": "Wed, 09 Dec 2026 16:18:29 +0000",
+      "category": "Exoplanets",
       "quality": 4,
-      "summary": "NASA's EXCITE balloon mission has completed preparations for a groundbreaking Antarctic flight to study exoplanet atmospheres and climate using infrared telescope technology."
+      "summary": "Rogue planets ejected from their star systems may offer unprecedented opportunities for discovering life beyond traditional planetary systems in our galaxy."
+    },
+    {
+      "title": "A lensed little red dot reveals a black hole wrapped in layers of gas",
+      "description": "Little red dots, or LRDs, are a recently discovered population of tiny, very red objects. They behave unlike any known objects, and hence their nature is highly debated. Many astronomers suspect they are black holes wrapped in a thick cocoon of dense gas. Competing theories involve supermassive stars and dense star clusters. Now, a little red dot seen as it was when the universe was less than a billion years old appears to host a massive black hole surrounded by unusually dense, metal-poor gas.",
+      "url": "https://phys.org/news/2026-12-lensed-red-dot-reveals-black.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Thu, 10 Dec 2026 07:20:03 EST",
+      "category": "Black Holes",
+      "quality": 4,
+      "summary": "Astronomers discovered a gravitationally lensed black hole wrapped in multiple layers of gas, revealing new insights into the mysterious population of little red dots and extreme cosmic objects."
+    },
+    {
+      "title": "Atomic clocks in space could detect gravitational waves that current observatories miss",
+      "description": "Microwave atomic clocks were once the world&#039;s best timekeepers and are still used to define the second to a precision of 1 part in 10 million billion—16 decimal places.",
+      "url": "https://phys.org/news/2026-12-atomic-clocks-space-gravitational-current.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Thu, 10 Dec 2026 06:00:01 EST",
+      "category": "Cosmology",
+      "quality": 4,
+      "summary": "Atomic clocks positioned in space could detect gravitational waves beyond the capabilities of current observatories, opening new windows into cosmic phenomena."
     },
     {
       "title": "Webb survey spots unexpected flares on young worlds and three possible moons",
@@ -100,27 +110,17 @@
       "date": "Wed, 09 Dec 2026 20:00:06 EST",
       "category": "Exoplanets",
       "quality": 4,
-      "summary": "The James Webb Space Telescope has discovered unexpected stellar flares on young planets and identified three possible moons, providing crucial insights into planetary formation and evolution."
+      "summary": "The James Webb Space Telescope discovered unexpected stellar flares on young planets and identified three possible moons, revealing new insights into planetary formation."
     },
     {
-      "title": "Europa Clipper snaps Earth images on way to Jupiter&#039;s icy moon",
-      "description": "NASA&#039;s Europa Clipper captured images of Earth as the spacecraft flew past on Dec. 3, using our home planet&#039;s gravity for a boost on its way to the Jupiter system. The spacecraft will conduct dozens of flybys of Jupiter&#039;s moon Europa after entering orbit around the giant planet in April 2030, using its suite of science instruments to determine whether the icy-shelled moon holds the ingredients for life.",
-      "url": "https://phys.org/news/2026-12-europa-clipper-snaps-earth-images.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Wed, 09 Dec 2026 18:00:08 EST",
-      "category": "Missions",
+      "title": "Astronomers discover the first known “disappearing planet”",
+      "description": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surprising clues about how giant planets form and migrate.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Thu, 10 Dec 2026 07:52:44 EST",
+      "category": "Exoplanets",
       "quality": 4,
-      "summary": "NASA's Europa Clipper spacecraft captured stunning images of Earth during a December 3rd flyby, using our planet's gravity to assist its journey to Jupiter's icy moon Europa."
-    },
-    {
-      "title": "Radio telescopes catch plasma clumps colliding in a black hole jet",
-      "description": "An international research team from Japan, South Korea, China, Russia, and Italy has observed a faster clump of plasma catching up with a slower one in the jet of the active galaxy 3C 111, accompanied by an increase in radio brightness. Collisions of this kind have long been predicted theoretically, but observing them near black holes has been difficult because of limits on image resolution and observing frequency. The findings, reported in The Astrophysical Journal, provide observational evidence for such collisions and an important clue to how active galaxies produce powerful electromagnetic radiation.",
-      "url": "https://phys.org/news/2026-12-radio-telescopes-plasma-clumps-colliding.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Wed, 09 Dec 2026 16:40:01 EST",
-      "category": "Astrophysics",
-      "quality": 4,
-      "summary": "An international team of radio telescopes has observed plasma clumps colliding within a black hole jet, providing unprecedented insights into extreme cosmic phenomena."
+      "summary": "Astronomers discovered the first known disappearing planet, a giant world whose orbit is dramatically decaying in a remarkable cosmic phenomenon."
     },
     {
       "title": "Saturn’s icy moon may be making alien life easier to find",
@@ -130,7 +130,7 @@
       "date": "Tue, 08 Dec 2026 08:42:23 EST",
       "category": "Solar System",
       "quality": 4,
-      "summary": "Saturn's moon Enceladus may possess a natural mechanism that significantly enhances the search for extraterrestrial life, offering new hope for astrobiology research."
+      "summary": "Saturn's moon Enceladus may possess natural mechanisms that significantly enhance the detectability of potential alien life forms in its subsurface ocean."
     },
     {
       "title": "James Webb reveals the surprisingly rocky past of giant gas planets",
@@ -140,7 +140,7 @@
       "date": "Wed, 09 Dec 2026 06:01:58 EST",
       "category": "Exoplanets",
       "quality": 4,
-      "summary": "James Webb observations reveal that seven giant exoplanets likely accumulated their heavier elements by consuming rocky planetary cores, revolutionizing our understanding of gas giant formation."
+      "summary": "James Webb observations reveal that giant gas planets likely formed by consuming rocky planetary cores, revolutionizing understanding of gas giant origins."
     },
     {
       "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
@@ -150,17 +150,17 @@
       "date": "Tue, 08 Dec 2026 22:53:33 EST",
       "category": "Astronomy",
       "quality": 4,
-      "summary": "Scientists have made a major breakthrough solving a 50-year-old solar mystery by discovering that hidden sound waves explain why the Sun's outer atmosphere is unexpectedly hot."
+      "summary": "Scientists may have solved a 50-year mystery about the Sun's corona by discovering that hidden sound waves heat the outer atmosphere."
     },
     {
-      "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
-      "description": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The potatoes maintained their nutritional quality and showed no significant increase in naturally occurring toxins.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Tue, 01 Dec 2026 22:25:23 EST",
-      "category": "Futurism",
+      "title": "The Geminid meteor shower is a cosmic mystery — and its days may be numbered",
+      "description": "Unlike most meteor showers, the Geminids originate from an asteroid rather than a comet. But how did they form, and how much longer will they grace our skies?",
+      "url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-is-a-cosmic-mystery-and-its-days-may-be-numbered",
+      "source": "Latest from Space.com",
+      "date": "Thu, 10 Dec 2026 14:00:20 +0000",
+      "category": "Astronomy",
       "quality": 4,
-      "summary": "Scientists successfully grew potatoes in simulated lunar soil, demonstrating that future Moon colonists could cultivate their own food using local resources and organic waste recycling."
+      "summary": "The Geminid meteor shower presents a fascinating cosmic mystery as one of the few meteor showers originating from an asteroid rather than a comet, with scientists working to understand its formation and evolution."
     },
     {
       "title": "NASA taps Italian Space Agency to build Moon Base habitat module",
@@ -170,7 +170,7 @@
       "date": "Wed, 09 Dec 2026 20:00:00 +0000",
       "category": "NASA",
       "quality": 4,
-      "summary": "NASA has partnered with the Italian Space Agency to build a habitat module for the Moon Base, with Italy gaining astronaut seats in exchange for their contribution to lunar exploration infrastructure."
+      "summary": "NASA and the Italian Space Agency have partnered to develop a habitat module for the Moon Base, with Italy gaining astronaut seats in this exciting expansion of international lunar exploration efforts."
     },
     {
       "title": "SpaceX ships Super Heavy booster to Florida ahead of 1st Starship launch from Space Coast (photos)",
@@ -180,7 +180,7 @@
       "date": "Wed, 09 Dec 2026 19:00:00 +0000",
       "category": "SpaceX",
       "quality": 4,
-      "summary": "SpaceX transported a Super Heavy booster to Florida in preparation for Starship's inaugural launch from the Space Coast, advancing the development of humanity's most powerful rocket system."
+      "summary": "SpaceX is transporting a Super Heavy booster to Florida in preparation for Starship's inaugural launch from the Space Coast, marking progress toward operational flights from the new launch site."
     },
     {
       "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
@@ -190,7 +190,7 @@
       "date": "Wed, 09 Dec 2026 23:16:19 +0000",
       "category": "NASA",
       "quality": 3,
-      "summary": "NASA's Science Activation Program inspires young scientists from kindergarten onward, fostering the next generation of space explorers. The program demonstrates NASA's commitment to making science accessible and exciting for all ages."
+      "summary": "NASA's Science Activation Program inspires young scientists from kindergarten onward, fostering the next generation of space explorers and researchers."
     },
     {
       "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
@@ -200,7 +200,7 @@
       "date": "Wed, 09 Dec 2026 21:58:09 +0000",
       "category": "NASA",
       "quality": 3,
-      "summary": "NASA selects a.i. solutions Inc. to provide engineering support for Moon Base transportation operations. This contract advancement represents progress toward sustained lunar exploration infrastructure."
+      "summary": "NASA selects engineering support contractor for Moon Base transportation systems, advancing infrastructure for sustained lunar exploration."
     },
     {
       "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
@@ -210,7 +210,7 @@
       "date": "Wed, 09 Dec 2026 19:47:42 +0000",
       "category": "NASA",
       "quality": 3,
-      "summary": "NASA invites media to cover the Artemis III short stack tanking test, an important milestone in preparing for crewed lunar missions. This test validates critical hardware and procedures for humanity's return to the Moon."
+      "summary": "NASA invites media to cover Artemis III short stack tanking test, a critical milestone in preparing the Space Launch System for crewed lunar missions."
     },
     {
       "title": "Texas A&#038;M University Opens Space Institute Near NASA Johnson",
@@ -218,29 +218,9 @@
       "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
       "source": "NASA",
       "date": "Wed, 09 Dec 2026 19:26:45 +0000",
-      "category": "NASA",
+      "category": "Futurism",
       "quality": 3,
-      "summary": "Texas A&M University opens a new Space Institute near NASA Johnson Space Center in Houston. This facility advances collaboration between academia and space exploration to shape the future of human spaceflight."
-    },
-    {
-      "title": "Nearby Galaxies Present New Challenges for Dark Matter",
-      "description": "Galaxies appear to hold a surprise beneath their visible stars: their inner regions contain less dark matter than some of our most advanced simulations predict. A study of 136 nearby galaxies, involving the Instituto de Astrofísica de Canarias (IAC), reveals a discrepancy that grows more pronounced in more massive systems, offering new clues about how galaxies form and evolve.",
-      "url": "https://www.universetoday.com/articles/nearby-galaxies-present-new-challenges-for-dark-matter",
-      "source": "Universe Today",
-      "date": "Wed, 09 Dec 2026 23:28:47 +0000",
-      "category": "Dark Matter",
-      "quality": 3,
-      "summary": "Recent observations of nearby galaxies reveal surprising variations in dark matter distribution within their inner regions. These findings present intriguing new questions about dark matter behavior and galaxy formation."
-    },
-    {
-      "title": "Rogue Moons: The Next Frontier of Habitability?",
-      "description": "The Milky Way could host billions of free-floating or rogue planets. They're ejected by planet-planet scattering early in a solar system's life. Researchers have shown that some of them can hold onto their moons when ejected. New research shows how some of these moons could have liquid oceans under ice, like some of our Solar System's ocean moons. These oceans could persist and remain heated for billions of years. Could they host life?",
-      "url": "https://www.universetoday.com/articles/rogue-moons-the-next-frontier-of-habitability",
-      "source": "Universe Today",
-      "date": "Wed, 09 Dec 2026 16:18:29 +0000",
-      "category": "Exoplanets",
-      "quality": 3,
-      "summary": "Research suggests the Milky Way hosts billions of free-floating rogue planets that could potentially harbor life. These wandering worlds represent an exciting new frontier in the search for habitable environments."
+      "summary": "Texas A&M University opens a new Space Institute near NASA Johnson Space Center, expanding research and education for future space exploration."
     },
     {
       "title": "Shenzhou-23 Crew Returns Safely to Earth",
@@ -250,7 +230,7 @@
       "date": "Tue, 08 Dec 2026 22:47:57 +0000",
       "category": "Missions",
       "quality": 3,
-      "summary": "The Shenzhou-23 crew returns safely to Earth after completing their mission, demonstrating successful crewed spaceflight operations. This mission represents continued progress in human space exploration."
+      "summary": "Shenzhou-23 crew returns safely after successful mission, demonstrating continued international collaboration and advancement in human spaceflight capabilities."
     },
     {
       "title": "Chinese Researchers Develop a Mathematical Model for Estimating the Age of Lunar Craters",
@@ -260,7 +240,27 @@
       "date": "Tue, 08 Dec 2026 21:24:49 +0000",
       "category": "Solar System",
       "quality": 3,
-      "summary": "Chinese researchers develop an innovative mathematical model to accurately estimate the age of lunar craters. This breakthrough tool enhances our ability to understand the Moon's geological history."
+      "summary": "Chinese researchers develop innovative mathematical model to accurately estimate lunar crater ages, enhancing our understanding of the Moon's geological history."
+    },
+    {
+      "title": "Gas found in youngest &#039;dead&#039; galaxy deepens mystery of why it stopped forming stars",
+      "description": "Astronomers have discovered that a galaxy that shut down when the universe was still young had plenty to keep it going. Using the Atacama Large Millimeter/submillimeter Array (ALMA), the team found a large reservoir of gas in this galaxy. The gas provides the raw material needed to form new stars, yet this galaxy is \"dead\"—it is creating no new stars. The finding raises questions about what causes galaxies to shut down so soon after being formed.",
+      "url": "https://phys.org/news/2026-12-gas-youngest-dead-galaxy-deepens.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Thu, 10 Dec 2026 03:00:01 EST",
+      "category": "Cosmology",
+      "quality": 3,
+      "summary": "Astronomers discovered unexpected gas reserves in an ancient dormant galaxy, deepening the mystery of star formation cessation in the early universe."
+    },
+    {
+      "title": "NASA&#039;s EXCITE balloon mission ready for Antarctic flight",
+      "description": "NASA&#039;s EXCITE (EXoplanet Climate Infrared TElescope) scientific balloon mission has completed preparations for a multiday flight from Antarctica to study the atmospheres of exoplanets, or worlds beyond our solar system. It will launch during NASA&#039;s austral summer 2026–2027 Antarctica Long-Duration Balloon campaign, near McMurdo Station, which is operated by the National Science Foundation.",
+      "url": "https://phys.org/news/2026-12-nasa-balloon-mission-ready-antarctic.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Wed, 09 Dec 2026 21:20:04 EST",
+      "category": "NASA",
+      "quality": 3,
+      "summary": "NASA's EXCITE balloon telescope has completed preparations for its Antarctic deployment to study exoplanet atmospheres and climates."
     },
     {
       "title": "Moroccan meteorite hints at how water-bearing asteroids formed their own heavy carbon",
@@ -270,7 +270,17 @@
       "date": "Wed, 09 Dec 2026 19:50:01 EST",
       "category": "Solar System",
       "quality": 3,
-      "summary": "A Moroccan meteorite has revealed new insights into how water-bearing asteroids formed their heavy carbon content, advancing our understanding of early solar system chemistry."
+      "summary": "A Moroccan meteorite reveals new insights into how water-bearing asteroids formed heavy carbon compounds, illuminating the origins of organic materials in the solar system."
+    },
+    {
+      "title": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
+      "description": "NASA’s Europa Clipper captured spectacular infrared and crescent views of Earth during a flyby that accelerated its journey to Jupiter. The encounter provided a valuable test of the spacecraft’s ability to investigate Europa’s icy shell and search for conditions that could support extraterrestrial life.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Thu, 10 Dec 2026 07:01:33 EST",
+      "category": "NASA",
+      "quality": 3,
+      "summary": "NASA's Europa Clipper spacecraft captured stunning infrared and crescent images of Earth during a gravity assist flyby en route to Jupiter's moon Europa."
     },
     {
       "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
@@ -278,9 +288,9 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
       "source": "Space & Time News -- ScienceDaily",
       "date": "Mon, 07 Dec 2026 19:42:14 EST",
-      "category": "Futurism",
+      "category": "Astrophysics",
       "quality": 3,
-      "summary": "MIT physicists have successfully manipulated a surprisingly large object to the threshold of quantum behavior through precise measurement techniques, advancing quantum science possibilities."
+      "summary": "MIT physicists pushed a macroscopic object to quantum mechanical limits through precise measurement techniques, advancing quantum science frontiers."
     },
     {
       "title": "Tiny grains of sand could reveal what Mars was like billions of years ago",
@@ -290,17 +300,7 @@
       "date": "Tue, 08 Dec 2026 07:49:00 EST",
       "category": "Solar System",
       "quality": 3,
-      "summary": "Stanford researchers discovered that sand grain sizes on Mars act as natural wind speedometers, revealing atmospheric conditions and climate from billions of years ago."
-    },
-    {
-      "title": "The Sun contains 55% more silver than we thought, solving a cosmic mystery",
-      "description": "The Sun is surprisingly rich in silver, containing 55% more than scientists previously estimated. The discovery solves a decades-old cosmic puzzle and could help reveal how precious elements are created and distributed throughout our galaxy.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261202080905.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Tue, 08 Dec 2026 07:19:50 EST",
-      "category": "Astronomy",
-      "quality": 3,
-      "summary": "New analysis reveals the Sun contains 55% more silver than previously thought, solving a long-standing cosmic abundance mystery about our star's composition."
+      "summary": "Stanford researchers discovered that Martian sand dune grain sizes act as natural wind speedometers, revealing Mars' ancient atmospheric conditions."
     }
   ]
 }
