@@ -1,7 +1,37 @@
 {
-  "generated": "2026-12-10T06:47:04.854Z",
-  "count": 3,
+  "generated": "2026-12-10T10:46:10.900Z",
+  "count": 21,
   "videos": [
+    {
+      "videoId": "sdqmf-ZuWJ4",
+      "title": "First Images from NASA&#39;s Nancy Grace Roman Space Telescope (Official NASA Broadcast)",
+      "description": "We're sharing the first images from our newest space telescope. Come watch with us. NASA's Nancy Grace Roman Space ...",
+      "channel": "NASA",
+      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+      "date": "2026-12-07T21:20:28Z",
+      "thumbnail": "https://img.youtube.com/vi/sdqmf-ZuWJ4/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=sdqmf-ZuWJ4"
+    },
+    {
+      "videoId": "Lbnb_HZP9io",
+      "title": "The Europa Concept (Full Documentary)",
+      "description": "What mysteries lie within Jupiter's moon, Europa? Our Europa Clipper spacecraft is on its way to find out. Europa Clipper lifted off ...",
+      "channel": "NASA",
+      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+      "date": "2026-12-03T20:59:53Z",
+      "thumbnail": "https://img.youtube.com/vi/Lbnb_HZP9io/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Lbnb_HZP9io"
+    },
+    {
+      "videoId": "224QFgY9PTM",
+      "title": "The Europa Concept (Official NASA+ Trailer)",
+      "description": "What mysteries await on Europa? This moon of Jupiter has long been thought to potentially hold life beneath its icy surface. A new ...",
+      "channel": "NASA",
+      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+      "date": "2026-11-23T16:20:05Z",
+      "thumbnail": "https://img.youtube.com/vi/224QFgY9PTM/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=224QFgY9PTM"
+    },
     {
       "videoId": "0jNZ1B8Fofg",
       "title": "This NASA Telescope Has 10 BILLION Pixels #nasa #astronomy #space",
@@ -31,6 +61,156 @@
       "date": "2026-11-07T02:24:42Z",
       "thumbnail": "https://img.youtube.com/vi/e3oGHhO3xpw/maxresdefault.jpg",
       "url": "https://www.youtube.com/watch?v=e3oGHhO3xpw"
+    },
+    {
+      "videoId": "bEe48w-C-uU",
+      "title": "NASA’s Roman Space Telescope: First Images Are Just the Beginning",
+      "description": "Space.com's Chelsea Gohd speaks with Bear Witherspoon, NASA Roman payload systems engineer, about the excitement of ...",
+      "channel": "Anton Petrov",
+      "channelId": "UCVTomc35agH1SM6kCKzwW_g",
+      "date": "2026-12-08T19:38:04Z",
+      "thumbnail": "https://img.youtube.com/vi/bEe48w-C-uU/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=bEe48w-C-uU"
+    },
+    {
+      "videoId": "26d6Bx4bJKk",
+      "title": "Roman Space Telescope&#39;s First Images 🌌 #RomanSpaceTelescope #NASA #Astronomy",
+      "description": "NASA's Nancy Grace Roman Space Telescope has released its first images, showing sweeping views of star-forming regions, our ...",
+      "channel": "Anton Petrov",
+      "channelId": "UCVTomc35agH1SM6kCKzwW_g",
+      "date": "2026-12-07T22:19:45Z",
+      "thumbnail": "https://img.youtube.com/vi/26d6Bx4bJKk/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=26d6Bx4bJKk"
+    },
+    {
+      "videoId": "ACGdM_F_-7A",
+      "title": "NASA’s Roman Space Telescope Reveals Its First Images of the Universe",
+      "description": "NASA's Nancy Grace Roman Space Telescope has released its first images, showing sweeping views of star-forming regions, our ...",
+      "channel": "Anton Petrov",
+      "channelId": "UCVTomc35agH1SM6kCKzwW_g",
+      "date": "2026-12-07T21:38:36Z",
+      "thumbnail": "https://img.youtube.com/vi/ACGdM_F_-7A/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ACGdM_F_-7A"
+    },
+    {
+      "videoId": "wZVFZGOkk-U",
+      "title": "The Search for Another Earth | Exoplanets: Thousands of New Worlds",
+      "description": "Join the exciting search to observe worlds known as exoplanets. Subscribe for more videos!",
+      "channel": "Scott Manley",
+      "channelId": "UC1znqKFL3jeR0eoA0pHpzvw",
+      "date": "2026-11-07T17:00:18Z",
+      "thumbnail": "https://img.youtube.com/vi/wZVFZGOkk-U/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=wZVFZGOkk-U"
+    },
+    {
+      "videoId": "NDIgTypPM7U",
+      "title": "The Telescope That Challenged Einstein | The Age of Hubble",
+      "description": "A fleet of high-tech telescopes, led by the NASA and ESA Hubble Space Telescope, has delivered an unprecedented chain of ...",
+      "channel": "Scott Manley",
+      "channelId": "UC1znqKFL3jeR0eoA0pHpzvw",
+      "date": "2026-10-31T16:00:39Z",
+      "thumbnail": "https://img.youtube.com/vi/NDIgTypPM7U/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=NDIgTypPM7U"
+    },
+    {
+      "videoId": "f9vf-AZFZtg",
+      "title": "NASA’s Worst Disasters and Closest Calls | Disasters in Space Full Season Marathon",
+      "description": "Discover NASA catastrophes and near misses that changed space exploration. Subscribe for more videos!",
+      "channel": "Scott Manley",
+      "channelId": "UC1znqKFL3jeR0eoA0pHpzvw",
+      "date": "2026-10-17T16:00:22Z",
+      "thumbnail": "https://img.youtube.com/vi/f9vf-AZFZtg/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=f9vf-AZFZtg"
+    },
+    {
+      "videoId": "u8V1trxeehk",
+      "title": "Still No Starlink Launches? - Deep Space Updates December 9th.",
+      "description": "Thanks to Displate for sponsoring this video. Use code SCOTTMANLEY to get up to 36% off during Christmas: ...",
+      "channel": "Everyday Astronaut",
+      "channelId": "UCxzC4EngIsMrPmbm6Nxvb-A",
+      "date": "2026-12-09T18:45:16Z",
+      "thumbnail": "https://img.youtube.com/vi/u8V1trxeehk/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=u8V1trxeehk"
+    },
+    {
+      "videoId": "3K8Or2XZWCw",
+      "title": "First Image Of The Asteroid Crater Left By DART",
+      "description": "Follow me on Twitter for more updates: https://twitter.com/DJSnM I have a discord server where I regularly turn up: ...",
+      "channel": "Everyday Astronaut",
+      "channelId": "UCxzC4EngIsMrPmbm6Nxvb-A",
+      "date": "2026-11-25T19:20:00Z",
+      "thumbnail": "https://img.youtube.com/vi/3K8Or2XZWCw/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=3K8Or2XZWCw"
+    },
+    {
+      "videoId": "8CY3_GuQKZk",
+      "title": "The Other Side Of Artemis II&#39;s Best Photo",
+      "description": "Follow me on Twitter for more updates: https://twitter.com/DJSnM I have a discord server where I regularly turn up: ...",
+      "channel": "Everyday Astronaut",
+      "channelId": "UCxzC4EngIsMrPmbm6Nxvb-A",
+      "date": "2026-11-12T15:51:26Z",
+      "thumbnail": "https://img.youtube.com/vi/8CY3_GuQKZk/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=8CY3_GuQKZk"
+    },
+    {
+      "videoId": "ZKFKSbmJk_I",
+      "title": "Are There Undiscovered Elements?",
+      "description": "Are there undiscovered elements hiding beyond the edges of the periodic table? Explore the limits of nuclear physics and whether ...",
+      "channel": "PBS Space Time",
+      "channelId": "UC7_gcs09iThXybpVgjHZ_7g",
+      "date": "2026-12-03T20:15:26Z",
+      "thumbnail": "https://img.youtube.com/vi/ZKFKSbmJk_I/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ZKFKSbmJk_I"
+    },
+    {
+      "videoId": "O5X5d0LY-ko",
+      "title": "What If Every Black Hole Is a New Universe?",
+      "description": "What if every black hole gives birth to a new universe, each with slightly different laws of physics? Cosmological natural selection ...",
+      "channel": "PBS Space Time",
+      "channelId": "UC7_gcs09iThXybpVgjHZ_7g",
+      "date": "2026-11-30T20:15:13Z",
+      "thumbnail": "https://img.youtube.com/vi/O5X5d0LY-ko/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=O5X5d0LY-ko"
+    },
+    {
+      "videoId": "sQUILVdbo4Y",
+      "title": "The Universe Is Expanding Faster and Faster. But Something Doesn&#39;t Add Up.",
+      "description": "Learn more about Plaud, the AI note-taking assistant here or https://bit.ly/48qIsWy or on Amazon https://amzn.to/4C8MoZv. Use the ...",
+      "channel": "PBS Space Time",
+      "channelId": "UC7_gcs09iThXybpVgjHZ_7g",
+      "date": "2026-11-24T21:30:16Z",
+      "thumbnail": "https://img.youtube.com/vi/sQUILVdbo4Y/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=sQUILVdbo4Y"
+    },
+    {
+      "videoId": "5otO6IEuCTw",
+      "title": "Stars That Shouldn&#39;t Exist",
+      "description": "Some stars nearly tear themselves apart. Others have baffling chemistry, strange power sources, or won't exist for trillions of years.",
+      "channel": "Isaac Arthur",
+      "channelId": "UCZFipeZtQM5CKUjx6grh54g",
+      "date": "2026-12-03T13:55:35Z",
+      "thumbnail": "https://img.youtube.com/vi/5otO6IEuCTw/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=5otO6IEuCTw"
+    },
+    {
+      "videoId": "zXiB0zTzark",
+      "title": "The Moon Is Almost Half Oxygen",
+      "description": "Nearly half the Moon's rocky material is oxygen by mass, but it isn't breathable air. It's locked inside minerals and could become ...",
+      "channel": "Isaac Arthur",
+      "channelId": "UCZFipeZtQM5CKUjx6grh54g",
+      "date": "2026-12-01T19:00:14Z",
+      "thumbnail": "https://img.youtube.com/vi/zXiB0zTzark/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=zXiB0zTzark"
+    },
+    {
+      "videoId": "YsudvTe7gmc",
+      "title": "What Is a No Space Vacuum?",
+      "description": "A normal vacuum is space without particles. But some quantum-gravity models begin with something stranger: no ordinary space ...",
+      "channel": "Isaac Arthur",
+      "channelId": "UCZFipeZtQM5CKUjx6grh54g",
+      "date": "2026-11-24T19:00:32Z",
+      "thumbnail": "https://img.youtube.com/vi/YsudvTe7gmc/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=YsudvTe7gmc"
     }
   ]
 }
