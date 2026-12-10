@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T22:46:22.863Z",
-  "count": 21,
+  "generated": "2026-12-10T02:46:38.020Z",
+  "count": 15,
   "videos": [
     {
       "videoId": "sdqmf-ZuWJ4",
@@ -13,16 +13,6 @@
       "url": "https://www.youtube.com/watch?v=sdqmf-ZuWJ4"
     },
     {
-      "videoId": "zY-ep8L9KGQ",
-      "title": "Live Video from the International Space Station (Official NASA Stream)",
-      "description": "Watch live video from the International Space Station, including inside views when the crew aboard the space station is on duty.",
-      "channel": "NASA",
-      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "date": "2026-12-07T14:35:04Z",
-      "thumbnail": "https://img.youtube.com/vi/zY-ep8L9KGQ/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=zY-ep8L9KGQ"
-    },
-    {
       "videoId": "Lbnb_HZP9io",
       "title": "The Europa Concept (Full Documentary)",
       "description": "What mysteries lie within Jupiter's moon, Europa? Our Europa Clipper spacecraft is on its way to find out. Europa Clipper lifted off ...",
@@ -31,6 +21,16 @@
       "date": "2026-12-03T20:59:53Z",
       "thumbnail": "https://img.youtube.com/vi/Lbnb_HZP9io/maxresdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Lbnb_HZP9io"
+    },
+    {
+      "videoId": "224QFgY9PTM",
+      "title": "The Europa Concept (Official NASA+ Trailer)",
+      "description": "What mysteries await on Europa? This moon of Jupiter has long been thought to potentially hold life beneath its icy surface. A new ...",
+      "channel": "NASA",
+      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+      "date": "2026-11-23T16:20:05Z",
+      "thumbnail": "https://img.youtube.com/vi/224QFgY9PTM/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=224QFgY9PTM"
     },
     {
       "videoId": "0jNZ1B8Fofg",
@@ -123,36 +123,6 @@
       "url": "https://www.youtube.com/watch?v=f9vf-AZFZtg"
     },
     {
-      "videoId": "u8V1trxeehk",
-      "title": "Still No Starlink Launches? - Deep Space Updates December 9th.",
-      "description": "Thanks to Displate for sponsoring this video. Use code SCOTTMANLEY to get up to 36% off during Christmas: ...",
-      "channel": "Everyday Astronaut",
-      "channelId": "UCxzC4EngIsMrPmbm6Nxvb-A",
-      "date": "2026-12-09T18:45:16Z",
-      "thumbnail": "https://img.youtube.com/vi/u8V1trxeehk/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=u8V1trxeehk"
-    },
-    {
-      "videoId": "3K8Or2XZWCw",
-      "title": "First Image Of The Asteroid Crater Left By DART",
-      "description": "Follow me on Twitter for more updates: https://twitter.com/DJSnM I have a discord server where I regularly turn up: ...",
-      "channel": "Everyday Astronaut",
-      "channelId": "UCxzC4EngIsMrPmbm6Nxvb-A",
-      "date": "2026-11-25T19:20:00Z",
-      "thumbnail": "https://img.youtube.com/vi/3K8Or2XZWCw/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=3K8Or2XZWCw"
-    },
-    {
-      "videoId": "8CY3_GuQKZk",
-      "title": "The Other Side Of Artemis II&#39;s Best Photo",
-      "description": "Follow me on Twitter for more updates: https://twitter.com/DJSnM I have a discord server where I regularly turn up: ...",
-      "channel": "Everyday Astronaut",
-      "channelId": "UCxzC4EngIsMrPmbm6Nxvb-A",
-      "date": "2026-11-12T15:51:26Z",
-      "thumbnail": "https://img.youtube.com/vi/8CY3_GuQKZk/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=8CY3_GuQKZk"
-    },
-    {
       "videoId": "ZKFKSbmJk_I",
       "title": "Are There Undiscovered Elements?",
       "description": "Are there undiscovered elements hiding beyond the edges of the periodic table? Explore the limits of nuclear physics and whether ...",
@@ -181,36 +151,6 @@
       "date": "2026-11-24T21:30:16Z",
       "thumbnail": "https://img.youtube.com/vi/sQUILVdbo4Y/maxresdefault.jpg",
       "url": "https://www.youtube.com/watch?v=sQUILVdbo4Y"
-    },
-    {
-      "videoId": "5otO6IEuCTw",
-      "title": "Stars That Shouldn&#39;t Exist",
-      "description": "Some stars nearly tear themselves apart. Others have baffling chemistry, strange power sources, or won't exist for trillions of years.",
-      "channel": "Isaac Arthur",
-      "channelId": "UCZFipeZtQM5CKUjx6grh54g",
-      "date": "2026-12-03T13:55:35Z",
-      "thumbnail": "https://img.youtube.com/vi/5otO6IEuCTw/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=5otO6IEuCTw"
-    },
-    {
-      "videoId": "zXiB0zTzark",
-      "title": "The Moon Is Almost Half Oxygen",
-      "description": "Nearly half the Moon's rocky material is oxygen by mass, but it isn't breathable air. It's locked inside minerals and could become ...",
-      "channel": "Isaac Arthur",
-      "channelId": "UCZFipeZtQM5CKUjx6grh54g",
-      "date": "2026-12-01T19:00:14Z",
-      "thumbnail": "https://img.youtube.com/vi/zXiB0zTzark/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=zXiB0zTzark"
-    },
-    {
-      "videoId": "YsudvTe7gmc",
-      "title": "What Is a No Space Vacuum?",
-      "description": "A normal vacuum is space without particles. But some quantum-gravity models begin with something stranger: no ordinary space ...",
-      "channel": "Isaac Arthur",
-      "channelId": "UCZFipeZtQM5CKUjx6grh54g",
-      "date": "2026-11-24T19:00:32Z",
-      "thumbnail": "https://img.youtube.com/vi/YsudvTe7gmc/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=YsudvTe7gmc"
     }
   ]
 }
