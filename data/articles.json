@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T08:45:47.810Z",
+  "generated": "2026-12-11T14:45:51.162Z",
   "count": 30,
   "articles": [
     {
@@ -81,6 +81,26 @@
       "category": "Missions",
       "quality": 5,
       "summary": "BepiColombo arrives at Mercury after eight years of travel through the inner solar system, marking a landmark achievement in planetary exploration."
+    },
+    {
+      "title": "Hello Earth, Goodbye Earth. The Europa Clipper's Parting Shots of Our Planet",
+      "description": "The Europa Clipper has completed its gravity-assist maneuvers and is now on its way to the Jovian system to study the icy ocean moon Europa. It captured images of Earth during its last flyby a few days ago. It was an opportunity for the spacecraft to test its instruments.",
+      "url": "https://www.universetoday.com/articles/hello-earth-goodbye-earth-the-europa-clippers-parting-shots-of-our-planet",
+      "source": "Universe Today",
+      "date": "Fri, 11 Dec 2026 14:29:30 +0000",
+      "category": "Missions",
+      "quality": 5,
+      "summary": "NASA's Europa Clipper spacecraft completes its gravity-assist maneuvers and heads toward Jupiter to investigate the potentially habitable icy moon Europa. This landmark mission promises groundbreaking discoveries about one of the solar system's most intriguing worlds."
+    },
+    {
+      "title": "After eight years in space, two spacecraft make history at Mercury",
+      "description": "BepiColombo has made history after an eight-year journey, successfully deploying two independent spacecraft into orbit around Mercury. The groundbreaking mission will investigate the planet in unprecedented detail, potentially unlocking secrets about its mysterious magnetic field, hidden water ice, and the origins of rocky planets like Earth.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Fri, 11 Dec 2026 00:11:18 EST",
+      "category": "Missions",
+      "quality": 5,
+      "summary": "BepiColombo makes history by successfully deploying two independent spacecraft into orbit around Mercury after an eight-year interplanetary journey."
     },
     {
       "title": "BepiColombo orbiters to separate on 9–10 December",
@@ -243,6 +263,16 @@
       "summary": "NASA's IMAP spacecraft reveals new structures in the heliosphere, complementing discoveries from the Nancy Grace Roman Telescope and Gaia's Milky Way mapping."
     },
     {
+      "title": "The mystery of a distant 'dead' galaxy deepens as its cause of death is called into question",
+      "description": "Astronomers have discovered that a distant galaxy \"died\" long before its time, ceasing star birth while abundant building blocks for growth remained.",
+      "url": "https://www.space.com/astronomy/galaxies/the-mystery-of-a-distant-dead-galaxy-deepens-as-its-cause-of-death-is-called-into-question",
+      "source": "Latest from Space.com",
+      "date": "Thu, 10 Dec 2026 22:00:00 +0000",
+      "category": "Cosmology",
+      "quality": 4,
+      "summary": "Astronomers have discovered a distant galaxy that mysteriously ceased star formation much earlier than expected, challenging our understanding of galactic evolution and death processes."
+    },
+    {
       "title": "10,000 Starship launches per year? Audacious cadence won't affect air travel, SpaceX says",
       "description": "SpaceX wants to start launching its Starship megarocket more than 10,000 times per year by 2030, a bold cadence that the company says won't interfere with air travel.",
       "url": "https://www.space.com/space-exploration/launches-spacecraft/10-000-starship-launches-per-year-audacious-cadence-wont-affect-air-travel-spacex-says",
@@ -253,6 +283,16 @@
       "summary": "SpaceX announces ambitious plans to launch Starship over 10,000 times annually by 2030, with aerospace experts confirming minimal impact on air travel."
     },
     {
+      "title": "Mars Has A Lot To Teach Us About Exoplanet Habitability",
+      "description": "When it comes finding habitable exoplanets, we're far more likely to come across marginally habitable worlds than we are worlds like Earth. Our planet has sustained habitable conditions for billions of years, and recovered from habitability-threatening conditions multiple times. Planets like Mars, that's experience marginal episodic habitability, must exist in greater numbers, and we can learn a lot from it.",
+      "url": "https://www.universetoday.com/articles/mars-has-a-lot-to-teach-us-about-exoplanet-habitability",
+      "source": "Universe Today",
+      "date": "Thu, 10 Dec 2026 19:25:03 +0000",
+      "category": "Exoplanets",
+      "quality": 4,
+      "summary": "Mars serves as a crucial laboratory for understanding habitability conditions on distant exoplanets, revealing that marginally habitable worlds may be more common than Earth-like planets. These insights enhance our strategy for identifying potential life-bearing worlds."
+    },
+    {
       "title": "Astronomers discover dark matter–dominated galaxy at the end of an unusual galactic trail",
       "description": "Astronomers using the W. M. Keck Observatory on Maunakea, Hawaiʻi Island, have discovered a dark matter–dominated galaxy at the western end of a trail of galaxies previously found to be deficient in dark matter. The finding offers new clues into how these unusual galaxies may have formed.",
       "url": "https://phys.org/news/2026-12-astronomers-dark-matterdominated-galaxy-unusual.html",
@@ -261,46 +301,6 @@
       "category": "Dark Matter",
       "quality": 4,
       "summary": "Astronomers using the W. M. Keck Observatory have discovered a dark matter-dominated galaxy at the end of an unusual galactic trail. This find provides new insights into dark matter distribution and galactic structure."
-    },
-    {
-      "title": "Asteroid Sleuths Identify 6,200 New Prospects in Rubin Observatory Data",
-      "description": "Astronomers have added 6,200 objects to their list of potentially new asteroids and comets, thanks to an automated search program that sifted through millions of observations made by the Vera C. Rubin Observatory in just one month.",
-      "url": "https://www.universetoday.com/articles/asteroid-sleuths-identify-6200-new-prospects-in-rubin-observatory-data",
-      "source": "Universe Today",
-      "date": "Thu, 10 Dec 2026 18:26:00 +0000",
-      "category": "Astronomy",
-      "quality": 4,
-      "summary": "Astronomers have discovered 6,200 new asteroid and comet candidates using automated searches on data from the Rubin Observatory, expanding our catalog of solar system objects."
-    },
-    {
-      "title": "James Webb Space Telescope discovers some planets might flare like stars: 'We're seeing a lot of things that we've never seen before'",
-      "description": "Using the James Webb Space Telescope, astronomers have made the surprise discovery of young planets flaring like stars.",
-      "url": "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-discovers-some-planets-might-flare-like-stars-were-seeing-a-lot-of-things-that-weve-never-seen-before",
-      "source": "Latest from Space.com",
-      "date": "Thu, 10 Dec 2026 17:00:00 +0000",
-      "category": "Exoplanets",
-      "quality": 4,
-      "summary": "The James Webb Space Telescope has discovered that young planets can experience stellar-like flares, revealing unexpected phenomena in planetary atmospheres."
-    },
-    {
-      "title": "Firing Harpoons Into a Moon Crater Could Build Humanity’s Biggest Radio Telescope",
-      "description": "A radio telescope on the far side of the Moon has been a favorite concept here at UT for a number of years now. There are so many advantages to such a system that it seems almost criminal not to consider one, and especially before we start sending too many other radio sources to the one pristinely radio-quiet place in the solar system. And one of the leading candidates for such as mission, known as the Lunar Crater Radio Telescope (LCRT), recently released their massive 173-page NASA Innovative Advanced Concepts (NIAC) Phase II report on arXiv for all to read - so let’s dive into the details.",
-      "url": "https://www.universetoday.com/articles/firing-harpoons-into-a-moon-crater-could-build-humanitys-biggest-radio-telescope",
-      "source": "Universe Today",
-      "date": "Thu, 10 Dec 2026 16:45:42 +0000",
-      "category": "Missions",
-      "quality": 4,
-      "summary": "A proposed concept uses harpoons to anchor a radio telescope on the Moon's far side, which would create humanity's largest radio telescope and enable unprecedented astronomical observations."
-    },
-    {
-      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
-      "description": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping advance the tools and capabilities future explorers will [&#8230;]",
-      "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
-      "source": "NASA",
-      "date": "Thu, 10 Dec 2026 16:30:00 +0000",
-      "category": "NASA",
-      "quality": 4,
-      "summary": "NASA's space station research is advancing construction techniques and infrastructure solutions for sustainable human presence on the Moon and Mars. These breakthrough studies are paving the way for long-term exploration and settlement of other worlds."
     }
   ]
 }
