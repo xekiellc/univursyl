@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T20:45:46.197Z",
+  "generated": "2026-12-11T02:46:12.018Z",
   "count": 30,
   "articles": [
     {
@@ -43,6 +43,16 @@
       "summary": "The Nancy Grace Roman Space Telescope has released its first stunning images, demonstrating its powerful capability to rapidly survey the universe in unprecedented high resolution. These seven breakthrough views showcase the telescope's revolutionary potential for cosmic discovery."
     },
     {
+      "title": "Watch live: Gaia releases its largest-ever goldmine of cosmic data",
+      "description": "Join the European Space Agency and Gaia mission representatives on Wednesday 2 December for the unveiling of Gaia Data Release 4, the mission’s first principal data release.",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/watch-live-gaia-releases-its-largest-ever-goldmine-of-cosmic-data",
+      "source": "Space Science",
+      "date": "Thu, 26 Nov 2026 13:39:02 +0100",
+      "category": "Astronomy",
+      "quality": 5,
+      "summary": "The Gaia mission is unveiling its largest-ever dataset of cosmic observations, providing unprecedented insights into billions of stars and celestial objects. This monumental data release will revolutionize our understanding of the universe."
+    },
+    {
       "title": "Claude AI discovered a possible dwarf planet hiding in public data in just 5 hours",
       "description": "Scientists spotted a possible dwarf planet with assistance from Claude AI, making sure to carefully confirm the result by other means before it was made public.",
       "url": "https://www.space.com/astronomy/dwarf-planets/claude-ai-discovered-a-possible-dwarf-planet-hiding-in-public-data-in-just-5-hours",
@@ -81,6 +91,16 @@
       "category": "NASA",
       "quality": 4,
       "summary": "NASA's IMAP mission reveals new structures and dynamics within the Sun's heliosphere, advancing knowledge of how stellar winds shape interstellar space."
+    },
+    {
+      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+      "description": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award [&#8230;]",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+      "source": "NASA",
+      "date": "Wed, 09 Dec 2026 21:58:09 +0000",
+      "category": "NASA",
+      "quality": 4,
+      "summary": "NASA has awarded a contract to a.i. solutions Inc. for engineering and mission operations support for the Moon Base Transportation system. This marks a significant step toward establishing sustained human presence on the lunar surface."
     },
     {
       "title": "On this day in space! Dec. 9, 2006: Christer Fuglesang, the 1st Swedish astronaut in space, launches to the International Space Station on a NASA shuttle",
@@ -173,6 +193,26 @@
       "summary": "Saturn's moon Enceladus may possess natural mechanisms that significantly enhance the detectability of potential alien life forms in its subsurface ocean."
     },
     {
+      "title": "The Asteroids That Brought Water to Earth Created Their Own Carbon, Says Yale Study",
+      "description": "A meteorite that landed in a Moroccan desert two years ago has revealed new insights into how water and carbon (elements crucial to the emergence of life) changed over time inside the asteroids that may have brought them to Earth.",
+      "url": "https://www.universetoday.com/articles/the-asteroids-that-brought-water-to-earth-created-their-own-carbon-says-yale-study",
+      "source": "Universe Today",
+      "date": "Thu, 10 Dec 2026 22:28:16 +0000",
+      "category": "Solar System",
+      "quality": 4,
+      "summary": "A meteorite analysis from Yale researchers reveals that asteroids which delivered water to Earth also created their own carbon compounds. This discovery provides crucial insights into the origins of life's essential building blocks."
+    },
+    {
+      "title": "Astronomers discover dark matter–dominated galaxy at the end of an unusual galactic trail",
+      "description": "Astronomers using the W. M. Keck Observatory on Maunakea, Hawaiʻi Island, have discovered a dark matter–dominated galaxy at the western end of a trail of galaxies previously found to be deficient in dark matter. The finding offers new clues into how these unusual galaxies may have formed.",
+      "url": "https://phys.org/news/2026-12-astronomers-dark-matterdominated-galaxy-unusual.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Thu, 10 Dec 2026 19:00:04 EST",
+      "category": "Dark Matter",
+      "quality": 4,
+      "summary": "Astronomers using the W. M. Keck Observatory have discovered a dark matter-dominated galaxy at the end of an unusual galactic trail. This find provides new insights into dark matter distribution and galactic structure."
+    },
+    {
       "title": "Asteroid Sleuths Identify 6,200 New Prospects in Rubin Observatory Data",
       "description": "Astronomers have added 6,200 objects to their list of potentially new asteroids and comets, thanks to an automated search program that sifted through millions of observations made by the Vera C. Rubin Observatory in just one month.",
       "url": "https://www.universetoday.com/articles/asteroid-sleuths-identify-6200-new-prospects-in-rubin-observatory-data",
@@ -213,6 +253,36 @@
       "summary": "NASA's space station research is advancing construction techniques and infrastructure solutions for sustainable human presence on the Moon and Mars. These breakthrough studies are paving the way for long-term exploration and settlement of other worlds."
     },
     {
+      "title": "Deep-space first: Hera asteroid mission learns to fly itself",
+      "description": "In a first for any European deep-space mission, the European Space Agency&#039;s Hera asteroid spacecraft fired its thrusters to change its course with no supervision from ground control on Earth, using its own cameras to compute and perform the maneuver.",
+      "url": "https://phys.org/news/2026-12-deep-space-hera-asteroid-mission.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Thu, 10 Dec 2026 16:00:13 EST",
+      "category": "SpaceX",
+      "quality": 4,
+      "summary": "The European Space Agency's Hera asteroid spacecraft achieved a historic first by firing its thrusters and flying itself autonomously in deep space. This breakthrough demonstrates advanced autonomous capabilities for future deep-space missions."
+    },
+    {
+      "title": "Monster solar storms may be triggered by colliding sunspots, study suggests",
+      "description": "Have researchers found the key to forecasting solar storms?",
+      "url": "https://www.space.com/astronomy/sun/monster-solar-storms-may-be-triggered-by-colliding-sunspots-study-suggests",
+      "source": "Latest from Space.com",
+      "date": "Thu, 10 Dec 2026 16:00:00 +0000",
+      "category": "Solar System",
+      "quality": 4,
+      "summary": "Researchers have discovered that colliding sunspots may trigger massive solar storms, offering a breakthrough in forecasting space weather. This finding could help scientists predict dangerous solar events and protect critical infrastructure."
+    },
+    {
+      "title": "This Autonomous Hovering Robot Could Explore Lunar Lava Tubes",
+      "description": "Lunar lava tubes are two things: pristine environments that are desirable scientific targets, and potential safe spaces for lunar astronauts. But they need to be explored first, and we need very capable robots to do it. The Lunar Underground eXplorer (LUX) could be the one.",
+      "url": "https://www.universetoday.com/articles/this-autonomous-hovering-robot-could-explore-lunar-lava-tubes",
+      "source": "Universe Today",
+      "date": "Thu, 10 Dec 2026 15:33:37 +0000",
+      "category": "Futurism",
+      "quality": 4,
+      "summary": "An autonomous hovering robot is being developed to explore lunar lava tubes, offering safe access to pristine scientific environments on the Moon. This innovative technology could unlock major discoveries about the Moon's geology and potential human habitation."
+    },
+    {
       "title": "The Geminid meteor shower is a cosmic mystery — and its days may be numbered",
       "description": "Unlike most meteor showers, the Geminids originate from an asteroid rather than a comet. But how did they form, and how much longer will they grace our skies?",
       "url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-is-a-cosmic-mystery-and-its-days-may-be-numbered",
@@ -231,76 +301,6 @@
       "category": "Astronomy",
       "quality": 4,
       "summary": "The interstellar comet 3I/ATLAS, the third confirmed visitor from outside our solar system, displays light-reflecting properties similar to our oldest solar system meteorites."
-    },
-    {
-      "title": "Milky Way&#039;s superbubbles may explain the Radcliffe Wave and help sculpt our galaxy",
-      "description": "From our vantage point inside the Milky Way, it is hard to study how the galaxy is structured. However, astronomers have identified areas where winds and supernova explosions from massive stars have carved out cavities in the interstellar gas and swept the surrounding material into dense shells. Now, a study published in Nature suggests that large groups of these bubbles might explain other large-scale structures in the Milky Way.",
-      "url": "https://phys.org/news/2026-12-milky-superbubbles-radcliffe-sculpt-galaxy.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Thu, 10 Dec 2026 12:30:04 EST",
-      "category": "Cosmology",
-      "quality": 4,
-      "summary": "Astronomers have discovered that the Milky Way's superbubbles may explain the Radcliffe Wave structure and help reveal how our galaxy's architecture is sculpted."
-    },
-    {
-      "title": "Scientists release first 3D images of the solar wind from NASA&#039;s PUNCH mission",
-      "description": "New visuals from NASA&#039;s Polarimeter to Unify the Corona and Heliosphere (PUNCH) mission are making the solar wind visible through novel three-dimensional imaging produced by Southwest Research Institute (SwRI). The latest 3D data reveal polarized light from the solar wind itself, which extends from the sun&#039;s outer atmosphere, or corona, to fill and define the solar system. The new views of our inner solar system show the dynamic nature of the solar wind and space storms washing over Earth in jets and swirls.",
-      "url": "https://phys.org/news/2026-12-scientists-3d-images-solar-nasa.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Thu, 10 Dec 2026 12:00:07 EST",
-      "category": "NASA",
-      "quality": 4,
-      "summary": "NASA's PUNCH mission has released the first-ever 3D images of the solar wind, providing unprecedented visualizations of this dynamic phenomenon around the Sun."
-    },
-    {
-      "title": "Enigmatic Planetary Nebulae Remain Key To Milky Way’s Chemical Enrichment",
-      "description": "Ubiquitous in all cosmic directions, quirky planetary nebulae are likely key to the chemical evolution of the universe.",
-      "url": "https://www.universetoday.com/articles/enigmatic-planetary-nebulae-remain-key-to-milky-ways-chemical-enrichment",
-      "source": "Universe Today",
-      "date": "Thu, 10 Dec 2026 09:08:00 +0000",
-      "category": "Cosmology",
-      "quality": 4,
-      "summary": "Planetary nebulae emerge as crucial drivers of chemical enrichment throughout the Milky Way, playing a vital role in the universe's cosmic evolution."
-    },
-    {
-      "title": "Astronomers discover the first known “disappearing planet”",
-      "description": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surprising clues about how giant planets form and migrate.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Thu, 10 Dec 2026 07:52:44 EST",
-      "category": "Exoplanets",
-      "quality": 4,
-      "summary": "Astronomers discovered the first known disappearing planet, a giant world whose orbit is dramatically decaying in a remarkable cosmic phenomenon."
-    },
-    {
-      "title": "A lensed little red dot reveals a black hole wrapped in layers of gas",
-      "description": "Little red dots, or LRDs, are a recently discovered population of tiny, very red objects. They behave unlike any known objects, and hence their nature is highly debated. Many astronomers suspect they are black holes wrapped in a thick cocoon of dense gas. Competing theories involve supermassive stars and dense star clusters. Now, a little red dot seen as it was when the universe was less than a billion years old appears to host a massive black hole surrounded by unusually dense, metal-poor gas.",
-      "url": "https://phys.org/news/2026-12-lensed-red-dot-reveals-black.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Thu, 10 Dec 2026 07:20:03 EST",
-      "category": "Black Holes",
-      "quality": 4,
-      "summary": "Astronomers discovered a gravitationally lensed black hole wrapped in multiple layers of gas, revealing new insights into the mysterious population of little red dots and extreme cosmic objects."
-    },
-    {
-      "title": "Atomic clocks in space could detect gravitational waves that current observatories miss",
-      "description": "Microwave atomic clocks were once the world&#039;s best timekeepers and are still used to define the second to a precision of 1 part in 10 million billion—16 decimal places.",
-      "url": "https://phys.org/news/2026-12-atomic-clocks-space-gravitational-current.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Thu, 10 Dec 2026 06:00:01 EST",
-      "category": "Cosmology",
-      "quality": 4,
-      "summary": "Atomic clocks positioned in space could detect gravitational waves beyond the capabilities of current observatories, opening new windows into cosmic phenomena."
-    },
-    {
-      "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
-      "description": "APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Toward the Galactic [&#8230;]",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
-      "source": "NASA",
-      "date": "Thu, 10 Dec 2026 05:05:00 +0000",
-      "category": "Astronomy",
-      "quality": 4,
-      "summary": "NASA's Roman Space Telescope captures stunning imagery toward the galactic center, revealing unprecedented detail of stars and cosmic structures in our galaxy's heart."
     }
   ]
 }
