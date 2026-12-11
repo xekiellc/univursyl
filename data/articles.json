@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T14:45:51.162Z",
+  "generated": "2026-12-11T20:45:51.786Z",
   "count": 30,
   "articles": [
     {
@@ -81,6 +81,26 @@
       "category": "Missions",
       "quality": 5,
       "summary": "BepiColombo arrives at Mercury after eight years of travel through the inner solar system, marking a landmark achievement in planetary exploration."
+    },
+    {
+      "title": "Astronomers discover the first known “disappearing planet”",
+      "description": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surprising clues about how giant planets form and migrate.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Thu, 10 Dec 2026 07:52:44 EST",
+      "category": "Exoplanets",
+      "quality": 5,
+      "summary": "Astronomers have discovered the first known 'disappearing planet,' a giant world whose orbit is dramatically changing over observable timescales. This unprecedented discovery opens new questions about planetary dynamics and orbital evolution."
+    },
+    {
+      "title": "The Roman's Detailed View of a Changing Galaxy",
+      "description": "NASA's Nancy Grace Roman Space Telescope is living up to expectations. It was planned as a 'wide, fast, and deep' observatory that would require only few hours to gather detailed images that other telescopes would need months of observation time to capture. One of its first images, of the merging Fornax A galaxy, proves the point.",
+      "url": "https://www.universetoday.com/articles/the-romans-detailed-view-of-a-changing-galaxy",
+      "source": "Universe Today",
+      "date": "Fri, 11 Dec 2026 17:09:18 +0000",
+      "category": "NASA",
+      "quality": 5,
+      "summary": "NASA's Nancy Grace Roman Space Telescope is delivering exceptional wide, fast, and deep observations of galaxies. The mission is surpassing expectations and advancing our understanding of galactic evolution."
     },
     {
       "title": "Hello Earth, Goodbye Earth. The Europa Clipper's Parting Shots of Our Planet",
@@ -281,26 +301,6 @@
       "category": "SpaceX",
       "quality": 4,
       "summary": "SpaceX announces ambitious plans to launch Starship over 10,000 times annually by 2030, with aerospace experts confirming minimal impact on air travel."
-    },
-    {
-      "title": "Mars Has A Lot To Teach Us About Exoplanet Habitability",
-      "description": "When it comes finding habitable exoplanets, we're far more likely to come across marginally habitable worlds than we are worlds like Earth. Our planet has sustained habitable conditions for billions of years, and recovered from habitability-threatening conditions multiple times. Planets like Mars, that's experience marginal episodic habitability, must exist in greater numbers, and we can learn a lot from it.",
-      "url": "https://www.universetoday.com/articles/mars-has-a-lot-to-teach-us-about-exoplanet-habitability",
-      "source": "Universe Today",
-      "date": "Thu, 10 Dec 2026 19:25:03 +0000",
-      "category": "Exoplanets",
-      "quality": 4,
-      "summary": "Mars serves as a crucial laboratory for understanding habitability conditions on distant exoplanets, revealing that marginally habitable worlds may be more common than Earth-like planets. These insights enhance our strategy for identifying potential life-bearing worlds."
-    },
-    {
-      "title": "Astronomers discover dark matter–dominated galaxy at the end of an unusual galactic trail",
-      "description": "Astronomers using the W. M. Keck Observatory on Maunakea, Hawaiʻi Island, have discovered a dark matter–dominated galaxy at the western end of a trail of galaxies previously found to be deficient in dark matter. The finding offers new clues into how these unusual galaxies may have formed.",
-      "url": "https://phys.org/news/2026-12-astronomers-dark-matterdominated-galaxy-unusual.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Thu, 10 Dec 2026 19:00:04 EST",
-      "category": "Dark Matter",
-      "quality": 4,
-      "summary": "Astronomers using the W. M. Keck Observatory have discovered a dark matter-dominated galaxy at the end of an unusual galactic trail. This find provides new insights into dark matter distribution and galactic structure."
     }
   ]
 }
