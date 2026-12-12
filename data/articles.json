@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T08:45:51.588Z",
+  "generated": "2026-12-12T14:45:40.142Z",
   "count": 30,
   "articles": [
     {
@@ -91,6 +91,16 @@
       "category": "Exoplanets",
       "quality": 5,
       "summary": "Astronomers have discovered the first known 'disappearing planet,' a giant world whose orbit is dramatically changing over observable timescales. This unprecedented discovery opens new questions about planetary dynamics and orbital evolution."
+    },
+    {
+      "title": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
+      "description": "NASA’s Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing more than 2 million stars in unprecedented cosmic detail. Accomplished in just nine hours, the remarkable feat offers a glimpse of how Roman could revolutionize our understanding of the lives and deaths of stars.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Sat, 12 Dec 2026 07:54:50 EST",
+      "category": "NASA",
+      "quality": 5,
+      "summary": "NASA's Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing millions of stars in breathtaking detail. This landmark image demonstrates the telescope's unprecedented imaging capabilities."
     },
     {
       "title": "On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century",
@@ -292,16 +302,6 @@
       "category": "Solar System",
       "quality": 4,
       "summary": "Saturn's moon Enceladus may possess natural mechanisms that significantly enhance the detectability of potential alien life forms in its subsurface ocean."
-    },
-    {
-      "title": "The Asteroids That Brought Water to Earth Created Their Own Carbon, Says Yale Study",
-      "description": "A meteorite that landed in a Moroccan desert two years ago has revealed new insights into how water and carbon (elements crucial to the emergence of life) changed over time inside the asteroids that may have brought them to Earth.",
-      "url": "https://www.universetoday.com/articles/the-asteroids-that-brought-water-to-earth-created-their-own-carbon-says-yale-study",
-      "source": "Universe Today",
-      "date": "Thu, 10 Dec 2026 22:28:16 +0000",
-      "category": "Solar System",
-      "quality": 4,
-      "summary": "A meteorite analysis from Yale researchers reveals that asteroids which delivered water to Earth also created their own carbon compounds. This discovery provides crucial insights into the origins of life's essential building blocks."
     }
   ]
 }
