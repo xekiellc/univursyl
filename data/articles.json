@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T14:45:40.142Z",
+  "generated": "2026-12-12T20:45:46.756Z",
   "count": 30,
   "articles": [
     {
@@ -93,6 +93,16 @@
       "summary": "Astronomers have discovered the first known 'disappearing planet,' a giant world whose orbit is dramatically changing over observable timescales. This unprecedented discovery opens new questions about planetary dynamics and orbital evolution."
     },
     {
+      "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+      "description": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. Captured in just nine hours, the unprecedented image allows astronomers to reconstruct billions of years of cosmic history.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Sat, 12 Dec 2026 08:10:49 EST",
+      "category": "Cosmology",
+      "quality": 5,
+      "summary": "NASA's Roman Space Telescope has captured spectacular images of an ongoing galactic collision with dramatic streams of stars and gas."
+    },
+    {
       "title": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
       "description": "NASA’s Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing more than 2 million stars in unprecedented cosmic detail. Accomplished in just nine hours, the remarkable feat offers a glimpse of how Roman could revolutionize our understanding of the lives and deaths of stars.",
       "url": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
@@ -101,6 +111,16 @@
       "category": "NASA",
       "quality": 5,
       "summary": "NASA's Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing millions of stars in breathtaking detail. This landmark image demonstrates the telescope's unprecedented imaging capabilities."
+    },
+    {
+      "title": "Roman&#039;s detailed view of a changing galaxy",
+      "description": "The Nancy Grace Roman Space Telescope&#039;s (NGRST) first images earned all the enthusiasm they generated when they were released earlier this week. The colorful and stunning images of the Orion Nebula and the Carina Nebula Complex ignited our brains&#039; wonder centers. However, one of the less colorful images tells a story that&#039;s equally fascinating, even if it&#039;s not as gaudy as some of the Roman&#039;s other initial images.",
+      "url": "https://phys.org/news/2026-12-roman-view-galaxy.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Fri, 11 Dec 2026 22:20:03 EST",
+      "category": "NASA",
+      "quality": 5,
+      "summary": "The Nancy Grace Roman Space Telescope has captured its first detailed images of a changing galaxy, delivering groundbreaking astronomical observations."
     },
     {
       "title": "On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century",
@@ -282,26 +302,6 @@
       "category": "Exoplanets",
       "quality": 4,
       "summary": "James Webb observations reveal that giant gas planets likely formed by consuming rocky planetary cores, revolutionizing understanding of gas giant origins."
-    },
-    {
-      "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
-      "description": "Scientists have discovered that hidden sound waves may help explain why the Sun’s outer atmosphere becomes mysteriously hotter farther from its surface. These waves appear to work alongside magnetic waves like a two-stage rocket, heating and launching the solar wind into space at extraordinary speeds.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Tue, 08 Dec 2026 22:53:33 EST",
-      "category": "Astronomy",
-      "quality": 4,
-      "summary": "Scientists may have solved a 50-year mystery about the Sun's corona by discovering that hidden sound waves heat the outer atmosphere."
-    },
-    {
-      "title": "Saturn’s icy moon may be making alien life easier to find",
-      "description": "Saturn’s moon Enceladus may have a natural mechanism that makes searching for alien life significantly easier. Researchers discovered that droplets from its hidden ocean undergo a freezing and fragmentation process that separates and concentrates chemical compounds into individual ice grains. If life exists beneath the moon’s icy crust, its molecular signatures could be concentrated in a small fraction of these particles.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Tue, 08 Dec 2026 08:42:23 EST",
-      "category": "Solar System",
-      "quality": 4,
-      "summary": "Saturn's moon Enceladus may possess natural mechanisms that significantly enhance the detectability of potential alien life forms in its subsurface ocean."
     }
   ]
 }
