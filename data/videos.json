@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T02:46:20.758Z",
+  "generated": "2026-12-12T08:45:51.588Z",
   "count": 21,
   "videos": [
     {
@@ -13,16 +13,6 @@
       "url": "https://www.youtube.com/watch?v=sdqmf-ZuWJ4"
     },
     {
-      "videoId": "zY-ep8L9KGQ",
-      "title": "Live Video from the International Space Station (Official NASA Stream)",
-      "description": "Watch live video from the International Space Station, including inside views when the crew aboard the space station is on duty.",
-      "channel": "NASA",
-      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "date": "2026-12-07T14:35:04Z",
-      "thumbnail": "https://img.youtube.com/vi/zY-ep8L9KGQ/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=zY-ep8L9KGQ"
-    },
-    {
       "videoId": "Lbnb_HZP9io",
       "title": "The Europa Concept (Full Documentary)",
       "description": "What mysteries lie within Jupiter's moon, Europa? Our Europa Clipper spacecraft is on its way to find out. Europa Clipper lifted off ...",
@@ -31,6 +21,16 @@
       "date": "2026-12-03T20:59:53Z",
       "thumbnail": "https://img.youtube.com/vi/Lbnb_HZP9io/maxresdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Lbnb_HZP9io"
+    },
+    {
+      "videoId": "224QFgY9PTM",
+      "title": "The Europa Concept (Official NASA+ Trailer)",
+      "description": "What mysteries await on Europa? This moon of Jupiter has long been thought to potentially hold life beneath its icy surface. A new ...",
+      "channel": "NASA",
+      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+      "date": "2026-11-23T16:20:05Z",
+      "thumbnail": "https://img.youtube.com/vi/224QFgY9PTM/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=224QFgY9PTM"
     },
     {
       "videoId": "0jNZ1B8Fofg",
@@ -93,34 +93,34 @@
       "url": "https://www.youtube.com/watch?v=26d6Bx4bJKk"
     },
     {
-      "videoId": "wZVFZGOkk-U",
-      "title": "The Search for Another Earth | Exoplanets: Thousands of New Worlds",
-      "description": "Join the exciting search to observe worlds known as exoplanets. Subscribe for more videos!",
+      "videoId": "EJalmhveFlI",
+      "title": "Ancient Eyes, Alien Worlds: The Discovery That Changed History | Cosmic Vistas 101",
+      "description": "Humanity's understanding of the cosmos began with a few moving lights in the night sky. From those observations emerged the ...",
       "channel": "Scott Manley",
       "channelId": "UC1znqKFL3jeR0eoA0pHpzvw",
-      "date": "2026-11-07T17:00:18Z",
-      "thumbnail": "https://img.youtube.com/vi/wZVFZGOkk-U/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=wZVFZGOkk-U"
+      "date": "2026-12-06T17:00:00Z",
+      "thumbnail": "https://img.youtube.com/vi/EJalmhveFlI/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=EJalmhveFlI"
     },
     {
-      "videoId": "NDIgTypPM7U",
-      "title": "The Telescope That Challenged Einstein | The Age of Hubble",
-      "description": "A fleet of high-tech telescopes, led by the NASA and ESA Hubble Space Telescope, has delivered an unprecedented chain of ...",
+      "videoId": "YEU-z4mnWdQ",
+      "title": "Beneath Pluto’s Ice… An Entire Ocean? 🌊",
+      "description": "Subscribe for more videos! ☄️ https://www.youtube.com/@SpaceRip Find us on social media! X: https://ow.ly/FZBj50StcJb FB: ...",
       "channel": "Scott Manley",
       "channelId": "UC1znqKFL3jeR0eoA0pHpzvw",
-      "date": "2026-10-31T16:00:39Z",
-      "thumbnail": "https://img.youtube.com/vi/NDIgTypPM7U/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=NDIgTypPM7U"
+      "date": "2026-12-05T15:00:30Z",
+      "thumbnail": "https://img.youtube.com/vi/YEU-z4mnWdQ/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=YEU-z4mnWdQ"
     },
     {
-      "videoId": "6tuhHPL3o8w",
-      "title": "What Is Pushing the Universe Apart? | Cosmic Journeys 112",
-      "description": "Cosmology has been turned on its head by the stunning discovery that the universe is flying apart in all directions at an ...",
+      "videoId": "3Yf5EAdptVE",
+      "title": "Pluto Is Leaking Its Atmosphere Into Space",
+      "description": "Subscribe for more videos! ☄️ https://www.youtube.com/@SpaceRip Find us on social media! X: https://ow.ly/FZBj50StcJb FB: ...",
       "channel": "Scott Manley",
       "channelId": "UC1znqKFL3jeR0eoA0pHpzvw",
-      "date": "2026-09-27T16:00:32Z",
-      "thumbnail": "https://img.youtube.com/vi/6tuhHPL3o8w/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=6tuhHPL3o8w"
+      "date": "2026-11-28T16:00:35Z",
+      "thumbnail": "https://img.youtube.com/vi/3Yf5EAdptVE/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=3Yf5EAdptVE"
     },
     {
       "videoId": "u8V1trxeehk",
