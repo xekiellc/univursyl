@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T20:45:51.786Z",
+  "generated": "2026-12-12T02:46:20.758Z",
   "count": 30,
   "articles": [
     {
@@ -93,6 +93,16 @@
       "summary": "Astronomers have discovered the first known 'disappearing planet,' a giant world whose orbit is dramatically changing over observable timescales. This unprecedented discovery opens new questions about planetary dynamics and orbital evolution."
     },
     {
+      "title": "On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century",
+      "description": "On Dec. 11, 1972, Apollo 17 became the last mission to land humans on the moon in the 20th century. Here's why it mattered.",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026",
+      "source": "Latest from Space.com",
+      "date": "Fri, 11 Dec 2026 21:01:24 +0000",
+      "category": "NASA",
+      "quality": 5,
+      "summary": "Apollo 17 made its historic lunar landing on December 11, 1972, marking humanity's last crewed mission to the moon in the 20th century. This monumental achievement remains a testament to human exploration excellence."
+    },
+    {
       "title": "The Roman's Detailed View of a Changing Galaxy",
       "description": "NASA's Nancy Grace Roman Space Telescope is living up to expectations. It was planned as a 'wide, fast, and deep' observatory that would require only few hours to gather detailed images that other telescopes would need months of observation time to capture. One of its first images, of the merging Fornax A galaxy, proves the point.",
       "url": "https://www.universetoday.com/articles/the-romans-detailed-view-of-a-changing-galaxy",
@@ -113,6 +123,26 @@
       "summary": "NASA's Europa Clipper spacecraft completes its gravity-assist maneuvers and heads toward Jupiter to investigate the potentially habitable icy moon Europa. This landmark mission promises groundbreaking discoveries about one of the solar system's most intriguing worlds."
     },
     {
+      "title": "A star crossing a black hole&#039;s gas disk may trigger recurring X-ray bursts",
+      "description": "Intermittent blips detected by X-ray satellites—emanating from the centers of galaxies—have long been a mystery. The puzzle, once thought unexplainable, has likely been solved with advanced numerical simulations.",
+      "url": "https://phys.org/news/2026-12-star-black-hole-gas-disk.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Fri, 11 Dec 2026 09:20:04 EST",
+      "category": "Black Holes",
+      "quality": 5,
+      "summary": "Scientists have solved a long-standing mystery of X-ray bursts from galactic centers by discovering that stars crossing black hole gas disks trigger these dramatic events. This breakthrough transforms our understanding of black hole accretion dynamics."
+    },
+    {
+      "title": "Earth may owe its existence to giant magnetic storms on dying stars",
+      "description": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery challenges decades of astronomical thinking and could rewrite part of the story of our own cosmic origins.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Fri, 11 Dec 2026 06:19:31 EST",
+      "category": "Cosmology",
+      "quality": 5,
+      "summary": "Powerful magnetic storms on dying red giant stars may have been crucial to Earth's formation, revealing a previously overlooked mechanism in planetary genesis. This discovery reshapes our understanding of how life-bearing worlds arise."
+    },
+    {
       "title": "After eight years in space, two spacecraft make history at Mercury",
       "description": "BepiColombo has made history after an eight-year journey, successfully deploying two independent spacecraft into orbit around Mercury. The groundbreaking mission will investigate the planet in unprecedented detail, potentially unlocking secrets about its mysterious magnetic field, hidden water ice, and the origins of rocky planets like Earth.",
       "url": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
@@ -131,6 +161,17 @@
       "category": "Missions",
       "quality": 5,
       "summary": "ESA/JAXA's BepiColombo spacecraft successfully separates into its component orbiters to begin Mercury orbital science operations."
+    },
+    {
+      "title": "NASA Just Released The First Ever Panoramas From The New Roman Telescope",
+      "description": "With a field of view more than 100 times larger than Hubble's, NASA's Roman Space Telescope can capture vast stretches of the cosmos in remarkable detail.",
+      "url": "https://www.bgr.com/2342568/nasa-new-roman-telescope-photos/",
+      "source": "BGR",
+      "date": "2026-12-10T20:17:00Z",
+      "image": "https://www.bgr.com/img/gallery/nasa-just-released-the-first-ever-panoramas-from-the-new-roman-telescope/l-intro-1796930641.jpg",
+      "category": "NASA",
+      "quality": 5,
+      "summary": "NASA's Roman Space Telescope has released its first panoramic images, showcasing a field of view over 100 times larger than Hubble's. This milestone demonstrates the telescope's extraordinary capability to capture vast cosmic vistas."
     },
     {
       "title": "Nearby Galaxies Present New Challenges for Dark Matter",
@@ -261,46 +302,6 @@
       "category": "Solar System",
       "quality": 4,
       "summary": "A meteorite analysis from Yale researchers reveals that asteroids which delivered water to Earth also created their own carbon compounds. This discovery provides crucial insights into the origins of life's essential building blocks."
-    },
-    {
-      "title": "NASA&#039;s space station research advances future moon, Mars infrastructure",
-      "description": "Getting humans to the moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials and repair equipment far from Earth. The International Space Station provides a unique environment to test technology in microgravity and outside Earth&#039;s protective atmosphere, helping advance the tools and capabilities future explorers will need to build and maintain infrastructure on the surface of the moon or Mars.",
-      "url": "https://phys.org/news/2026-12-nasa-space-station-advances-future.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Thu, 10 Dec 2026 22:20:01 EST",
-      "category": "NASA",
-      "quality": 4,
-      "summary": "NASA's space station research yields breakthrough technologies for constructing sustainable habitats on the Moon and Mars."
-    },
-    {
-      "title": "NASA&#039;s IMAP takes its turn in the spotlight, reveals new structures in the heliosphere",
-      "description": "The release of the first images from the Nancy Grace Roman Telescope, the Milky Way map from Gaia and new images from the ESA&#039;s Euclid space telescope has shoved news from other missions aside. One of those missions is NASA&#039;s IMAP (Interstellar Mapping and Acceleration Probe).",
-      "url": "https://phys.org/news/2026-12-nasa-imap-spotlight-reveals-heliosphere.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Thu, 10 Dec 2026 22:00:01 EST",
-      "category": "NASA",
-      "quality": 4,
-      "summary": "NASA's IMAP spacecraft reveals new structures in the heliosphere, complementing discoveries from the Nancy Grace Roman Telescope and Gaia's Milky Way mapping."
-    },
-    {
-      "title": "The mystery of a distant 'dead' galaxy deepens as its cause of death is called into question",
-      "description": "Astronomers have discovered that a distant galaxy \"died\" long before its time, ceasing star birth while abundant building blocks for growth remained.",
-      "url": "https://www.space.com/astronomy/galaxies/the-mystery-of-a-distant-dead-galaxy-deepens-as-its-cause-of-death-is-called-into-question",
-      "source": "Latest from Space.com",
-      "date": "Thu, 10 Dec 2026 22:00:00 +0000",
-      "category": "Cosmology",
-      "quality": 4,
-      "summary": "Astronomers have discovered a distant galaxy that mysteriously ceased star formation much earlier than expected, challenging our understanding of galactic evolution and death processes."
-    },
-    {
-      "title": "10,000 Starship launches per year? Audacious cadence won't affect air travel, SpaceX says",
-      "description": "SpaceX wants to start launching its Starship megarocket more than 10,000 times per year by 2030, a bold cadence that the company says won't interfere with air travel.",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/10-000-starship-launches-per-year-audacious-cadence-wont-affect-air-travel-spacex-says",
-      "source": "Latest from Space.com",
-      "date": "Thu, 10 Dec 2026 21:46:26 +0000",
-      "category": "SpaceX",
-      "quality": 4,
-      "summary": "SpaceX announces ambitious plans to launch Starship over 10,000 times annually by 2030, with aerospace experts confirming minimal impact on air travel."
     }
   ]
 }
