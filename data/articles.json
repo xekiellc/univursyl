@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T08:45:58.024Z",
+  "generated": "2026-12-13T14:45:46.040Z",
   "count": 30,
   "articles": [
     {
@@ -91,6 +91,26 @@
       "category": "Exoplanets",
       "quality": 5,
       "summary": "Astronomers have discovered the first known 'disappearing planet,' a giant world whose orbit is dramatically changing over observable timescales. This unprecedented discovery opens new questions about planetary dynamics and orbital evolution."
+    },
+    {
+      "title": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
+      "description": "NASA’s Roman Space Telescope has captured an unprecedented view of more than 10 million stars in a neighboring galaxy, revealing a dynamic landscape of stellar activity. By tracking stars that rhythmically brighten and dim, Roman could help astronomers measure the universe with greater precision and unlock secrets of its early history.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Sun, 13 Dec 2026 07:28:40 EST",
+      "category": "NASA",
+      "quality": 5,
+      "summary": "NASA's Roman Space Telescope captured an unprecedented view of more than 10 million stars in a neighboring galaxy, marking a landmark achievement in space observation."
+    },
+    {
+      "title": "Astronomers discover a record-breaking pair of supermassive black holes",
+      "description": "NASA’s Chandra X-ray Observatory has helped uncover the closest confirmed pair of supermassive black holes from the first two billion years of cosmic history. Separated by just 570 light-years, the two giants could eventually collide and merge, shedding light on how enormous black holes grow.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Sun, 13 Dec 2026 07:14:08 EST",
+      "category": "Black Holes",
+      "quality": 5,
+      "summary": "NASA's Chandra X-ray Observatory helped discover the closest confirmed pair of supermassive black holes from the early universe, breaking distance records."
     },
     {
       "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
@@ -284,26 +304,6 @@
       "category": "Exoplanets",
       "quality": 4,
       "summary": "The James Webb Space Telescope discovered unexpected stellar flares on young planets and identified three possible moons, revealing new insights into planetary formation."
-    },
-    {
-      "title": "NASA taps Italian Space Agency to build Moon Base habitat module",
-      "description": "Italy has signed on to contribute a habitat module to NASA's Moon Base in exchange for astronaut seats. Meanwhile, ESA is reviewing its past Gateway commitments.",
-      "url": "https://www.space.com/space-exploration/artemis/nasa-taps-italian-space-agency-to-build-moon-base-habitat-module",
-      "source": "Latest from Space.com",
-      "date": "Wed, 09 Dec 2026 20:00:00 +0000",
-      "category": "NASA",
-      "quality": 4,
-      "summary": "NASA and the Italian Space Agency have partnered to develop a habitat module for the Moon Base, with Italy gaining astronaut seats in this exciting expansion of international lunar exploration efforts."
-    },
-    {
-      "title": "SpaceX ships Super Heavy booster to Florida ahead of 1st Starship launch from Space Coast (photos)",
-      "description": "SpaceX is sending a Super Heavy booster to Florida ahead of Starship's first launch from the Sunshine State, which is targeted for January 2027.",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-ships-super-heavy-booster-to-florida-ahead-of-1st-starship-launch-from-space-coast-photos",
-      "source": "Latest from Space.com",
-      "date": "Wed, 09 Dec 2026 19:00:00 +0000",
-      "category": "SpaceX",
-      "quality": 4,
-      "summary": "SpaceX is transporting a Super Heavy booster to Florida in preparation for Starship's inaugural launch from the Space Coast, marking progress toward operational flights from the new launch site."
     }
   ]
 }
