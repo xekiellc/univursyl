@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T20:45:46.756Z",
+  "generated": "2026-12-13T02:45:59.852Z",
   "count": 30,
   "articles": [
     {
@@ -193,6 +193,17 @@
       "summary": "ESA/JAXA's BepiColombo spacecraft successfully separates into its component orbiters to begin Mercury orbital science operations."
     },
     {
+      "title": "DOE and NSF Mark Inauguration of Vera C. Rubin Observatory in Chile",
+      "description": "Ceremony on Cerro Pachón celebrates an observatory transforming how scientists watch the changing Universe",
+      "url": "https://www.energy.gov/articles/doe-and-nsf-mark-inauguration-vera-c-rubin-observatory-chile",
+      "source": "Energy.gov",
+      "date": "2026-12-11T19:05:51Z",
+      "image": "https://www.energy.gov/sites/default/files/2025-02/DOE%20Full%20Seal%20on%20white%20gray%20background%20-%201250x785_0.png",
+      "category": "Astronomy",
+      "quality": 5,
+      "summary": "The Department of Energy and National Science Foundation inaugurated the Vera C. Rubin Observatory in Chile, a transformational facility for observing the changing universe."
+    },
+    {
       "title": "NASA Just Released The First Ever Panoramas From The New Roman Telescope",
       "description": "With a field of view more than 100 times larger than Hubble's, NASA's Roman Space Telescope can capture vast stretches of the cosmos in remarkable detail.",
       "url": "https://www.bgr.com/2342568/nasa-new-roman-telescope-photos/",
@@ -292,16 +303,6 @@
       "category": "Exoplanets",
       "quality": 4,
       "summary": "Rogue planets ejected from their star systems may offer unprecedented opportunities for discovering life beyond traditional planetary systems in our galaxy."
-    },
-    {
-      "title": "James Webb reveals the surprisingly rocky past of giant gas planets",
-      "description": "James Webb observations reveal that seven giant exoplanets likely acquired most of their heavier elements by devouring asteroid-like objects. Their atmospheres preserve chemical clues to their formation and dramatic journeys across distant planetary systems billions of years ago.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261207182456.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Wed, 09 Dec 2026 06:01:58 EST",
-      "category": "Exoplanets",
-      "quality": 4,
-      "summary": "James Webb observations reveal that giant gas planets likely formed by consuming rocky planetary cores, revolutionizing understanding of gas giant origins."
     }
   ]
 }
