@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T14:45:46.040Z",
+  "generated": "2026-12-13T20:45:44.413Z",
   "count": 30,
   "articles": [
     {
@@ -111,6 +111,16 @@
       "category": "Black Holes",
       "quality": 5,
       "summary": "NASA's Chandra X-ray Observatory helped discover the closest confirmed pair of supermassive black holes from the early universe, breaking distance records."
+    },
+    {
+      "title": "ALMA Data Suggests Black Holes May Not Supress Star Formation After All",
+      "description": "Reanalysis of 13 years of ALMA archive data shows that active black holes do not systematically drain the central ~6,500 light-years of their host galaxies, narrowing the search for how galaxies shut down star formation.",
+      "url": "https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all",
+      "source": "Universe Today",
+      "date": "Sat, 12 Dec 2026 22:33:34 +0000",
+      "category": "Black Holes",
+      "quality": 5,
+      "summary": "Groundbreaking ALMA data reanalysis reveals that active supermassive black holes may not suppress star formation as previously thought, fundamentally reshaping our understanding of galactic evolution."
     },
     {
       "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
@@ -294,16 +304,6 @@
       "category": "Missions",
       "quality": 4,
       "summary": "NASA and the Italian Space Agency partner to develop and deploy a lunar base habitat, expanding international cooperation for sustained Moon exploration."
-    },
-    {
-      "title": "Webb survey spots unexpected flares on young worlds and three possible moons",
-      "description": "Young planets across the galaxy harbor important clues to how different types of planets form and evolve—clues that could help us better understand our own solar system&#039;s history. Previously, however, astronomers were constrained to spotting and studying these planets one system at a time.",
-      "url": "https://phys.org/news/2026-12-webb-survey-unexpected-flares-young.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Wed, 09 Dec 2026 20:00:06 EST",
-      "category": "Exoplanets",
-      "quality": 4,
-      "summary": "The James Webb Space Telescope discovered unexpected stellar flares on young planets and identified three possible moons, revealing new insights into planetary formation."
     }
   ]
 }
