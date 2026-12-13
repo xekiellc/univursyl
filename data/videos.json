@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T02:45:59.852Z",
+  "generated": "2026-12-13T08:45:58.024Z",
   "count": 21,
   "videos": [
     {
@@ -183,6 +183,16 @@
       "url": "https://www.youtube.com/watch?v=O5X5d0LY-ko"
     },
     {
+      "videoId": "QyVXMI7ef50",
+      "title": "How Big Can a Spaceship Be and Still Land on a Planet?",
+      "description": "We can build spaceships vastly larger than anything we've launched from Earth... landing them is another matter. Get a free ...",
+      "channel": "Isaac Arthur",
+      "channelId": "UCZFipeZtQM5CKUjx6grh54g",
+      "date": "2026-12-12T13:50:16Z",
+      "thumbnail": "https://img.youtube.com/vi/QyVXMI7ef50/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=QyVXMI7ef50"
+    },
+    {
       "videoId": "5otO6IEuCTw",
       "title": "Stars That Shouldn&#39;t Exist",
       "description": "Some stars nearly tear themselves apart. Others have baffling chemistry, strange power sources, or won't exist for trillions of years.",
@@ -201,16 +211,6 @@
       "date": "2026-12-01T19:00:14Z",
       "thumbnail": "https://img.youtube.com/vi/zXiB0zTzark/maxresdefault.jpg",
       "url": "https://www.youtube.com/watch?v=zXiB0zTzark"
-    },
-    {
-      "videoId": "YsudvTe7gmc",
-      "title": "What Is a No Space Vacuum?",
-      "description": "A normal vacuum is space without particles. But some quantum-gravity models begin with something stranger: no ordinary space ...",
-      "channel": "Isaac Arthur",
-      "channelId": "UCZFipeZtQM5CKUjx6grh54g",
-      "date": "2026-11-24T19:00:32Z",
-      "thumbnail": "https://img.youtube.com/vi/YsudvTe7gmc/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=YsudvTe7gmc"
     }
   ]
 }

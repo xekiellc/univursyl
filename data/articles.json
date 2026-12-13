@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T02:45:59.852Z",
+  "generated": "2026-12-13T08:45:58.024Z",
   "count": 30,
   "articles": [
     {
@@ -193,6 +193,17 @@
       "summary": "ESA/JAXA's BepiColombo spacecraft successfully separates into its component orbiters to begin Mercury orbital science operations."
     },
     {
+      "title": "Roman Telescope’s Image of the Galactic Center: A Deep Dive",
+      "description": "NASA’s Nancy Grace Roman Space Telescope has captured a detailed image of the Milky Way‘s central region, revealing around 300 million stars. The image shows...\nThe post Roman Telescope’s Image of the Galactic Center: A Deep Dive appeared first on DIY Photogr…",
+      "url": "https://www.diyphotography.net/roman-telescopes-image-of-the-galactic-center-a-deep-dive/",
+      "source": "DIYphotography",
+      "date": "2026-12-12T01:00:00Z",
+      "image": "https://www.diyphotography.net/wp-content/uploads/2026/12/roman-galactic-center-cover.jpg",
+      "category": "NASA",
+      "quality": 5,
+      "summary": "NASA's Nancy Grace Roman Space Telescope captures unprecedented detailed imagery of the Milky Way's galactic center, revealing new structures and insights into our galaxy's heart."
+    },
+    {
       "title": "DOE and NSF Mark Inauguration of Vera C. Rubin Observatory in Chile",
       "description": "Ceremony on Cerro Pachón celebrates an observatory transforming how scientists watch the changing Universe",
       "url": "https://www.energy.gov/articles/doe-and-nsf-mark-inauguration-vera-c-rubin-observatory-chile",
@@ -293,16 +304,6 @@
       "category": "SpaceX",
       "quality": 4,
       "summary": "SpaceX is transporting a Super Heavy booster to Florida in preparation for Starship's inaugural launch from the Space Coast, marking progress toward operational flights from the new launch site."
-    },
-    {
-      "title": "Rogue Moons: The Next Frontier of Habitability?",
-      "description": "The Milky Way could host billions of free-floating or rogue planets. They're ejected by planet-planet scattering early in a solar system's life. Researchers have shown that some of them can hold onto their moons when ejected. New research shows how some of these moons could have liquid oceans under ice, like some of our Solar System's ocean moons. These oceans could persist and remain heated for billions of years. Could they host life?",
-      "url": "https://www.universetoday.com/articles/rogue-moons-the-next-frontier-of-habitability",
-      "source": "Universe Today",
-      "date": "Wed, 09 Dec 2026 16:18:29 +0000",
-      "category": "Exoplanets",
-      "quality": 4,
-      "summary": "Rogue planets ejected from their star systems may offer unprecedented opportunities for discovering life beyond traditional planetary systems in our galaxy."
     }
   ]
 }
