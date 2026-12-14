@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T08:45:58.147Z",
+  "generated": "2026-12-14T14:45:53.628Z",
   "count": 30,
   "articles": [
     {
@@ -163,6 +163,16 @@
       "summary": "China's Tianwen-2 spacecraft successfully collects samples from a rocky asteroid, marking a major milestone in humanity's asteroid exploration efforts."
     },
     {
+      "title": "NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot",
+      "description": "A stunning new image from NASA’s Roman Space Telescope reveals thousands of galaxies spanning billions of light-years, including cosmic collisions, ancient galaxies, and remarkable distortions of light caused by gravity. The single snapshot showcases Roman’s extraordinary ability to uncover hidden cosmic structures and investigate some of the universe’s greatest mysteries.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Mon, 14 Dec 2026 07:54:38 EST",
+      "category": "NASA",
+      "quality": 5,
+      "summary": "NASA's Roman Space Telescope captured a breathtaking image revealing thousands of galaxies spanning billions of light-years of cosmic history. This landmark observation demonstrates the telescope's extraordinary capabilities."
+    },
+    {
       "title": "Roman&#039;s detailed view of a changing galaxy",
       "description": "The Nancy Grace Roman Space Telescope&#039;s (NGRST) first images earned all the enthusiasm they generated when they were released earlier this week. The colorful and stunning images of the Orion Nebula and the Carina Nebula Complex ignited our brains&#039; wonder centers. However, one of the less colorful images tells a story that&#039;s equally fascinating, even if it&#039;s not as gaudy as some of the Roman&#039;s other initial images.",
       "url": "https://phys.org/news/2026-12-roman-view-galaxy.html",
@@ -294,16 +304,6 @@
       "category": "NASA",
       "quality": 4,
       "summary": "NASA's IMAP mission reveals new structures and dynamics within the Sun's heliosphere, advancing knowledge of how stellar winds shape interstellar space."
-    },
-    {
-      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
-      "description": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award [&#8230;]",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
-      "source": "NASA",
-      "date": "Wed, 09 Dec 2026 21:58:09 +0000",
-      "category": "NASA",
-      "quality": 4,
-      "summary": "NASA has awarded a contract to a.i. solutions Inc. for engineering and mission operations support for the Moon Base Transportation system. This marks a significant step toward establishing sustained human presence on the lunar surface."
     }
   ]
 }
