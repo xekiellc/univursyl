@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T20:45:44.413Z",
+  "generated": "2026-12-14T02:46:08.874Z",
   "count": 30,
   "articles": [
     {
@@ -91,6 +91,16 @@
       "category": "Exoplanets",
       "quality": 5,
       "summary": "Astronomers have discovered the first known 'disappearing planet,' a giant world whose orbit is dramatically changing over observable timescales. This unprecedented discovery opens new questions about planetary dynamics and orbital evolution."
+    },
+    {
+      "title": "First images from NASA&#039;s Roman telescope show the distant cosmos as we&#039;ve never seen it before",
+      "description": "Newly released images from NASA&#039;s Nancy Grace Roman Space Telescope give us the best-ever wide-angle photography of the distant universe.",
+      "url": "https://phys.org/news/2026-12-images-nasa-roman-telescope-distant.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Sun, 13 Dec 2026 17:00:01 EST",
+      "category": "NASA",
+      "quality": 5,
+      "summary": "NASA's Nancy Grace Roman Space Telescope has released its first images, providing unprecedented wide-angle views of the distant cosmos and opening new possibilities for astronomical discovery."
     },
     {
       "title": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
@@ -294,16 +304,6 @@
       "category": "NASA",
       "quality": 4,
       "summary": "On December 9, 2006, Christer Fuglesang became the first Swedish astronaut to launch to the International Space Station aboard a NASA shuttle, marking a historic milestone for Sweden's space exploration program."
-    },
-    {
-      "title": "NASA and Italian Space Agency Partner to Build and Launch Lunar Base Habitat",
-      "description": "NASA Administrator Jared Isaacman and Italian Space Agency (ASI) Special Commissioner/Ambassador Mario Cospito have signed an agreement on Dec. 8th, 2026, to build and launch the Multi-Purpose Habitation module to the lunar surface.",
-      "url": "https://www.universetoday.com/articles/nasa-and-italian-space-agency-partner-to-build-and-launch-lunar-base-habitat",
-      "source": "Universe Today",
-      "date": "Wed, 09 Dec 2026 20:55:21 +0000",
-      "category": "Missions",
-      "quality": 4,
-      "summary": "NASA and the Italian Space Agency partner to develop and deploy a lunar base habitat, expanding international cooperation for sustained Moon exploration."
     }
   ]
 }
