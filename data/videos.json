@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T14:45:53.628Z",
+  "generated": "2026-12-14T20:45:50.873Z",
   "count": 21,
   "videos": [
     {
@@ -73,16 +73,6 @@
       "url": "https://www.youtube.com/watch?v=_MM5eygXfFQ"
     },
     {
-      "videoId": "bEe48w-C-uU",
-      "title": "NASA’s Roman Space Telescope: First Images Are Just the Beginning",
-      "description": "Space.com's Chelsea Gohd speaks with Bear Witherspoon, NASA Roman payload systems engineer, about the excitement of ...",
-      "channel": "Anton Petrov",
-      "channelId": "UCVTomc35agH1SM6kCKzwW_g",
-      "date": "2026-12-08T19:38:04Z",
-      "thumbnail": "https://img.youtube.com/vi/bEe48w-C-uU/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=bEe48w-C-uU"
-    },
-    {
       "videoId": "26d6Bx4bJKk",
       "title": "Roman Space Telescope&#39;s First Images 🌌 #RomanSpaceTelescope #NASA #Astronomy",
       "description": "NASA's Nancy Grace Roman Space Telescope has released its first images, showing sweeping views of star-forming regions, our ...",
@@ -91,6 +81,16 @@
       "date": "2026-12-07T22:19:45Z",
       "thumbnail": "https://img.youtube.com/vi/26d6Bx4bJKk/maxresdefault.jpg",
       "url": "https://www.youtube.com/watch?v=26d6Bx4bJKk"
+    },
+    {
+      "videoId": "ACGdM_F_-7A",
+      "title": "NASA’s Roman Space Telescope Reveals Its First Images of the Universe",
+      "description": "NASA's Nancy Grace Roman Space Telescope has released its first images, showing sweeping views of star-forming regions, our ...",
+      "channel": "Anton Petrov",
+      "channelId": "UCVTomc35agH1SM6kCKzwW_g",
+      "date": "2026-12-07T21:38:36Z",
+      "thumbnail": "https://img.youtube.com/vi/ACGdM_F_-7A/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ACGdM_F_-7A"
     },
     {
       "videoId": "ZxLb2bogA4w",

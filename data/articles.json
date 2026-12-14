@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T14:45:53.628Z",
+  "generated": "2026-12-14T20:45:50.873Z",
   "count": 30,
   "articles": [
     {
@@ -163,6 +163,16 @@
       "summary": "China's Tianwen-2 spacecraft successfully collects samples from a rocky asteroid, marking a major milestone in humanity's asteroid exploration efforts."
     },
     {
+      "title": "Bennu sample reveals life&#039;s phosphorus chemistry, answering a question pursued for nearly 30 years",
+      "description": "In the years since NASA&#039;s OSIRIS-REx mission, led by the University of Arizona, delivered a sample of the asteroid Bennu to Earth, hundreds of scientists from across the world have identified a suite of organic molecules.",
+      "url": "https://phys.org/news/2026-12-bennu-sample-reveals-life-phosphorus.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Mon, 14 Dec 2026 13:20:01 EST",
+      "category": "Missions",
+      "quality": 5,
+      "summary": "NASA's OSIRIS-REx mission has delivered groundbreaking samples from asteroid Bennu revealing phosphorus chemistry critical to understanding life's origins. This discovery answers fundamental questions about prebiotic chemistry pursued for nearly three decades."
+    },
+    {
       "title": "NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot",
       "description": "A stunning new image from NASA’s Roman Space Telescope reveals thousands of galaxies spanning billions of light-years, including cosmic collisions, ancient galaxies, and remarkable distortions of light caused by gravity. The single snapshot showcases Roman’s extraordinary ability to uncover hidden cosmic structures and investigate some of the universe’s greatest mysteries.",
       "url": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
@@ -294,16 +304,6 @@
       "category": "Dark Matter",
       "quality": 4,
       "summary": "New observations of nearby galaxies reveal unexpected dark matter distributions in galactic inner regions, challenging and refining our understanding of dark matter behavior."
-    },
-    {
-      "title": "NASA’s IMAP Takes Its Turn in the Spotlight, Reveals New Structures in the Heliosphere",
-      "description": "NASA launched the Interstellar Mapping and Acceleration Probe (IMAP) to study the Sun's heliosphere in greater detail than ever. It's predecessor the Interstellar Boundary Explorer (IBEX) accomplished a lot, but IMAP provides more detailed observations across a greater energy range. It's already shown us that long-predicted structures actually do exist, and has given us a more accurate picture of our location in interstellar space.",
-      "url": "https://www.universetoday.com/articles/nasas-imap-takes-its-turn-in-the-spotlight-reveals-new-structures-in-the-heliosphere",
-      "source": "Universe Today",
-      "date": "Wed, 09 Dec 2026 22:37:40 +0000",
-      "category": "NASA",
-      "quality": 4,
-      "summary": "NASA's IMAP mission reveals new structures and dynamics within the Sun's heliosphere, advancing knowledge of how stellar winds shape interstellar space."
     }
   ]
 }
