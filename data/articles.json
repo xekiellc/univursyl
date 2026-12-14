@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T02:46:08.874Z",
+  "generated": "2026-12-14T08:45:58.147Z",
   "count": 30,
   "articles": [
     {
@@ -153,6 +153,16 @@
       "summary": "NASA's Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing millions of stars in breathtaking detail. This landmark image demonstrates the telescope's unprecedented imaging capabilities."
     },
     {
+      "title": "Chinese Probe Collects Sample From Rocky Asteroid — So What's Next?",
+      "description": "China has become the third nation to collect samples from an asteroid, thanks to the Tianwen-2 spacecraft's rendezvous with a space rock called Kamoʻoalewa — but there's much, much more to come.",
+      "url": "https://www.universetoday.com/articles/chinese-probe-collects-sample-from-rocky-asteroid-so-whats-next",
+      "source": "Universe Today",
+      "date": "Sat, 12 Dec 2026 02:05:59 +0000",
+      "category": "Missions",
+      "quality": 5,
+      "summary": "China's Tianwen-2 spacecraft successfully collects samples from a rocky asteroid, marking a major milestone in humanity's asteroid exploration efforts."
+    },
+    {
       "title": "Roman&#039;s detailed view of a changing galaxy",
       "description": "The Nancy Grace Roman Space Telescope&#039;s (NGRST) first images earned all the enthusiasm they generated when they were released earlier this week. The colorful and stunning images of the Orion Nebula and the Carina Nebula Complex ignited our brains&#039; wonder centers. However, one of the less colorful images tells a story that&#039;s equally fascinating, even if it&#039;s not as gaudy as some of the Roman&#039;s other initial images.",
       "url": "https://phys.org/news/2026-12-roman-view-galaxy.html",
@@ -294,16 +304,6 @@
       "category": "NASA",
       "quality": 4,
       "summary": "NASA has awarded a contract to a.i. solutions Inc. for engineering and mission operations support for the Moon Base Transportation system. This marks a significant step toward establishing sustained human presence on the lunar surface."
-    },
-    {
-      "title": "On this day in space! Dec. 9, 2006: Christer Fuglesang, the 1st Swedish astronaut in space, launches to the International Space Station on a NASA shuttle",
-      "description": "On Dec. 9, 2006, the first-ever Swedish astronaut launched to the International Space Station. Here's why it mattered.",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-9-2026",
-      "source": "Latest from Space.com",
-      "date": "Wed, 09 Dec 2026 21:03:22 +0000",
-      "category": "NASA",
-      "quality": 4,
-      "summary": "On December 9, 2006, Christer Fuglesang became the first Swedish astronaut to launch to the International Space Station aboard a NASA shuttle, marking a historic milestone for Sweden's space exploration program."
     }
   ]
 }
