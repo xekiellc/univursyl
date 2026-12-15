@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T02:45:56.581Z",
+  "generated": "2026-12-15T08:46:03.717Z",
   "count": 30,
   "articles": [
     {
@@ -163,6 +163,16 @@
       "summary": "China's Tianwen-2 spacecraft successfully collects samples from a rocky asteroid, marking a major milestone in humanity's asteroid exploration efforts."
     },
     {
+      "title": "On this day in space! Dec. 14, 1962: NASA's Mariner 2 spacecraft flies by Venus to make the 1st successful interplanetary flyby",
+      "description": "On Dec. 14, 1962, NASA's Mariner 2 spacecraft flew by Venus, but didn't snap any photos. Here's why it mattered anyway.",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-14-2026",
+      "source": "Latest from Space.com",
+      "date": "Mon, 14 Dec 2026 20:44:58 +0000",
+      "category": "Missions",
+      "quality": 5,
+      "summary": "NASA's Mariner 2 achieved the first successful interplanetary flyby on December 14, 1962, marking a historic milestone in space exploration."
+    },
+    {
       "title": "Bennu sample reveals life&#039;s phosphorus chemistry, answering a question pursued for nearly 30 years",
       "description": "In the years since NASA&#039;s OSIRIS-REx mission, led by the University of Arizona, delivered a sample of the asteroid Bennu to Earth, hundreds of scientists from across the world have identified a suite of organic molecules.",
       "url": "https://phys.org/news/2026-12-bennu-sample-reveals-life-phosphorus.html",
@@ -294,16 +304,6 @@
       "category": "NASA",
       "quality": 5,
       "summary": "NASA's Roman Space Telescope has released its first panoramic images, showcasing a field of view over 100 times larger than Hubble's. This milestone demonstrates the telescope's extraordinary capability to capture vast cosmic vistas."
-    },
-    {
-      "title": "Nearby Galaxies Present New Challenges for Dark Matter",
-      "description": "Galaxies appear to hold a surprise beneath their visible stars: their inner regions contain less dark matter than some of our most advanced simulations predict. A study of 136 nearby galaxies, involving the Instituto de Astrofísica de Canarias (IAC), reveals a discrepancy that grows more pronounced in more massive systems, offering new clues about how galaxies form and evolve.",
-      "url": "https://www.universetoday.com/articles/nearby-galaxies-present-new-challenges-for-dark-matter",
-      "source": "Universe Today",
-      "date": "Wed, 09 Dec 2026 23:28:47 +0000",
-      "category": "Dark Matter",
-      "quality": 4,
-      "summary": "New observations of nearby galaxies reveal unexpected dark matter distributions in galactic inner regions, challenging and refining our understanding of dark matter behavior."
     }
   ]
 }
