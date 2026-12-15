@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T08:46:03.717Z",
+  "generated": "2026-12-15T14:46:03.798Z",
   "count": 30,
   "articles": [
     {
@@ -31,6 +31,36 @@
       "category": "Cosmology",
       "quality": 5,
       "summary": "The Euclid space telescope has discovered the most distant quasar ever observed, extending our cosmic reach back 360 million years beyond the previous record. This remarkable discovery opens new windows into the early universe's most luminous objects."
+    },
+    {
+      "title": "Astronomers discover 2 supermassive black holes are locked in a record-breaking cosmic embrace",
+      "description": "Using NASA's Chandra space telescope, astronomers have confirmed the existence of the tightest pair of binary supermassive black holes ever discovered at this stage of the universe's evolution.",
+      "url": "https://www.space.com/astronomy/black-holes/astronomers-discover-2-supermassive-black-holes-are-locked-in-a-record-breaking-cosmic-embrace",
+      "source": "Latest from Space.com",
+      "date": "Tue, 15 Dec 2026 11:00:00 +0000",
+      "category": "Black Holes",
+      "quality": 5,
+      "summary": "Astronomers using NASA's Chandra space telescope have confirmed the tightest pair of binary supermassive black holes ever observed, locked in a record-breaking cosmic embrace. This discovery provides unprecedented insights into how supermassive black holes interact and merge in the universe."
+    },
+    {
+      "title": "A massive galaxy cluster discovered in the early universe sets a new distance record",
+      "description": "The study of galaxy clusters reveals how large structures formed in the universe. Massive galaxies in the cores of local galaxy clusters are mostly \"quiet\" because they don&#039;t make new stars so often. Studies suggest that most of the star formation in a typical galaxy cluster happened in the early universe by redshift 3. However, very distant clusters are hard to find and also rare.",
+      "url": "https://phys.org/news/2026-12-massive-galaxy-cluster-early-universe.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Tue, 15 Dec 2026 08:00:04 EST",
+      "category": "Cosmology",
+      "quality": 5,
+      "summary": "Astronomers discovered a massive galaxy cluster in the early universe, setting a new distance record and revealing how large cosmic structures formed. This discovery provides crucial insights into the universe's large-scale structure and evolution."
+    },
+    {
+      "title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
+      "description": "NASA’s Roman Space Telescope has pierced the dusty veil of the Orion Nebula, revealing newborn stars, planet-forming disks, and spectacular stellar jets across an unprecedented high-resolution panorama. Captured in just 10 hours, the image offers an extraordinary window into the birth of stars and planetary systems.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Tue, 15 Dec 2026 06:21:03 EST",
+      "category": "NASA",
+      "quality": 5,
+      "summary": "NASA's Roman Space Telescope revealed the Orion Nebula in unprecedented detail, exposing newborn stars and planet-forming disks hidden beneath cosmic dust. This landmark observation demonstrates Roman's exceptional capability to unveil stellar birth regions across the galaxy."
     },
     {
       "title": "First images from Roman space telescope unveiled",
@@ -173,6 +203,16 @@
       "summary": "NASA's Mariner 2 achieved the first successful interplanetary flyby on December 14, 1962, marking a historic milestone in space exploration."
     },
     {
+      "title": "Chinese probe collects sample from rocky asteroid—so what&#039;s next?",
+      "description": "China has become the third nation to collect samples from an asteroid, thanks to the Tianwen-2 spacecraft&#039;s rendezvous with a space rock called Kamoʻoalewa—but there&#039;s much, much more to come.",
+      "url": "https://phys.org/news/2026-12-chinese-probe-sample-rocky-asteroid.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Mon, 14 Dec 2026 20:40:03 EST",
+      "category": "Missions",
+      "quality": 5,
+      "summary": "China's Tianwen-2 spacecraft successfully collected samples from a rocky asteroid, making China the third nation to achieve this milestone. This accomplishment demonstrates advancing international capabilities in asteroid exploration and sample return missions."
+    },
+    {
       "title": "Bennu sample reveals life&#039;s phosphorus chemistry, answering a question pursued for nearly 30 years",
       "description": "In the years since NASA&#039;s OSIRIS-REx mission, led by the University of Arizona, delivered a sample of the asteroid Bennu to Earth, hundreds of scientists from across the world have identified a suite of organic molecules.",
       "url": "https://phys.org/news/2026-12-bennu-sample-reveals-life-phosphorus.html",
@@ -261,49 +301,6 @@
       "category": "Missions",
       "quality": 5,
       "summary": "BepiColombo makes history by successfully deploying two independent spacecraft into orbit around Mercury after an eight-year interplanetary journey."
-    },
-    {
-      "title": "BepiColombo orbiters to separate on 9–10 December",
-      "description": "After travelling as a single composite spacecraft for the last eight years, the ESA/JAXA BepiColombo mission is ready to become two. On the night of 9 December, the European Space Agency’s Mercury Planetary Orbiter (MPO) and the Japan Aerospace Exploration Agency’s Mio orbiter will separate from one another. This will make BepiColombo the first mission to orbit planet Mercury with two spacecraft at the same time.",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
-      "source": "Space Science",
-      "date": "Fri, 04 Dec 2026 09:05:56 +0100",
-      "category": "Missions",
-      "quality": 5,
-      "summary": "ESA/JAXA's BepiColombo spacecraft successfully separates into its component orbiters to begin Mercury orbital science operations."
-    },
-    {
-      "title": "Roman Telescope’s Image of the Galactic Center: A Deep Dive",
-      "description": "NASA’s Nancy Grace Roman Space Telescope has captured a detailed image of the Milky Way‘s central region, revealing around 300 million stars. The image shows...\nThe post Roman Telescope’s Image of the Galactic Center: A Deep Dive appeared first on DIY Photogr…",
-      "url": "https://www.diyphotography.net/roman-telescopes-image-of-the-galactic-center-a-deep-dive/",
-      "source": "DIYphotography",
-      "date": "2026-12-12T01:00:00Z",
-      "image": "https://www.diyphotography.net/wp-content/uploads/2026/12/roman-galactic-center-cover.jpg",
-      "category": "NASA",
-      "quality": 5,
-      "summary": "NASA's Nancy Grace Roman Space Telescope captures unprecedented detailed imagery of the Milky Way's galactic center, revealing new structures and insights into our galaxy's heart."
-    },
-    {
-      "title": "DOE and NSF Mark Inauguration of Vera C. Rubin Observatory in Chile",
-      "description": "Ceremony on Cerro Pachón celebrates an observatory transforming how scientists watch the changing Universe",
-      "url": "https://www.energy.gov/articles/doe-and-nsf-mark-inauguration-vera-c-rubin-observatory-chile",
-      "source": "Energy.gov",
-      "date": "2026-12-11T19:05:51Z",
-      "image": "https://www.energy.gov/sites/default/files/2025-02/DOE%20Full%20Seal%20on%20white%20gray%20background%20-%201250x785_0.png",
-      "category": "Astronomy",
-      "quality": 5,
-      "summary": "The Department of Energy and National Science Foundation inaugurated the Vera C. Rubin Observatory in Chile, a transformational facility for observing the changing universe."
-    },
-    {
-      "title": "NASA Just Released The First Ever Panoramas From The New Roman Telescope",
-      "description": "With a field of view more than 100 times larger than Hubble's, NASA's Roman Space Telescope can capture vast stretches of the cosmos in remarkable detail.",
-      "url": "https://www.bgr.com/2342568/nasa-new-roman-telescope-photos/",
-      "source": "BGR",
-      "date": "2026-12-10T20:17:00Z",
-      "image": "https://www.bgr.com/img/gallery/nasa-just-released-the-first-ever-panoramas-from-the-new-roman-telescope/l-intro-1796930641.jpg",
-      "category": "NASA",
-      "quality": 5,
-      "summary": "NASA's Roman Space Telescope has released its first panoramic images, showcasing a field of view over 100 times larger than Hubble's. This milestone demonstrates the telescope's extraordinary capability to capture vast cosmic vistas."
     }
   ]
 }
