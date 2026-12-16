@@ -1,7 +1,17 @@
 {
-  "generated": "2026-12-16T08:45:57.371Z",
+  "generated": "2026-12-16T14:45:51.053Z",
   "count": 30,
   "articles": [
+    {
+      "title": "Building blocks of life found in asteroid samples NASA returned to Earth: 'This may be the biggest discovery of the mission'",
+      "description": "New studies of asteroid samples brought to Earth by NASA's OSIRIS-REx mission uncover crucial, life-friendly phosphorus compounds that formed naturally in space.",
+      "url": "https://www.space.com/astronomy/asteroids/building-blocks-of-life-found-in-asteroid-samples-nasa-returned-to-earth-this-may-be-the-biggest-discovery-of-the-mission",
+      "source": "Latest from Space.com",
+      "date": "Wed, 16 Dec 2026 13:00:00 +0000",
+      "category": "NASA",
+      "quality": 5,
+      "summary": "NASA's OSIRIS-REx mission discovers life-building phosphorus compounds in asteroid samples returned to Earth, providing crucial evidence of chemistry favorable to life. This landmark finding strengthens our understanding of how life's ingredients form throughout the cosmos."
+    },
     {
       "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
       "description": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black hole pair at its distance, when the universe […]",
@@ -291,16 +301,6 @@
       "category": "NASA",
       "quality": 5,
       "summary": "Apollo 17 made its historic lunar landing on December 11, 1972, marking humanity's last crewed mission to the moon in the 20th century. This monumental achievement remains a testament to human exploration excellence."
-    },
-    {
-      "title": "The Roman's Detailed View of a Changing Galaxy",
-      "description": "NASA's Nancy Grace Roman Space Telescope is living up to expectations. It was planned as a 'wide, fast, and deep' observatory that would require only few hours to gather detailed images that other telescopes would need months of observation time to capture. One of its first images, of the merging Fornax A galaxy, proves the point.",
-      "url": "https://www.universetoday.com/articles/the-romans-detailed-view-of-a-changing-galaxy",
-      "source": "Universe Today",
-      "date": "Fri, 11 Dec 2026 17:09:18 +0000",
-      "category": "NASA",
-      "quality": 5,
-      "summary": "NASA's Nancy Grace Roman Space Telescope is delivering exceptional wide, fast, and deep observations of galaxies. The mission is surpassing expectations and advancing our understanding of galactic evolution."
     }
   ]
 }
