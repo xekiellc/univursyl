@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T14:45:51.053Z",
+  "generated": "2026-12-16T20:45:50.970Z",
   "count": 30,
   "articles": [
     {
@@ -11,6 +11,16 @@
       "category": "NASA",
       "quality": 5,
       "summary": "NASA's OSIRIS-REx mission discovers life-building phosphorus compounds in asteroid samples returned to Earth, providing crucial evidence of chemistry favorable to life. This landmark finding strengthens our understanding of how life's ingredients form throughout the cosmos."
+    },
+    {
+      "title": "Surprise find of pristine galaxy promises insights into first star formation",
+      "description": "A team led by Sarah Bosman (Max Planck Institute for Astronomy and Heidelberg University) and Frederick Davies (Max Planck Institute for Astronomy) has discovered the most pristine galaxy in the early universe that has yet been observed. The findings are published in Nature.",
+      "url": "https://phys.org/news/2026-12-pristine-galaxy-insights-star-formation.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Wed, 16 Dec 2026 11:00:15 EST",
+      "category": "Cosmology",
+      "quality": 5,
+      "summary": "Discovery of a pristine, ancient galaxy promises unprecedented insights into the formation of the first stars in the universe."
     },
     {
       "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
@@ -291,16 +301,6 @@
       "category": "NASA",
       "quality": 5,
       "summary": "The Nancy Grace Roman Space Telescope has captured its first detailed images of a changing galaxy, delivering groundbreaking astronomical observations."
-    },
-    {
-      "title": "On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century",
-      "description": "On Dec. 11, 1972, Apollo 17 became the last mission to land humans on the moon in the 20th century. Here's why it mattered.",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026",
-      "source": "Latest from Space.com",
-      "date": "Fri, 11 Dec 2026 21:01:24 +0000",
-      "category": "NASA",
-      "quality": 5,
-      "summary": "Apollo 17 made its historic lunar landing on December 11, 1972, marking humanity's last crewed mission to the moon in the 20th century. This monumental achievement remains a testament to human exploration excellence."
     }
   ]
 }
