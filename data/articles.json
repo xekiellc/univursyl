@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T02:46:01.607Z",
+  "generated": "2026-12-16T08:45:57.371Z",
   "count": 30,
   "articles": [
     {
@@ -31,6 +31,16 @@
       "category": "Cosmology",
       "quality": 5,
       "summary": "The Euclid space telescope has discovered the most distant quasar ever observed, extending our cosmic reach back 360 million years beyond the previous record. This remarkable discovery opens new windows into the early universe's most luminous objects."
+    },
+    {
+      "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
+      "description": "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph. The breakthrough lays the foundation for future missions that could capture images of Earth-like worlds and search for signs of alien life.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Tue, 15 Dec 2026 19:19:24 EST",
+      "category": "NASA",
+      "quality": 5,
+      "summary": "NASA's Roman Space Telescope has achieved a stunning technological breakthrough by blocking over 99.9999% of a star's light, enabling direct observation of exoplanets and distant cosmic structures. This innovation represents a major leap forward in space-based imaging capabilities."
     },
     {
       "title": "NASA's next-generation Roman Space Telescope arrives at its orbital parking spot to start unveiling the cosmos",
@@ -291,16 +301,6 @@
       "category": "NASA",
       "quality": 5,
       "summary": "NASA's Nancy Grace Roman Space Telescope is delivering exceptional wide, fast, and deep observations of galaxies. The mission is surpassing expectations and advancing our understanding of galactic evolution."
-    },
-    {
-      "title": "Hello Earth, Goodbye Earth. The Europa Clipper's Parting Shots of Our Planet",
-      "description": "The Europa Clipper has completed its gravity-assist maneuvers and is now on its way to the Jovian system to study the icy ocean moon Europa. It captured images of Earth during its last flyby a few days ago. It was an opportunity for the spacecraft to test its instruments.",
-      "url": "https://www.universetoday.com/articles/hello-earth-goodbye-earth-the-europa-clippers-parting-shots-of-our-planet",
-      "source": "Universe Today",
-      "date": "Fri, 11 Dec 2026 14:29:30 +0000",
-      "category": "Missions",
-      "quality": 5,
-      "summary": "NASA's Europa Clipper spacecraft completes its gravity-assist maneuvers and heads toward Jupiter to investigate the potentially habitable icy moon Europa. This landmark mission promises groundbreaking discoveries about one of the solar system's most intriguing worlds."
     }
   ]
 }
