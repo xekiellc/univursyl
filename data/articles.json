@@ -1,7 +1,17 @@
 {
-  "generated": "2026-12-17T08:46:09.415Z",
+  "generated": "2026-12-17T14:45:53.236Z",
   "count": 30,
   "articles": [
+    {
+      "title": "NASA’s Roman Space Telescope just captured 300 million stars in a single image",
+      "description": "NASA’s Roman Space Telescope captured an astonishing 300 million stars in a single 10-billion-pixel panorama of the Milky Way, and its vision has since become even sharper. The telescope will create unprecedented cosmic movies that could uncover more than 100,000 planets, wandering worlds, and a hidden population of black holes.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Wed, 16 Dec 2026 21:57:16 EST",
+      "category": "NASA",
+      "quality": 5,
+      "summary": "NASA's Roman Space Telescope achieves an astonishing feat by capturing 300 million stars in a single 10-billion-pixel image, revolutionizing our view of the Milky Way."
+    },
     {
       "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
       "description": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power to unravel mysteries from dark energy to distant worlds. Checked out and ready: Roman has […]",
@@ -153,6 +163,26 @@
       "summary": "The Gaia mission is unveiling its largest-ever dataset of cosmic observations, providing unprecedented insights into billions of stars and celestial objects. This monumental data release will revolutionize our understanding of the universe."
     },
     {
+      "title": "Astronomers discover a first-of-its-kind stellar partnership between a 'dead star' and a 'failed star'",
+      "description": "Astronomers have discovered the first-ever pairing of a dead star, a white dwarf, and a failed star, a brown dwarf that never ignited at all.",
+      "url": "https://www.space.com/astronomy/stars/astronomers-discover-a-first-of-its-kind-stellar-partnership-between-a-dead-star-and-a-failed-star",
+      "source": "Latest from Space.com",
+      "date": "Thu, 17 Dec 2026 11:00:00 +0000",
+      "category": "Astrophysics",
+      "quality": 5,
+      "summary": "Astronomers discover a groundbreaking stellar partnership between a white dwarf (dead star) and a brown dwarf (failed star), marking the first-ever observation of this unique binary system. This discovery opens new insights into stellar evolution and exotic celestial relationships."
+    },
+    {
+      "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+      "description": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Thu, 17 Dec 2026 03:16:48 EST",
+      "category": "Cosmology",
+      "quality": 5,
+      "summary": "An extraordinarily pristine, chemically pure galaxy containing almost only hydrogen and helium is discovered, offering a rare window into the universe's earliest galaxies."
+    },
+    {
       "title": "Claude AI discovered a possible dwarf planet hiding in public data in just 5 hours",
       "description": "Scientists spotted a possible dwarf planet with assistance from Claude AI, making sure to carefully confirm the result by other means before it was made public.",
       "url": "https://www.space.com/astronomy/dwarf-planets/claude-ai-discovered-a-possible-dwarf-planet-hiding-in-public-data-in-just-5-hours",
@@ -271,36 +301,6 @@
       "category": "Missions",
       "quality": 5,
       "summary": "NASA's Mariner 2 achieved the first successful interplanetary flyby on December 14, 1962, marking a historic milestone in space exploration."
-    },
-    {
-      "title": "Chinese probe collects sample from rocky asteroid—so what&#039;s next?",
-      "description": "China has become the third nation to collect samples from an asteroid, thanks to the Tianwen-2 spacecraft&#039;s rendezvous with a space rock called Kamoʻoalewa—but there&#039;s much, much more to come.",
-      "url": "https://phys.org/news/2026-12-chinese-probe-sample-rocky-asteroid.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Mon, 14 Dec 2026 20:40:03 EST",
-      "category": "Missions",
-      "quality": 5,
-      "summary": "China's Tianwen-2 spacecraft successfully collected samples from a rocky asteroid, making China the third nation to achieve this milestone. This accomplishment demonstrates advancing international capabilities in asteroid exploration and sample return missions."
-    },
-    {
-      "title": "The JWST Spots Exomoons and Other Oddities in Orion",
-      "description": "Astronomers working with the JWST have examined the Orion Nebula Cluster and made some surprising discoveries. There are three new exoplanets candidates, so young that they may still have their primordiat atmospheres. There are also variable planets, something no astronomer ever thought to even look for.",
-      "url": "https://www.universetoday.com/articles/the-jwst-spots-exomoons-and-other-oddities-in-orion",
-      "source": "Universe Today",
-      "date": "Mon, 14 Dec 2026 20:08:44 +0000",
-      "category": "Exoplanets",
-      "quality": 5,
-      "summary": "The James Webb Space Telescope has made surprising discoveries in the Orion Nebula Cluster, including the detection of exomoons and other unexpected celestial objects. These findings expand our understanding of planetary system formation and diversity."
-    },
-    {
-      "title": "Bennu sample reveals life&#039;s phosphorus chemistry, answering a question pursued for nearly 30 years",
-      "description": "In the years since NASA&#039;s OSIRIS-REx mission, led by the University of Arizona, delivered a sample of the asteroid Bennu to Earth, hundreds of scientists from across the world have identified a suite of organic molecules.",
-      "url": "https://phys.org/news/2026-12-bennu-sample-reveals-life-phosphorus.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Mon, 14 Dec 2026 13:20:01 EST",
-      "category": "Missions",
-      "quality": 5,
-      "summary": "NASA's OSIRIS-REx mission has delivered groundbreaking samples from asteroid Bennu revealing phosphorus chemistry critical to understanding life's origins. This discovery answers fundamental questions about prebiotic chemistry pursued for nearly three decades."
     }
   ]
 }
