@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T02:46:06.083Z",
+  "generated": "2026-12-17T08:46:09.415Z",
   "count": 30,
   "articles": [
     {
@@ -21,6 +21,16 @@
       "category": "NASA",
       "quality": 5,
       "summary": "NASA's OSIRIS-REx mission discovers life-building phosphorus compounds in asteroid samples returned to Earth, providing crucial evidence of chemistry favorable to life. This landmark finding strengthens our understanding of how life's ingredients form throughout the cosmos."
+    },
+    {
+      "title": "Clearest evidence yet of Milky Way&#039;s last &#039;galactic firework&#039;",
+      "description": "Around 11 billion years ago, the Milky Way experienced one of the most dramatic events in its history: a collision with another galaxy known as Gaia-Sausage-Enceladus. Now, a new study published in Monthly Notices of the Royal Astronomical Society has uncovered evidence that this ancient impact triggered a spectacular but short-lived burst of star formation at the heart of our galaxy.",
+      "url": "https://phys.org/news/2026-12-clearest-evidence-milky-galactic-firework.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Wed, 16 Dec 2026 12:00:06 EST",
+      "category": "Cosmology",
+      "quality": 5,
+      "summary": "New evidence reveals the clearest picture yet of the Milky Way's collision with another galaxy approximately 11 billion years ago. This landmark finding illuminates one of the most dramatic events in our galaxy's history."
     },
     {
       "title": "Surprise find of pristine galaxy promises insights into first star formation",
@@ -291,16 +301,6 @@
       "category": "Missions",
       "quality": 5,
       "summary": "NASA's OSIRIS-REx mission has delivered groundbreaking samples from asteroid Bennu revealing phosphorus chemistry critical to understanding life's origins. This discovery answers fundamental questions about prebiotic chemistry pursued for nearly three decades."
-    },
-    {
-      "title": "NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot",
-      "description": "A stunning new image from NASA’s Roman Space Telescope reveals thousands of galaxies spanning billions of light-years, including cosmic collisions, ancient galaxies, and remarkable distortions of light caused by gravity. The single snapshot showcases Roman’s extraordinary ability to uncover hidden cosmic structures and investigate some of the universe’s greatest mysteries.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Mon, 14 Dec 2026 07:54:38 EST",
-      "category": "NASA",
-      "quality": 5,
-      "summary": "NASA's Roman Space Telescope captured a breathtaking image revealing thousands of galaxies spanning billions of light-years of cosmic history. This landmark observation demonstrates the telescope's extraordinary capabilities."
     }
   ]
 }
