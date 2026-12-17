@@ -1,7 +1,17 @@
 {
-  "generated": "2026-12-16T20:45:50.970Z",
+  "generated": "2026-12-17T02:46:06.083Z",
   "count": 30,
   "articles": [
+    {
+      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+      "description": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power to unravel mysteries from dark energy to distant worlds. Checked out and ready: Roman has […]",
+      "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+      "source": "NASA",
+      "date": "Wed, 16 Dec 2026 21:08:26 +0000",
+      "category": "NASA",
+      "quality": 5,
+      "summary": "NASA's Roman Space Telescope is releasing its first extraordinary images, offering unprecedented wide-field views of the cosmos and inviting the public to claim a pixel of this historic milestone in space observation."
+    },
     {
       "title": "Building blocks of life found in asteroid samples NASA returned to Earth: 'This may be the biggest discovery of the mission'",
       "description": "New studies of asteroid samples brought to Earth by NASA's OSIRIS-REx mission uncover crucial, life-friendly phosphorus compounds that formed naturally in space.",
@@ -291,16 +301,6 @@
       "category": "NASA",
       "quality": 5,
       "summary": "NASA's Roman Space Telescope captured a breathtaking image revealing thousands of galaxies spanning billions of light-years of cosmic history. This landmark observation demonstrates the telescope's extraordinary capabilities."
-    },
-    {
-      "title": "Roman&#039;s detailed view of a changing galaxy",
-      "description": "The Nancy Grace Roman Space Telescope&#039;s (NGRST) first images earned all the enthusiasm they generated when they were released earlier this week. The colorful and stunning images of the Orion Nebula and the Carina Nebula Complex ignited our brains&#039; wonder centers. However, one of the less colorful images tells a story that&#039;s equally fascinating, even if it&#039;s not as gaudy as some of the Roman&#039;s other initial images.",
-      "url": "https://phys.org/news/2026-12-roman-view-galaxy.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Fri, 11 Dec 2026 22:20:03 EST",
-      "category": "NASA",
-      "quality": 5,
-      "summary": "The Nancy Grace Roman Space Telescope has captured its first detailed images of a changing galaxy, delivering groundbreaking astronomical observations."
     }
   ]
 }
