@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T14:45:53.236Z",
+  "generated": "2026-12-17T20:45:50.438Z",
   "count": 30,
   "articles": [
     {
@@ -163,6 +163,26 @@
       "summary": "The Gaia mission is unveiling its largest-ever dataset of cosmic observations, providing unprecedented insights into billions of stars and celestial objects. This monumental data release will revolutionize our understanding of the universe."
     },
     {
+      "title": "Hera closes in on worldlet in motion",
+      "description": "The smaller Dimorphos, 151 m (495 feet) in diameter, orbits about a kilometer (0.6 miles) away from the main body, Didymos, which is 730 m (2,400 feet) in diameter. ESA&#039;s Hera spacecraft was about 17 km (11 miles) away when it took this monochrome Asteroid Framing Camera image on Dec. 13, providing a resolution of roughly 1.7 m per pixel.",
+      "url": "https://phys.org/news/2026-12-hera-worldlet-motion.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Thu, 17 Dec 2026 13:20:07 EST",
+      "category": "Missions",
+      "quality": 5,
+      "summary": "The Hera mission is closing in on the Dimorphos asteroid to study the results of humanity's first planetary defense test, the DART impact."
+    },
+    {
+      "title": "LIGO, Virgo and KAGRA detect nearly 500 gravitational-wave signals",
+      "description": "The LIGO–Virgo–KAGRA Collaboration has released results from its most recent observing run, bringing the network&#039;s total number of gravitational-wave detections to 490. The results, which are reported in a catalog used by scientists, include 100 new events—primarily collisions between pairs of black holes that sent gravitational waves rolling across the cosmos.",
+      "url": "https://phys.org/news/2026-12-ligo-virgo-kagra-gravitational.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Thu, 17 Dec 2026 12:20:06 EST",
+      "category": "Astrophysics",
+      "quality": 5,
+      "summary": "The LIGO-Virgo-KAGRA collaboration has detected nearly 500 gravitational-wave signals, advancing our understanding of cosmic events and black hole behavior."
+    },
+    {
       "title": "Astronomers discover a first-of-its-kind stellar partnership between a 'dead star' and a 'failed star'",
       "description": "Astronomers have discovered the first-ever pairing of a dead star, a white dwarf, and a failed star, a brown dwarf that never ignited at all.",
       "url": "https://www.space.com/astronomy/stars/astronomers-discover-a-first-of-its-kind-stellar-partnership-between-a-dead-star-and-a-failed-star",
@@ -281,26 +301,6 @@
       "category": "NASA",
       "quality": 5,
       "summary": "NASA's Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing millions of stars in breathtaking detail. This landmark image demonstrates the telescope's unprecedented imaging capabilities."
-    },
-    {
-      "title": "Chinese Probe Collects Sample From Rocky Asteroid — So What's Next?",
-      "description": "China has become the third nation to collect samples from an asteroid, thanks to the Tianwen-2 spacecraft's rendezvous with a space rock called Kamoʻoalewa — but there's much, much more to come.",
-      "url": "https://www.universetoday.com/articles/chinese-probe-collects-sample-from-rocky-asteroid-so-whats-next",
-      "source": "Universe Today",
-      "date": "Sat, 12 Dec 2026 02:05:59 +0000",
-      "category": "Missions",
-      "quality": 5,
-      "summary": "China's Tianwen-2 spacecraft successfully collects samples from a rocky asteroid, marking a major milestone in humanity's asteroid exploration efforts."
-    },
-    {
-      "title": "On this day in space! Dec. 14, 1962: NASA's Mariner 2 spacecraft flies by Venus to make the 1st successful interplanetary flyby",
-      "description": "On Dec. 14, 1962, NASA's Mariner 2 spacecraft flew by Venus, but didn't snap any photos. Here's why it mattered anyway.",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-14-2026",
-      "source": "Latest from Space.com",
-      "date": "Mon, 14 Dec 2026 20:44:58 +0000",
-      "category": "Missions",
-      "quality": 5,
-      "summary": "NASA's Mariner 2 achieved the first successful interplanetary flyby on December 14, 1962, marking a historic milestone in space exploration."
     }
   ]
 }
