@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T20:45:50.438Z",
+  "generated": "2026-12-18T02:46:01.064Z",
   "count": 30,
   "articles": [
     {
@@ -163,6 +163,16 @@
       "summary": "The Gaia mission is unveiling its largest-ever dataset of cosmic observations, providing unprecedented insights into billions of stars and celestial objects. This monumental data release will revolutionize our understanding of the universe."
     },
     {
+      "title": "&#039;Exomoons&#039; thought to orbit planets beyond the solar system could be places to look for alien life",
+      "description": "In December 2026, astronomers claimed the detection of three exomoons—moons orbiting a distant exoplanet. The findings are published in The Astrophysical Journal Letters. If confirmed, this finding would show that moons orbiting planets are not limited to our solar system.",
+      "url": "https://phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Thu, 17 Dec 2026 19:40:06 EST",
+      "category": "Exoplanets",
+      "quality": 5,
+      "summary": "Astronomers claim the first-ever detection of three exomoons orbiting a distant exoplanet in 2026, opening a new frontier in the search for potentially habitable worlds beyond our solar system."
+    },
+    {
       "title": "Hera closes in on worldlet in motion",
       "description": "The smaller Dimorphos, 151 m (495 feet) in diameter, orbits about a kilometer (0.6 miles) away from the main body, Didymos, which is 730 m (2,400 feet) in diameter. ESA&#039;s Hera spacecraft was about 17 km (11 miles) away when it took this monochrome Asteroid Framing Camera image on Dec. 13, providing a resolution of roughly 1.7 m per pixel.",
       "url": "https://phys.org/news/2026-12-hera-worldlet-motion.html",
@@ -291,16 +301,6 @@
       "category": "Cosmology",
       "quality": 5,
       "summary": "NASA's Roman Space Telescope has captured spectacular images of an ongoing galactic collision with dramatic streams of stars and gas."
-    },
-    {
-      "title": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
-      "description": "NASA’s Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing more than 2 million stars in unprecedented cosmic detail. Accomplished in just nine hours, the remarkable feat offers a glimpse of how Roman could revolutionize our understanding of the lives and deaths of stars.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Sat, 12 Dec 2026 07:54:50 EST",
-      "category": "NASA",
-      "quality": 5,
-      "summary": "NASA's Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing millions of stars in breathtaking detail. This landmark image demonstrates the telescope's unprecedented imaging capabilities."
     }
   ]
 }

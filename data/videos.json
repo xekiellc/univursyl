@@ -1,17 +1,7 @@
 {
-  "generated": "2026-12-17T20:45:50.438Z",
+  "generated": "2026-12-18T02:46:01.064Z",
   "count": 21,
   "videos": [
-    {
-      "videoId": "-7rurBIgjgw",
-      "title": "Live Video from the International Space Station (Official NASA Stream)",
-      "description": "Watch live video from the International Space Station, including inside views when the crew aboard the space station is on duty.",
-      "channel": "NASA",
-      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "date": "2026-12-16T20:43:54Z",
-      "thumbnail": "https://img.youtube.com/vi/-7rurBIgjgw/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=-7rurBIgjgw"
-    },
     {
       "videoId": "sdqmf-ZuWJ4",
       "title": "First Images from NASA&#39;s Nancy Grace Roman Space Telescope (Official NASA Broadcast)",
@@ -31,6 +21,16 @@
       "date": "2026-12-07T14:35:57Z",
       "thumbnail": "https://img.youtube.com/vi/1NnJYU17ulc/maxresdefault.jpg",
       "url": "https://www.youtube.com/watch?v=1NnJYU17ulc"
+    },
+    {
+      "videoId": "Lbnb_HZP9io",
+      "title": "The Europa Concept (Full Documentary)",
+      "description": "What mysteries lie within Jupiter's moon, Europa? Our Europa Clipper spacecraft is on its way to find out. Europa Clipper lifted off ...",
+      "channel": "NASA",
+      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+      "date": "2026-12-03T20:59:53Z",
+      "thumbnail": "https://img.youtube.com/vi/Lbnb_HZP9io/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Lbnb_HZP9io"
     },
     {
       "videoId": "LzuTO4MeSPg",
@@ -93,34 +93,34 @@
       "url": "https://www.youtube.com/watch?v=jiVDhBPJKT0"
     },
     {
-      "videoId": "ZxLb2bogA4w",
-      "title": "Two Planets Side by Side—One Is a Wasteland, the Other Is Pure Hell | Cosmic Vistas 102",
-      "description": "Mercury's battered surface and Venus's smothering atmosphere show how environment and composition can create radically ...",
+      "videoId": "wZVFZGOkk-U",
+      "title": "The Search for Another Earth | Exoplanets: Thousands of New Worlds",
+      "description": "Join the exciting search to observe worlds known as exoplanets. Subscribe for more videos!",
       "channel": "Scott Manley",
       "channelId": "UC1znqKFL3jeR0eoA0pHpzvw",
-      "date": "2026-12-13T17:00:39Z",
-      "thumbnail": "https://img.youtube.com/vi/ZxLb2bogA4w/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=ZxLb2bogA4w"
+      "date": "2026-11-07T17:00:18Z",
+      "thumbnail": "https://img.youtube.com/vi/wZVFZGOkk-U/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=wZVFZGOkk-U"
     },
     {
-      "videoId": "EJalmhveFlI",
-      "title": "Ancient Eyes, Alien Worlds: The Discovery That Changed History | Cosmic Vistas 101",
-      "description": "Humanity's understanding of the cosmos began with a few moving lights in the night sky. From those observations emerged the ...",
+      "videoId": "NDIgTypPM7U",
+      "title": "The Telescope That Challenged Einstein | The Age of Hubble",
+      "description": "A fleet of high-tech telescopes, led by the NASA and ESA Hubble Space Telescope, has delivered an unprecedented chain of ...",
       "channel": "Scott Manley",
       "channelId": "UC1znqKFL3jeR0eoA0pHpzvw",
-      "date": "2026-12-06T17:00:00Z",
-      "thumbnail": "https://img.youtube.com/vi/EJalmhveFlI/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=EJalmhveFlI"
+      "date": "2026-10-31T16:00:39Z",
+      "thumbnail": "https://img.youtube.com/vi/NDIgTypPM7U/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=NDIgTypPM7U"
     },
     {
-      "videoId": "YEU-z4mnWdQ",
-      "title": "Beneath Pluto’s Ice… An Entire Ocean? 🌊",
-      "description": "Subscribe for more videos! ☄️ https://www.youtube.com/@SpaceRip Find us on social media! X: https://ow.ly/FZBj50StcJb FB: ...",
+      "videoId": "ku-tpndOFQ4",
+      "title": "How Will the Universe Finally End? | Cosmic Journeys 102",
+      "description": "How long will the Universe as we know it survive? The answer depends on whether our Universe is a mere blip within a much ...",
       "channel": "Scott Manley",
       "channelId": "UC1znqKFL3jeR0eoA0pHpzvw",
-      "date": "2026-12-05T15:00:30Z",
-      "thumbnail": "https://img.youtube.com/vi/YEU-z4mnWdQ/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=YEU-z4mnWdQ"
+      "date": "2026-09-20T16:00:15Z",
+      "thumbnail": "https://img.youtube.com/vi/ku-tpndOFQ4/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ku-tpndOFQ4"
     },
     {
       "videoId": "5g4nDorwFAg",
