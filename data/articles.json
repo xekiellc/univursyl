@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T14:45:54.191Z",
+  "generated": "2026-12-19T20:46:01.194Z",
   "count": 30,
   "articles": [
     {
@@ -283,24 +283,24 @@
       "summary": "NASA's Chandra X-ray Observatory helped discover the closest confirmed pair of supermassive black holes from the early universe, breaking distance records."
     },
     {
-      "title": "ALMA Data Suggests Black Holes May Not Supress Star Formation After All",
-      "description": "Reanalysis of 13 years of ALMA archive data shows that active black holes do not systematically drain the central ~6,500 light-years of their host galaxies, narrowing the search for how galaxies shut down star formation.",
-      "url": "https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all",
-      "source": "Universe Today",
-      "date": "Sat, 12 Dec 2026 22:33:34 +0000",
-      "category": "Black Holes",
+      "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
+      "description": "SpaceX has stacked its Starship megarocket ahead of a test flight tomorrow (Dec. 20) that will attempt to recover both of the vehicle's stages.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
+      "source": "Latest from Space.com",
+      "date": "Sat, 19 Dec 2026 17:45:09 +0000",
+      "category": "SpaceX",
       "quality": 5,
-      "summary": "Groundbreaking ALMA data reanalysis reveals that active supermassive black holes may not suppress star formation as previously thought, fundamentally reshaping our understanding of galactic evolution."
+      "summary": "SpaceX stacks the Starship megarocket for Flight 16, preparing for an ambitious double-catch landing attempt that would represent a major milestone in reusable rocket technology. This test flight pushes the boundaries of what's possible in space exploration."
     },
     {
-      "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
-      "description": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. Captured in just nine hours, the unprecedented image allows astronomers to reconstruct billions of years of cosmic history.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Sat, 12 Dec 2026 08:10:49 EST",
-      "category": "Cosmology",
+      "title": "First images from Roman telescope foretell bright future",
+      "description": "The first images from NASA&#039;s new flagship observatory, the Nancy Grace Roman Space Telescope, demonstrate how productive the telescope is going to be, according to a Cornell researcher who is leading part of the project.",
+      "url": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Sat, 19 Dec 2026 15:00:02 EST",
+      "category": "NASA",
       "quality": 5,
-      "summary": "NASA's Roman Space Telescope has captured spectacular images of an ongoing galactic collision with dramatic streams of stars and gas."
+      "summary": "First images from NASA's Nancy Grace Roman Space Telescope demonstrate exceptional capabilities that promise groundbreaking discoveries in exoplanet detection and deep-space imaging."
     }
   ]
 }
