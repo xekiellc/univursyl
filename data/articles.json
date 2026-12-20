@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T14:45:58.978Z",
+  "generated": "2026-12-20T20:45:56.353Z",
   "count": 30,
   "articles": [
     {
@@ -253,6 +253,16 @@
       "summary": "Astronomers have discovered the first known 'disappearing planet,' a giant world whose orbit is dramatically changing over observable timescales. This unprecedented discovery opens new questions about planetary dynamics and orbital evolution."
     },
     {
+      "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
+      "description": "Every year, astronomers use observatories in space to discover hundreds of exoplanets—planets outside our solar system. But on Dec. 2, 2026, something special happened.",
+      "url": "https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Sun, 20 Dec 2026 15:30:01 EST",
+      "category": "Exoplanets",
+      "quality": 5,
+      "summary": "The Gaia telescope has released thousands of newly identified exoplanet candidates in a massive data release, significantly expanding humanity's catalog of worlds beyond our solar system. This breakthrough accelerates the search for potentially habitable planets."
+    },
+    {
       "title": "First images from NASA&#039;s Roman telescope show the distant cosmos as we&#039;ve never seen it before",
       "description": "Newly released images from NASA&#039;s Nancy Grace Roman Space Telescope give us the best-ever wide-angle photography of the distant universe.",
       "url": "https://phys.org/news/2026-12-images-nasa-roman-telescope-distant.html",
@@ -291,16 +301,6 @@
       "category": "SpaceX",
       "quality": 5,
       "summary": "SpaceX stacks the Starship megarocket for Flight 16, preparing for an ambitious double-catch landing attempt that would represent a major milestone in reusable rocket technology. This test flight pushes the boundaries of what's possible in space exploration."
-    },
-    {
-      "title": "Gravitational wave discoveries reveal black hole mysteries",
-      "description": "University of Birmingham astrophysicists are part of an international collaboration that has confirmed 100 new gravitational wave signals—revealing new clues about how black holes form, grow and collide.",
-      "url": "https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Sat, 19 Dec 2026 17:00:01 EST",
-      "category": "Black Holes",
-      "quality": 5,
-      "summary": "An international collaboration including University of Birmingham astrophysicists has confirmed 100 new gravitational wave discoveries, unlocking unprecedented mysteries about black hole formation and behavior."
     }
   ]
 }
