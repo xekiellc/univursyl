@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T08:46:05.584Z",
+  "generated": "2026-12-22T14:45:59.289Z",
   "count": 30,
   "articles": [
     {
@@ -81,6 +81,16 @@
       "category": "Cosmology",
       "quality": 5,
       "summary": "The Euclid space telescope has discovered the most distant quasar ever observed, extending our cosmic reach back 360 million years beyond the previous record. This remarkable discovery opens new windows into the early universe's most luminous objects."
+    },
+    {
+      "title": "SpaceX will try to recover Starship upper stage today, wrapping up epic double-catch Flight 16: Watch it live",
+      "description": "SpaceX will attempt to finish off the historic double-catch Starship Flight 16 with the recovery of the vehicle's Ship upper stage today. Here's how to watch it live.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase",
+      "source": "Latest from Space.com",
+      "date": "Tue, 22 Dec 2026 11:00:00 +0000",
+      "category": "SpaceX",
+      "quality": 5,
+      "summary": "SpaceX attempted to complete the historic double-catch of Starship Flight 16 by recovering the upper stage, capping off an extraordinary milestone in reusable rocket technology. The recovery represents a major leap toward efficient space transportation."
     },
     {
       "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
@@ -291,16 +301,6 @@
       "category": "NASA",
       "quality": 5,
       "summary": "NASA's Roman Space Telescope captured an unprecedented view of more than 10 million stars in a neighboring galaxy, marking a landmark achievement in space observation."
-    },
-    {
-      "title": "Astronomers discover a record-breaking pair of supermassive black holes",
-      "description": "NASA’s Chandra X-ray Observatory has helped uncover the closest confirmed pair of supermassive black holes from the first two billion years of cosmic history. Separated by just 570 light-years, the two giants could eventually collide and merge, shedding light on how enormous black holes grow.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Sun, 13 Dec 2026 07:14:08 EST",
-      "category": "Black Holes",
-      "quality": 5,
-      "summary": "NASA's Chandra X-ray Observatory helped discover the closest confirmed pair of supermassive black holes from the early universe, breaking distance records."
     }
   ]
 }
