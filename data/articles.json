@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T14:45:59.289Z",
+  "generated": "2026-12-22T20:45:56.531Z",
   "count": 30,
   "articles": [
     {
@@ -81,6 +81,16 @@
       "category": "Cosmology",
       "quality": 5,
       "summary": "The Euclid space telescope has discovered the most distant quasar ever observed, extending our cosmic reach back 360 million years beyond the previous record. This remarkable discovery opens new windows into the early universe's most luminous objects."
+    },
+    {
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "description": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space [&#8230;]",
+      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+      "source": "NASA",
+      "date": "Tue, 22 Dec 2026 20:29:55 +0000",
+      "category": "NASA",
+      "quality": 5,
+      "summary": "NASA achieves a historic milestone in 2026 by sending astronauts around the Moon for the first time in over 50 years, marking a major step in the journey from Moon to Mars exploration."
     },
     {
       "title": "SpaceX will try to recover Starship upper stage today, wrapping up epic double-catch Flight 16: Watch it live",
@@ -291,16 +301,6 @@
       "category": "NASA",
       "quality": 5,
       "summary": "NASA's Nancy Grace Roman Space Telescope has released its first images, providing unprecedented wide-angle views of the distant cosmos and opening new possibilities for astronomical discovery."
-    },
-    {
-      "title": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
-      "description": "NASA’s Roman Space Telescope has captured an unprecedented view of more than 10 million stars in a neighboring galaxy, revealing a dynamic landscape of stellar activity. By tracking stars that rhythmically brighten and dim, Roman could help astronomers measure the universe with greater precision and unlock secrets of its early history.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Sun, 13 Dec 2026 07:28:40 EST",
-      "category": "NASA",
-      "quality": 5,
-      "summary": "NASA's Roman Space Telescope captured an unprecedented view of more than 10 million stars in a neighboring galaxy, marking a landmark achievement in space observation."
     }
   ]
 }

@@ -1,7 +1,17 @@
 {
-  "generated": "2026-12-22T14:45:59.289Z",
+  "generated": "2026-12-22T20:45:56.531Z",
   "count": 21,
   "videos": [
+    {
+      "videoId": "VsuJ_HCfFUQ",
+      "title": "Space Out: NASA&#39;s Roman Space Telescope",
+      "description": "Turn on, tune in, and space out to relaxing music and stunning ultra-high-definition visuals of the first images from NASA's Roman ...",
+      "channel": "NASA",
+      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+      "date": "2026-12-22T15:02:17Z",
+      "thumbnail": "https://img.youtube.com/vi/VsuJ_HCfFUQ/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=VsuJ_HCfFUQ"
+    },
     {
       "videoId": "sdqmf-ZuWJ4",
       "title": "First Images from NASA&#39;s Nancy Grace Roman Space Telescope (Official NASA Broadcast)",
@@ -21,16 +31,6 @@
       "date": "2026-12-03T20:59:53Z",
       "thumbnail": "https://img.youtube.com/vi/Lbnb_HZP9io/maxresdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Lbnb_HZP9io"
-    },
-    {
-      "videoId": "224QFgY9PTM",
-      "title": "The Europa Concept (Official NASA+ Trailer)",
-      "description": "What mysteries await on Europa? This moon of Jupiter has long been thought to potentially hold life beneath its icy surface. A new ...",
-      "channel": "NASA",
-      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "date": "2026-11-23T16:20:05Z",
-      "thumbnail": "https://img.youtube.com/vi/224QFgY9PTM/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=224QFgY9PTM"
     },
     {
       "videoId": "1KSNNkgemrk",
@@ -153,6 +153,16 @@
       "url": "https://www.youtube.com/watch?v=3K8Or2XZWCw"
     },
     {
+      "videoId": "lTlqnlOp7Zk",
+      "title": "So You&#39;re Wondering Where All the Aliens Are?",
+      "description": "Our galaxy contains hundreds of billions of stars and potentially billions of habitable worlds. So where are all the aliens?",
+      "channel": "PBS Space Time",
+      "channelId": "UC7_gcs09iThXybpVgjHZ_7g",
+      "date": "2026-12-22T20:45:08Z",
+      "thumbnail": "https://img.youtube.com/vi/lTlqnlOp7Zk/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=lTlqnlOp7Zk"
+    },
+    {
       "videoId": "knQgrKNcYYQ",
       "title": "We Should Have Found Aliens By Now. Where Are They?",
       "description": "Where are all the aliens? It's a great question without a simple answer, so we examine the Fermi paradox through the lens of ...",
@@ -171,16 +181,6 @@
       "date": "2026-12-10T21:15:34Z",
       "thumbnail": "https://img.youtube.com/vi/mkxTZFecvJU/maxresdefault.jpg",
       "url": "https://www.youtube.com/watch?v=mkxTZFecvJU"
-    },
-    {
-      "videoId": "ZKFKSbmJk_I",
-      "title": "Are There Undiscovered Elements?",
-      "description": "Are there undiscovered elements hiding beyond the edges of the periodic table? Explore the limits of nuclear physics and whether ...",
-      "channel": "PBS Space Time",
-      "channelId": "UC7_gcs09iThXybpVgjHZ_7g",
-      "date": "2026-12-03T20:15:26Z",
-      "thumbnail": "https://img.youtube.com/vi/ZKFKSbmJk_I/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=ZKFKSbmJk_I"
     },
     {
       "videoId": "fszB7comzBM",
