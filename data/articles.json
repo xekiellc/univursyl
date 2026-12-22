@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T02:46:24.989Z",
+  "generated": "2026-12-22T08:46:05.584Z",
   "count": 30,
   "articles": [
     {
@@ -81,6 +81,16 @@
       "category": "Cosmology",
       "quality": 5,
       "summary": "The Euclid space telescope has discovered the most distant quasar ever observed, extending our cosmic reach back 360 million years beyond the previous record. This remarkable discovery opens new windows into the early universe's most luminous objects."
+    },
+    {
+      "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
+      "description": "SpaceX&#039;s enormous Starship blasted into orbit Monday with Elon Musk closer than ever to achieving a double catch back at the launch pad for the first time.",
+      "url": "https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Tue, 22 Dec 2026 02:23:27 EST",
+      "category": "SpaceX",
+      "quality": 5,
+      "summary": "SpaceX's Starship achieved a successful test flight with the booster returning to the launch pad, bringing Elon Musk's vision of a double catch closer to reality."
     },
     {
       "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
@@ -291,16 +301,6 @@
       "category": "Black Holes",
       "quality": 5,
       "summary": "NASA's Chandra X-ray Observatory helped discover the closest confirmed pair of supermassive black holes from the early universe, breaking distance records."
-    },
-    {
-      "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
-      "description": "SpaceX has stacked its Starship megarocket ahead of a test flight tomorrow (Dec. 20) that will attempt to recover both of the vehicle's stages.",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
-      "source": "Latest from Space.com",
-      "date": "Sat, 19 Dec 2026 17:45:09 +0000",
-      "category": "SpaceX",
-      "quality": 5,
-      "summary": "SpaceX stacks the Starship megarocket for Flight 16, preparing for an ambitious double-catch landing attempt that would represent a major milestone in reusable rocket technology. This test flight pushes the boundaries of what's possible in space exploration."
     }
   ]
 }
