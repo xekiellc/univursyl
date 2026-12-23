@@ -1,7 +1,37 @@
 {
-  "generated": "2026-12-23T08:46:01.867Z",
+  "generated": "2026-12-23T14:45:57.380Z",
   "count": 30,
   "articles": [
+    {
+      "title": "What's next for Starship? SpaceX rocket is headed to the historic Space Coast",
+      "description": "Now that SpaceX has pulled off a full return of its giant Starship launch vehicle, attention is shifting to 2027 and Florida.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
+      "source": "Latest from Space.com",
+      "date": "Wed, 23 Dec 2026 11:00:00 +0000",
+      "category": "SpaceX",
+      "quality": 5,
+      "summary": "Following SpaceX's successful full return of the giant Starship launch vehicle, the company sets its sights on ambitious missions planned for 2027. The Space Coast prepares for the next chapter of commercial spaceflight."
+    },
+    {
+      "title": "Two massive galaxies had already stopped forming stars less than a billion years after the Big Bang",
+      "description": "The James Webb Space Telescope (JWST) has been discovering many bright galaxies that appear to be forming stars vigorously just a few hundred million years after the Big Bang. On the other hand, it has found that some early galaxies have stopped forming stars.",
+      "url": "https://phys.org/news/2026-12-massive-galaxies-stars-billion-years.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Wed, 23 Dec 2026 08:00:01 EST",
+      "category": "Cosmology",
+      "quality": 5,
+      "summary": "The James Webb Space Telescope discovered massive galaxies that ceased star formation less than a billion years after the Big Bang. This finding challenges our understanding of early galaxy evolution."
+    },
+    {
+      "title": "SpaceX scores its first double catch of Starship in Elon Musk&#039;s drive for full rocket reusability",
+      "description": "SpaceX&#039;s Starship returned from orbit into the embrace of its immense launch pad arms Tuesday, adding another first for Elon Musk&#039;s rocket repertoire: full reusability.",
+      "url": "https://phys.org/news/2026-12-spacex-scores-starship-elon-musk.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Wed, 23 Dec 2026 01:07:50 EST",
+      "category": "SpaceX",
+      "quality": 5,
+      "summary": "SpaceX successfully completed the first double catch of Starship, with both the booster and upper stage captured by launch pad arms. This represents a major achievement in achieving full rocket reusability."
+    },
     {
       "title": "NASA’s Roman Space Telescope just captured 300 million stars in a single image",
       "description": "NASA’s Roman Space Telescope captured an astonishing 300 million stars in a single 10-billion-pixel panorama of the Milky Way, and its vision has since become even sharper. The telescope will create unprecedented cosmic movies that could uncover more than 100,000 planets, wandering worlds, and a hidden population of black holes.",
@@ -271,36 +301,6 @@
       "category": "Cosmology",
       "quality": 5,
       "summary": "An extraordinarily pristine, chemically pure galaxy containing almost only hydrogen and helium is discovered, offering a rare window into the universe's earliest galaxies."
-    },
-    {
-      "title": "Claude AI discovered a possible dwarf planet hiding in public data in just 5 hours",
-      "description": "Scientists spotted a possible dwarf planet with assistance from Claude AI, making sure to carefully confirm the result by other means before it was made public.",
-      "url": "https://www.space.com/astronomy/dwarf-planets/claude-ai-discovered-a-possible-dwarf-planet-hiding-in-public-data-in-just-5-hours",
-      "source": "Latest from Space.com",
-      "date": "Thu, 10 Dec 2026 11:00:00 +0000",
-      "category": "Astronomy",
-      "quality": 5,
-      "summary": "Claude AI assisted scientists in discovering a possible dwarf planet hidden within publicly available data in just 5 hours, demonstrating the powerful potential of AI in astronomical research."
-    },
-    {
-      "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
-      "description": "One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury. The European Space Agency’s Mercury Planetary Orbiter (MPO) and the Japan Aerospace Exploration Agency’s Mio orbiter separated from one another on the night of 9 December 2026.",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
-      "source": "Space Science",
-      "date": "Thu, 10 Dec 2026 10:40:00 +0100",
-      "category": "Missions",
-      "quality": 5,
-      "summary": "BepiColombo achieves a historic milestone as the first dual-spacecraft mission to arrive at Mercury after eight years of travel through the inner solar system. This groundbreaking ESA/JAXA mission will revolutionize our understanding of the Sun's closest planet."
-    },
-    {
-      "title": "Latest updates: BepiColombo&#039;s arrival at Mercury",
-      "description": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission&#039;s arrival.",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
-      "source": "Space Science",
-      "date": "Thu, 10 Dec 2026 10:00:00 +0100",
-      "category": "Missions",
-      "quality": 5,
-      "summary": "BepiColombo arrives at Mercury after eight years of travel through the inner solar system, marking a landmark achievement in planetary exploration."
     }
   ]
 }
