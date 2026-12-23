@@ -1,7 +1,27 @@
 {
-  "generated": "2026-12-23T14:45:57.380Z",
+  "generated": "2026-12-23T20:45:55.256Z",
   "count": 30,
   "articles": [
+    {
+      "title": "NASA&#8217;s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "description": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more [&#8230;]",
+      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "source": "NASA",
+      "date": "Wed, 23 Dec 2026 16:02:41 +0000",
+      "category": "NASA",
+      "quality": 5,
+      "summary": "NASA's Curiosity rover has set a new record as the longest-operating surface mission on Mars, continuing its groundbreaking exploration of the Red Planet."
+    },
+    {
+      "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
+      "description": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
+      "url": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
+      "source": "Latest from Space.com",
+      "date": "Wed, 23 Dec 2026 16:00:00 +0000",
+      "category": "Black Holes",
+      "quality": 5,
+      "summary": "Scientists have detected 100 new gravitational wave signals traveling across millions of light-years, revealing secrets about black holes and cosmic collisions. This landmark discovery expands our understanding of extreme cosmic events."
+    },
     {
       "title": "What's next for Starship? SpaceX rocket is headed to the historic Space Coast",
       "description": "Now that SpaceX has pulled off a full return of its giant Starship launch vehicle, attention is shifting to 2027 and Florida.",
@@ -11,6 +31,16 @@
       "category": "SpaceX",
       "quality": 5,
       "summary": "Following SpaceX's successful full return of the giant Starship launch vehicle, the company sets its sights on ambitious missions planned for 2027. The Space Coast prepares for the next chapter of commercial spaceflight."
+    },
+    {
+      "title": "NASA&#039;s Roman Coronagraph achieves key goal, suppressing stellar glare more than 10 millionfold",
+      "description": "The Coronagraph Instrument on NASA&#039;s Nancy Grace Roman Space Telescope has passed a key milestone. The instrument, which suppresses the light from distant stars to reveal faint planets around them, blocked the light from a star by a factor of more than 10 million. This surpasses the minimum level of achievement required by the agency for the instrument to be a success.",
+      "url": "https://phys.org/news/2026-12-nasa-roman-coronagraph-key-goal.html",
+      "source": "Astronomy & Space News - Latest Research | Phys.org",
+      "date": "Wed, 23 Dec 2026 10:20:05 EST",
+      "category": "NASA",
+      "quality": 5,
+      "summary": "NASA's Nancy Grace Roman Space Telescope's Coronagraph Instrument has achieved a landmark breakthrough by suppressing stellar glare more than 10 millionfold. This success represents a critical step toward directly imaging exoplanets and potentially detecting signs of habitable worlds."
     },
     {
       "title": "Two massive galaxies had already stopped forming stars less than a billion years after the Big Bang",
@@ -143,6 +173,16 @@
       "summary": "NASA achieves a historic milestone in 2026 by sending astronauts around the Moon for the first time in over 50 years, marking a major step in the journey from Moon to Mars exploration."
     },
     {
+      "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
+      "description": "A newly discovered star hurtling around the Milky Way’s supermassive black hole could push Einstein’s theory of gravity to its limits. Its extreme orbit may help scientists uncover subtle flaws in our understanding of gravity and bring them closer to solving one of the biggest mysteries in physics.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Tue, 22 Dec 2026 14:08:51 EST",
+      "category": "Black Holes",
+      "quality": 5,
+      "summary": "A newly discovered star orbiting the Milky Way's supermassive black hole offers unprecedented opportunity to test Einstein's theory of gravity at extreme conditions. This natural laboratory could reveal where current gravitational theory breaks down and lead to revolutionary physics."
+    },
+    {
       "title": "Hundreds of radio-loud supermassive black hole candidates discovered in the early universe",
       "description": "A total of 352 supermassive black hole candidates emitting strong radio waves have been identified in the early universe, just 800 million to 1.6 billion years after the Big Bang. By combining deep, wide-field optical images from the Subaru Telescope with observations from the U.S. radio telescope known as the Very Large Array (VLA), the research team identified distant objects that have been difficult to find using previous methods. This discovery provides new clues to understanding how supermassive black hole activity evolved in the early universe. The findings are published in The Astrophysical Journal Supplement Series.",
       "url": "https://phys.org/news/2026-12-hundreds-radio-loud-supermassive-black.html",
@@ -261,46 +301,6 @@
       "category": "Exoplanets",
       "quality": 5,
       "summary": "Astronomers claim the first-ever detection of three exomoons orbiting a distant exoplanet in 2026, opening a new frontier in the search for potentially habitable worlds beyond our solar system."
-    },
-    {
-      "title": "Hera closes in on worldlet in motion",
-      "description": "The smaller Dimorphos, 151 m (495 feet) in diameter, orbits about a kilometer (0.6 miles) away from the main body, Didymos, which is 730 m (2,400 feet) in diameter. ESA&#039;s Hera spacecraft was about 17 km (11 miles) away when it took this monochrome Asteroid Framing Camera image on Dec. 13, providing a resolution of roughly 1.7 m per pixel.",
-      "url": "https://phys.org/news/2026-12-hera-worldlet-motion.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Thu, 17 Dec 2026 13:20:07 EST",
-      "category": "Missions",
-      "quality": 5,
-      "summary": "The Hera mission is closing in on the Dimorphos asteroid to study the results of humanity's first planetary defense test, the DART impact."
-    },
-    {
-      "title": "LIGO, Virgo and KAGRA detect nearly 500 gravitational-wave signals",
-      "description": "The LIGO–Virgo–KAGRA Collaboration has released results from its most recent observing run, bringing the network&#039;s total number of gravitational-wave detections to 490. The results, which are reported in a catalog used by scientists, include 100 new events—primarily collisions between pairs of black holes that sent gravitational waves rolling across the cosmos.",
-      "url": "https://phys.org/news/2026-12-ligo-virgo-kagra-gravitational.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Thu, 17 Dec 2026 12:20:06 EST",
-      "category": "Astrophysics",
-      "quality": 5,
-      "summary": "The LIGO-Virgo-KAGRA collaboration has detected nearly 500 gravitational-wave signals, advancing our understanding of cosmic events and black hole behavior."
-    },
-    {
-      "title": "Astronomers discover a first-of-its-kind stellar partnership between a 'dead star' and a 'failed star'",
-      "description": "Astronomers have discovered the first-ever pairing of a dead star, a white dwarf, and a failed star, a brown dwarf that never ignited at all.",
-      "url": "https://www.space.com/astronomy/stars/astronomers-discover-a-first-of-its-kind-stellar-partnership-between-a-dead-star-and-a-failed-star",
-      "source": "Latest from Space.com",
-      "date": "Thu, 17 Dec 2026 11:00:00 +0000",
-      "category": "Astrophysics",
-      "quality": 5,
-      "summary": "Astronomers discover a groundbreaking stellar partnership between a white dwarf (dead star) and a brown dwarf (failed star), marking the first-ever observation of this unique binary system. This discovery opens new insights into stellar evolution and exotic celestial relationships."
-    },
-    {
-      "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
-      "description": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Thu, 17 Dec 2026 03:16:48 EST",
-      "category": "Cosmology",
-      "quality": 5,
-      "summary": "An extraordinarily pristine, chemically pure galaxy containing almost only hydrogen and helium is discovered, offering a rare window into the universe's earliest galaxies."
     }
   ]
 }
