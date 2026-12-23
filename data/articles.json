@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T02:46:05.797Z",
+  "generated": "2026-12-23T08:46:01.867Z",
   "count": 30,
   "articles": [
     {
@@ -81,6 +81,16 @@
       "category": "Cosmology",
       "quality": 5,
       "summary": "The Euclid space telescope has discovered the most distant quasar ever observed, extending our cosmic reach back 360 million years beyond the previous record. This remarkable discovery opens new windows into the early universe's most luminous objects."
+    },
+    {
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "description": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile [&#8230;]",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+      "source": "NASA",
+      "date": "Tue, 22 Dec 2026 22:28:49 +0000",
+      "category": "NASA",
+      "quality": 5,
+      "summary": "NASA prepares Artemis III's Space Launch System for rollout and testing, advancing humanity's return to the Moon. This milestone represents a major step toward establishing sustained lunar exploration."
     },
     {
       "title": "SpaceX Completes Starship Double Catch for the First Time, Ushering In Full Rocket Reusability",
@@ -291,16 +301,6 @@
       "category": "Missions",
       "quality": 5,
       "summary": "BepiColombo arrives at Mercury after eight years of travel through the inner solar system, marking a landmark achievement in planetary exploration."
-    },
-    {
-      "title": "Astronomers discover the first known “disappearing planet”",
-      "description": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surprising clues about how giant planets form and migrate.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Thu, 10 Dec 2026 07:52:44 EST",
-      "category": "Exoplanets",
-      "quality": 5,
-      "summary": "Astronomers have discovered the first known 'disappearing planet,' a giant world whose orbit is dramatically changing over observable timescales. This unprecedented discovery opens new questions about planetary dynamics and orbital evolution."
     }
   ]
 }
