@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T20:45:55.256Z",
+  "generated": "2026-12-24T02:46:03.763Z",
   "count": 30,
   "articles": [
     {
@@ -13,6 +13,16 @@
       "summary": "NASA's Curiosity rover has set a new record as the longest-operating surface mission on Mars, continuing its groundbreaking exploration of the Red Planet."
     },
     {
+      "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
+      "description": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
+      "url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
+      "source": "Latest from Space.com",
+      "date": "Wed, 23 Dec 2026 16:00:00 +0000",
+      "category": "Missions",
+      "quality": 5,
+      "summary": "NASA's Curiosity rover has set a new record as the longest-serving rover on Mars after 5,253 days of operation, continuing its groundbreaking scientific work."
+    },
+    {
       "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
       "description": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
       "url": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
@@ -21,6 +31,16 @@
       "category": "Black Holes",
       "quality": 5,
       "summary": "Scientists have detected 100 new gravitational wave signals traveling across millions of light-years, revealing secrets about black holes and cosmic collisions. This landmark discovery expands our understanding of extreme cosmic events."
+    },
+    {
+      "title": "NASA Moves Forward on Phase II Design for a Kilometer-Wide \"Super Telescope\" on the Moon",
+      "description": "Resolving far-away stars with higher resolution is the dream of almost every astronomer. The problem is scale. To build higher resolution telescopes, they have to be bigger, and there are plenty of practical challenges to doing so on Earth and up in space. But a new concept that just received NASA Innovative Advanced Concepts (NIAC) Phase II funding, managed by Kenneth Carpenter of NASA’s Goddard Space Flight Center, could solve those practical challenges by building a huge interferometer on the Moon.",
+      "url": "https://www.universetoday.com/articles/nasa-moves-forward-on-phase-ii-design-for-a-kilometer-wide-super-telescope-on-the-moon",
+      "source": "Universe Today",
+      "date": "Wed, 23 Dec 2026 15:11:54 +0000",
+      "category": "Futurism",
+      "quality": 5,
+      "summary": "NASA advances Phase II design for an ambitious kilometer-wide super telescope to be constructed on the lunar surface. This revolutionary observatory will enable unprecedented high-resolution observation of distant stars and galaxies."
     },
     {
       "title": "What's next for Starship? SpaceX rocket is headed to the historic Space Coast",
@@ -41,6 +61,16 @@
       "category": "NASA",
       "quality": 5,
       "summary": "NASA's Nancy Grace Roman Space Telescope's Coronagraph Instrument has achieved a landmark breakthrough by suppressing stellar glare more than 10 millionfold. This success represents a critical step toward directly imaging exoplanets and potentially detecting signs of habitable worlds."
+    },
+    {
+      "title": "Latest updates: BepiColombo&#039;s arrival at Mercury",
+      "description": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission&#039;s arrival.",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+      "source": "Space Science",
+      "date": "Wed, 23 Dec 2026 10:00:00 +0100",
+      "category": "Missions",
+      "quality": 5,
+      "summary": "After eight years of interplanetary travel, the BepiColombo mission arrives at Mercury, marking a major milestone in solar system exploration. This landmark achievement will revolutionize our understanding of the innermost planet."
     },
     {
       "title": "Two massive galaxies had already stopped forming stars less than a billion years after the Big Bang",
@@ -271,36 +301,6 @@
       "category": "Solar System",
       "quality": 5,
       "summary": "Astronomers have detected methanimine, a prebiotic molecule, in Titan's atmosphere using advanced telescopes, bringing us closer to understanding the chemical pathways to life. This discovery strengthens the case for Titan as a unique laboratory for studying abiogenesis."
-    },
-    {
-      "title": "First images from Roman space telescope unveiled",
-      "description": "Seven new views from the Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the Universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our Solar System.",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
-      "source": "Space Science",
-      "date": "Tue, 08 Dec 2026 09:00:00 +0100",
-      "category": "Astronomy",
-      "quality": 5,
-      "summary": "The Nancy Grace Roman Space Telescope has released its first stunning images, demonstrating its powerful capability to rapidly survey the universe in unprecedented high resolution. These seven breakthrough views showcase the telescope's revolutionary potential for cosmic discovery."
-    },
-    {
-      "title": "Watch live: Gaia releases its largest-ever goldmine of cosmic data",
-      "description": "Join the European Space Agency and Gaia mission representatives on Wednesday 2 December for the unveiling of Gaia Data Release 4, the mission’s first principal data release.",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/watch-live-gaia-releases-its-largest-ever-goldmine-of-cosmic-data",
-      "source": "Space Science",
-      "date": "Thu, 26 Nov 2026 13:39:02 +0100",
-      "category": "Astronomy",
-      "quality": 5,
-      "summary": "The Gaia mission is unveiling its largest-ever dataset of cosmic observations, providing unprecedented insights into billions of stars and celestial objects. This monumental data release will revolutionize our understanding of the universe."
-    },
-    {
-      "title": "&#039;Exomoons&#039; thought to orbit planets beyond the solar system could be places to look for alien life",
-      "description": "In December 2026, astronomers claimed the detection of three exomoons—moons orbiting a distant exoplanet. The findings are published in The Astrophysical Journal Letters. If confirmed, this finding would show that moons orbiting planets are not limited to our solar system.",
-      "url": "https://phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Thu, 17 Dec 2026 19:40:06 EST",
-      "category": "Exoplanets",
-      "quality": 5,
-      "summary": "Astronomers claim the first-ever detection of three exomoons orbiting a distant exoplanet in 2026, opening a new frontier in the search for potentially habitable worlds beyond our solar system."
     }
   ]
 }
