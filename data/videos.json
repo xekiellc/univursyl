@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T14:45:53.517Z",
+  "generated": "2026-12-24T20:45:56.515Z",
   "count": 21,
   "videos": [
     {
@@ -13,6 +13,16 @@
       "url": "https://www.youtube.com/watch?v=VsuJ_HCfFUQ"
     },
     {
+      "videoId": "-7rurBIgjgw",
+      "title": "Live Video from the International Space Station (Official NASA Stream)",
+      "description": "Watch live video from the International Space Station, including inside views when the crew aboard the space station is on duty.",
+      "channel": "NASA",
+      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+      "date": "2026-12-16T20:43:54Z",
+      "thumbnail": "https://img.youtube.com/vi/-7rurBIgjgw/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=-7rurBIgjgw"
+    },
+    {
       "videoId": "sdqmf-ZuWJ4",
       "title": "First Images from NASA&#39;s Nancy Grace Roman Space Telescope (Official NASA Broadcast)",
       "description": "We're sharing the first images from our newest space telescope. Come watch with us. NASA's Nancy Grace Roman Space ...",
@@ -21,16 +31,6 @@
       "date": "2026-12-07T21:20:28Z",
       "thumbnail": "https://img.youtube.com/vi/sdqmf-ZuWJ4/maxresdefault.jpg",
       "url": "https://www.youtube.com/watch?v=sdqmf-ZuWJ4"
-    },
-    {
-      "videoId": "224QFgY9PTM",
-      "title": "The Europa Concept (Official NASA+ Trailer)",
-      "description": "What mysteries await on Europa? This moon of Jupiter has long been thought to potentially hold life beneath its icy surface. A new ...",
-      "channel": "NASA",
-      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "date": "2026-11-23T16:20:05Z",
-      "thumbnail": "https://img.youtube.com/vi/224QFgY9PTM/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=224QFgY9PTM"
     },
     {
       "videoId": "ecjTwYS5uLY",
@@ -155,7 +155,7 @@
     {
       "videoId": "lTlqnlOp7Zk",
       "title": "So You&#39;re Wondering Where All the Aliens Are?",
-      "description": "Our galaxy contains hundreds of billions of stars and potentially billions of habitable worlds. So where are all the aliens?",
+      "description": "Our galaxy contains hundreds of billions of stars and potentially billions of habitable worlds. So where are all the aliens? In this ...",
       "channel": "PBS Space Time",
       "channelId": "UC7_gcs09iThXybpVgjHZ_7g",
       "date": "2026-12-22T20:45:08Z",
