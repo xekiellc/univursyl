@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T20:45:55.595Z",
+  "generated": "2026-12-26T02:46:05.985Z",
   "count": 30,
   "articles": [
     {
@@ -233,6 +233,16 @@
       "summary": "SpaceX attempted to complete the historic double-catch of Starship Flight 16 by recovering the upper stage, capping off an extraordinary milestone in reusable rocket technology. The recovery represents a major leap toward efficient space transportation."
     },
     {
+      "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+      "description": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+      "source": "Space & Time News -- ScienceDaily",
+      "date": "Tue, 22 Dec 2026 08:59:40 EST",
+      "category": "Solar System",
+      "quality": 5,
+      "summary": "Analysis of Apollo 17 moon samples sealed since 1972 reveals a unique sulfur chemical signature never found on Earth, potentially reshaping our understanding of lunar geology."
+    },
+    {
       "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
       "description": "SpaceX&#039;s enormous Starship blasted into orbit Monday with Elon Musk closer than ever to achieving a double catch back at the launch pad for the first time.",
       "url": "https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html",
@@ -291,16 +301,6 @@
       "category": "NASA",
       "quality": 5,
       "summary": "NASA's Roman Space Telescope revealed the Orion Nebula in unprecedented detail, exposing newborn stars and planet-forming disks hidden beneath cosmic dust. This landmark observation demonstrates Roman's exceptional capability to unveil stellar birth regions across the galaxy."
-    },
-    {
-      "title": "Stepping stone to amino acids discovered on Titan",
-      "description": "For the first time, astronomers have detected the prebiotic molecule methanimine in the atmosphere of Titan using the Atacama Large Millimeter/submillimeter Array (ALMA). The results have been published in The Astrophysical Journal Letters. Molecules like this were predicted to exist on Titan but not identified—until now. This reinforces the idea of a chemical environment on Titan where abiotic synthesis of organics essential for life—including amino acids and nucleotide bases—may naturally occur.",
-      "url": "https://phys.org/news/2026-12-stone-amino-acids-titan.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Tue, 15 Dec 2026 04:33:58 EST",
-      "category": "Solar System",
-      "quality": 5,
-      "summary": "Astronomers have detected methanimine, a prebiotic molecule, in Titan's atmosphere using advanced telescopes, bringing us closer to understanding the chemical pathways to life. This discovery strengthens the case for Titan as a unique laboratory for studying abiogenesis."
     }
   ]
 }
