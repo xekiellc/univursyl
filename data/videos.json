@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T02:46:21.236Z",
+  "generated": "2026-12-27T08:46:00.824Z",
   "count": 21,
   "videos": [
     {
@@ -13,6 +13,16 @@
       "url": "https://www.youtube.com/watch?v=VsuJ_HCfFUQ"
     },
     {
+      "videoId": "wzi3DLxWALg",
+      "title": "NASA Connects Lunar Operations at the Moon Base",
+      "description": "Establishing a sustained human presence on the Moon will require new capabilities here on Earth. As NASA builds the Moon ...",
+      "channel": "NASA",
+      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+      "date": "2026-12-21T17:58:42Z",
+      "thumbnail": "https://img.youtube.com/vi/wzi3DLxWALg/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=wzi3DLxWALg"
+    },
+    {
       "videoId": "sdqmf-ZuWJ4",
       "title": "First Images from NASA&#39;s Nancy Grace Roman Space Telescope (Official NASA Broadcast)",
       "description": "We're sharing the first images from our newest space telescope. Come watch with us. NASA's Nancy Grace Roman Space ...",
@@ -21,16 +31,6 @@
       "date": "2026-12-07T21:20:28Z",
       "thumbnail": "https://img.youtube.com/vi/sdqmf-ZuWJ4/maxresdefault.jpg",
       "url": "https://www.youtube.com/watch?v=sdqmf-ZuWJ4"
-    },
-    {
-      "videoId": "1NnJYU17ulc",
-      "title": "Live High-Definition Views from the International Space Station (Official NASA Stream)",
-      "description": "Live views from the International Space Station are streaming from an external camera mounted on the station's Harmony module.",
-      "channel": "NASA",
-      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "date": "2026-12-07T14:35:57Z",
-      "thumbnail": "https://img.youtube.com/vi/1NnJYU17ulc/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=1NnJYU17ulc"
     },
     {
       "videoId": "ecjTwYS5uLY",
@@ -155,7 +155,7 @@
     {
       "videoId": "lTlqnlOp7Zk",
       "title": "So You&#39;re Wondering Where All the Aliens Are?",
-      "description": "Our galaxy contains hundreds of billions of stars and potentially billions of habitable worlds. So where are all the aliens?",
+      "description": "Our galaxy contains hundreds of billions of stars and potentially billions of habitable worlds. So where are all the aliens? In this ...",
       "channel": "PBS Space Time",
       "channelId": "UC7_gcs09iThXybpVgjHZ_7g",
       "date": "2026-12-22T20:45:08Z",
