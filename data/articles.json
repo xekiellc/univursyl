@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T02:46:18.115Z",
+  "generated": "2026-12-29T08:46:02.388Z",
   "count": 30,
   "articles": [
     {
@@ -163,6 +163,16 @@
       "summary": "ESA's Gaia mission has released an extraordinary cosmic dataset mapping two billion stars across our galaxy and beyond. This monumental data release represents an unprecedented goldmine of observations that will transform our understanding of the Milky Way."
     },
     {
+      "title": "Exomoons Found Around a Hot Jupiter in the Orion Nebula",
+      "description": "The Orion Nebula is turning out to be a treasure trove of objects, from newborn stars and brown dwarfs to strange objects that may be hiding planetary systems. When we look at it with the naked eye, we see a glowing cloud of gas and dust, generally greenish-gray. Zero in on it with a telescope, and individual stars poke out. Look at it with Hubble Space Telescope, and oddly shaped circumstellar disks show up around newborn stars and swarms of brown dwarfs show up in infrared studies. With each extended and magnified view, we find more and more objects in this nearby starbirth region. Now, astronomers have peered even deeper using the James Webb Space Telescope (JWST) and found at least three exomoons orbiting a Jupiter-type planet in the nebula. It's an amazing find thanks to the high resolution of the telescopes infrared sensors.",
+      "url": "https://www.universetoday.com/articles/exomoons-found-around-a-hot-jupiter-in-the-orion-nebula",
+      "source": "Universe Today",
+      "date": "Tue, 29 Dec 2026 01:59:00 +0000",
+      "category": "Exoplanets",
+      "quality": 5,
+      "summary": "Astronomers have discovered exomoons orbiting a hot Jupiter in the Orion Nebula, a groundbreaking find that reveals the Orion Nebula as a remarkable laboratory for planetary science."
+    },
+    {
       "title": "Euclid breaks own quasar record by 40 million years",
       "description": "The European Space Agency’s Euclid space telescope has discovered the most distant quasar to date: a rare 360 million-sun-mass galactic core seen just 630 million years after the Big Bang. The discovery breaks Euclid’s own previous record, announced only a few months ago[1.1], by peering back in time an additional 40 million years. It also raises a compelling question: how could such an enormous black hole have formed and grown so rapidly after the Big Bang?",
       "url": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-breaks-own-quasar-record-by-40-million-years",
@@ -291,16 +301,6 @@
       "category": "Cosmology",
       "quality": 5,
       "summary": "Astronomers discovered a massive galaxy cluster in the early universe, setting a new distance record and revealing how large cosmic structures formed. This discovery provides crucial insights into the universe's large-scale structure and evolution."
-    },
-    {
-      "title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
-      "description": "NASA’s Roman Space Telescope has pierced the dusty veil of the Orion Nebula, revealing newborn stars, planet-forming disks, and spectacular stellar jets across an unprecedented high-resolution panorama. Captured in just 10 hours, the image offers an extraordinary window into the birth of stars and planetary systems.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Tue, 15 Dec 2026 06:21:03 EST",
-      "category": "NASA",
-      "quality": 5,
-      "summary": "NASA's Roman Space Telescope revealed the Orion Nebula in unprecedented detail, exposing newborn stars and planet-forming disks hidden beneath cosmic dust. This landmark observation demonstrates Roman's exceptional capability to unveil stellar birth regions across the galaxy."
     }
   ]
 }
