@@ -1,7 +1,17 @@
 {
-  "generated": "2026-12-28T20:46:06.050Z",
+  "generated": "2026-12-29T02:46:18.115Z",
   "count": 21,
   "videos": [
+    {
+      "videoId": "rM0njdphTL8",
+      "title": "Artemis Accords: Building a Moon Base",
+      "description": "40% of the world's nations have signed the Artemis Accords, the first set of practical principles aimed at enhancing transparency, ...",
+      "channel": "NASA",
+      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+      "date": "2026-12-28T21:03:12Z",
+      "thumbnail": "https://img.youtube.com/vi/rM0njdphTL8/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=rM0njdphTL8"
+    },
     {
       "videoId": "VsuJ_HCfFUQ",
       "title": "Space Out: NASA&#39;s Roman Space Telescope",
@@ -21,16 +31,6 @@
       "date": "2026-12-21T17:58:42Z",
       "thumbnail": "https://img.youtube.com/vi/wzi3DLxWALg/maxresdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wzi3DLxWALg"
-    },
-    {
-      "videoId": "sdqmf-ZuWJ4",
-      "title": "First Images from NASA&#39;s Nancy Grace Roman Space Telescope (Official NASA Broadcast)",
-      "description": "We're sharing the first images from our newest space telescope. Come watch with us. NASA's Nancy Grace Roman Space ...",
-      "channel": "NASA",
-      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "date": "2026-12-07T21:20:28Z",
-      "thumbnail": "https://img.youtube.com/vi/sdqmf-ZuWJ4/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=sdqmf-ZuWJ4"
     },
     {
       "videoId": "nhGPX6-EHqM",
@@ -123,6 +123,16 @@
       "url": "https://www.youtube.com/watch?v=FwPjFSa_Lew"
     },
     {
+      "videoId": "aRWLvcdxJtY",
+      "title": "Astronomers Don&#39;t Know This Star&#39;s Distance",
+      "description": "Follow me on Twitter for more updates: https://twitter.com/DJSnM I have a discord server where I regularly turn up: ...",
+      "channel": "Everyday Astronaut",
+      "channelId": "UCxzC4EngIsMrPmbm6Nxvb-A",
+      "date": "2026-12-27T21:54:10Z",
+      "thumbnail": "https://img.youtube.com/vi/aRWLvcdxJtY/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=aRWLvcdxJtY"
+    },
+    {
       "videoId": "CrNasB41vL0",
       "title": "Did NASA Astronauts See Chinese Nuclear Test From Space?",
       "description": "Follow me on Twitter for more updates: https://twitter.com/DJSnM I have a discord server where I regularly turn up: ...",
@@ -141,16 +151,6 @@
       "date": "2026-12-13T20:21:56Z",
       "thumbnail": "https://img.youtube.com/vi/5g4nDorwFAg/maxresdefault.jpg",
       "url": "https://www.youtube.com/watch?v=5g4nDorwFAg"
-    },
-    {
-      "videoId": "u8V1trxeehk",
-      "title": "Still No Starlink Launches? - Deep Space Updates December 9th.",
-      "description": "Thanks to Displate for sponsoring this video. Use code SCOTTMANLEY to get up to 36% off during Christmas: ...",
-      "channel": "Everyday Astronaut",
-      "channelId": "UCxzC4EngIsMrPmbm6Nxvb-A",
-      "date": "2026-12-09T18:45:16Z",
-      "thumbnail": "https://img.youtube.com/vi/u8V1trxeehk/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=u8V1trxeehk"
     },
     {
       "videoId": "lTlqnlOp7Zk",
