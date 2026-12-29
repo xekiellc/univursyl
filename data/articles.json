@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T14:45:57.443Z",
+  "generated": "2026-12-29T20:45:57.607Z",
   "count": 30,
   "articles": [
     {
@@ -163,6 +163,16 @@
       "summary": "ESA's Gaia mission has released an extraordinary cosmic dataset mapping two billion stars across our galaxy and beyond. This monumental data release represents an unprecedented goldmine of observations that will transform our understanding of the Milky Way."
     },
     {
+      "title": "JWST Spies More of the Earliest Stars in the Universe",
+      "description": "The hunt for the first stars to form in the Universe continues to heat up with new data from the James Webb Space Telescope (Webb/JWST). They show up in a study of an ancient galaxy named Hebe that appears as it looked when the Universe was a scant 440 million years old. It seems to have a huge number of stars that very much fit the appearance and models of what the earliest stars should look like.",
+      "url": "https://www.universetoday.com/articles/jwst-spies-more-of-the-earliest-stars-in-the-universe",
+      "source": "Universe Today",
+      "date": "Tue, 29 Dec 2026 20:38:59 +0000",
+      "category": "Cosmology",
+      "quality": 5,
+      "summary": "JWST continues its groundbreaking hunt for the Universe's earliest stars with exciting new discoveries. This ongoing research pushes back the cosmic frontier and deepens our understanding of stellar formation in the primordial Universe."
+    },
+    {
       "title": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026",
       "description": "In 2026, SpaceX caught both stages of its Starship megarocket, went public and made more money from AI than from rockets and satellites.",
       "url": "https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026",
@@ -291,16 +301,6 @@
       "category": "NASA",
       "quality": 5,
       "summary": "NASA's Roman Space Telescope has achieved a stunning technological breakthrough by blocking over 99.9999% of a star's light, enabling direct observation of exoplanets and distant cosmic structures. This innovation represents a major leap forward in space-based imaging capabilities."
-    },
-    {
-      "title": "NASA's next-generation Roman Space Telescope arrives at its orbital parking spot to start unveiling the cosmos",
-      "description": "Fresh off the rush of its incredible first images, NASA's latest space telescope has reached its deep-space destination.",
-      "url": "https://www.space.com/astronomy/nasas-next-generation-roman-space-telescope-arrives-at-its-orbital-parking-spot-to-start-unveiling-the-cosmos",
-      "source": "Latest from Space.com",
-      "date": "Tue, 15 Dec 2026 18:00:00 +0000",
-      "category": "NASA",
-      "quality": 5,
-      "summary": "NASA's Roman Space Telescope has reached its orbital destination and is beginning its mission to unveil cosmic mysteries. This next-generation observatory promises groundbreaking discoveries about the universe's structure and composition."
     }
   ]
 }
