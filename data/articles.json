@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T08:46:02.388Z",
+  "generated": "2026-12-29T14:45:57.443Z",
   "count": 30,
   "articles": [
     {
@@ -163,6 +163,26 @@
       "summary": "ESA's Gaia mission has released an extraordinary cosmic dataset mapping two billion stars across our galaxy and beyond. This monumental data release represents an unprecedented goldmine of observations that will transform our understanding of the Milky Way."
     },
     {
+      "title": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026",
+      "description": "In 2026, SpaceX caught both stages of its Starship megarocket, went public and made more money from AI than from rockets and satellites.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026",
+      "source": "Latest from Space.com",
+      "date": "Tue, 29 Dec 2026 13:00:00 +0000",
+      "category": "SpaceX",
+      "quality": 5,
+      "summary": "SpaceX achieved transformative milestones in 2026 by successfully catching both Starship stages, going public, and diversifying revenue streams beyond rockets."
+    },
+    {
+      "title": "The top 10 astronomical discoveries of 2026",
+      "description": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
+      "url": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
+      "source": "Latest from Space.com",
+      "date": "Tue, 29 Dec 2026 11:00:00 +0000",
+      "category": "Astronomy",
+      "quality": 5,
+      "summary": "2026 delivered landmark astronomical discoveries including massive celestial surveys, numerous exoplanet detections, galaxy mergers, and cosmic explosions spanning billions of light-years."
+    },
+    {
       "title": "Exomoons Found Around a Hot Jupiter in the Orion Nebula",
       "description": "The Orion Nebula is turning out to be a treasure trove of objects, from newborn stars and brown dwarfs to strange objects that may be hiding planetary systems. When we look at it with the naked eye, we see a glowing cloud of gas and dust, generally greenish-gray. Zero in on it with a telescope, and individual stars poke out. Look at it with Hubble Space Telescope, and oddly shaped circumstellar disks show up around newborn stars and swarms of brown dwarfs show up in infrared studies. With each extended and magnified view, we find more and more objects in this nearby starbirth region. Now, astronomers have peered even deeper using the James Webb Space Telescope (JWST) and found at least three exomoons orbiting a Jupiter-type planet in the nebula. It's an amazing find thanks to the high resolution of the telescopes infrared sensors.",
       "url": "https://www.universetoday.com/articles/exomoons-found-around-a-hot-jupiter-in-the-orion-nebula",
@@ -281,26 +301,6 @@
       "category": "NASA",
       "quality": 5,
       "summary": "NASA's Roman Space Telescope has reached its orbital destination and is beginning its mission to unveil cosmic mysteries. This next-generation observatory promises groundbreaking discoveries about the universe's structure and composition."
-    },
-    {
-      "title": "Astronomers discover 2 supermassive black holes are locked in a record-breaking cosmic embrace",
-      "description": "Using NASA's Chandra space telescope, astronomers have confirmed the existence of the tightest pair of binary supermassive black holes ever discovered at this stage of the universe's evolution.",
-      "url": "https://www.space.com/astronomy/black-holes/astronomers-discover-2-supermassive-black-holes-are-locked-in-a-record-breaking-cosmic-embrace",
-      "source": "Latest from Space.com",
-      "date": "Tue, 15 Dec 2026 11:00:00 +0000",
-      "category": "Black Holes",
-      "quality": 5,
-      "summary": "Astronomers using NASA's Chandra space telescope have confirmed the tightest pair of binary supermassive black holes ever observed, locked in a record-breaking cosmic embrace. This discovery provides unprecedented insights into how supermassive black holes interact and merge in the universe."
-    },
-    {
-      "title": "A massive galaxy cluster discovered in the early universe sets a new distance record",
-      "description": "The study of galaxy clusters reveals how large structures formed in the universe. Massive galaxies in the cores of local galaxy clusters are mostly \"quiet\" because they don&#039;t make new stars so often. Studies suggest that most of the star formation in a typical galaxy cluster happened in the early universe by redshift 3. However, very distant clusters are hard to find and also rare.",
-      "url": "https://phys.org/news/2026-12-massive-galaxy-cluster-early-universe.html",
-      "source": "Astronomy & Space News - Latest Research | Phys.org",
-      "date": "Tue, 15 Dec 2026 08:00:04 EST",
-      "category": "Cosmology",
-      "quality": 5,
-      "summary": "Astronomers discovered a massive galaxy cluster in the early universe, setting a new distance record and revealing how large cosmic structures formed. This discovery provides crucial insights into the universe's large-scale structure and evolution."
     }
   ]
 }
