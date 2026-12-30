@@ -1,7 +1,17 @@
 {
-  "generated": "2026-12-30T08:46:02.295Z",
+  "generated": "2026-12-30T14:45:50.433Z",
   "count": 30,
   "articles": [
+    {
+      "title": "From Hubble to Roman to Webb, 2026 was the year of the space telescope",
+      "description": "The failed Swift reboost mission, Hubble's 200,000th orbit, and Roman's spectacular first photos are some of the telescope highlights in 2026",
+      "url": "https://www.space.com/astronomy/from-hubble-to-roman-to-webb-2026-was-the-year-of-the-space-telescope",
+      "source": "Latest from Space.com",
+      "date": "Wed, 30 Dec 2026 11:00:00 +0000",
+      "category": "Astronomy",
+      "quality": 5,
+      "summary": "2026 marked a landmark year for space telescopes, highlighted by Hubble's achievement of 200,000 orbits and the Roman Space Telescope's first spectacular images, advancing our understanding of the universe."
+    },
     {
       "title": "NASA&#8217;s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
       "description": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more [&#8230;]",
@@ -291,16 +301,6 @@
       "category": "SpaceX",
       "quality": 5,
       "summary": "SpaceX's Starship achieved a successful test flight with the booster returning to the launch pad, bringing Elon Musk's vision of a double catch closer to reality."
-    },
-    {
-      "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
-      "description": "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph. The breakthrough lays the foundation for future missions that could capture images of Earth-like worlds and search for signs of alien life.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
-      "source": "Space & Time News -- ScienceDaily",
-      "date": "Tue, 15 Dec 2026 19:19:24 EST",
-      "category": "NASA",
-      "quality": 5,
-      "summary": "NASA's Roman Space Telescope has achieved a stunning technological breakthrough by blocking over 99.9999% of a star's light, enabling direct observation of exoplanets and distant cosmic structures. This innovation represents a major leap forward in space-based imaging capabilities."
     }
   ]
 }
