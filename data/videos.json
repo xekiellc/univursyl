@@ -1,7 +1,17 @@
 {
-  "generated": "2026-12-30T20:45:53.876Z",
+  "generated": "2026-12-31T02:46:13.318Z",
   "count": 21,
   "videos": [
+    {
+      "videoId": "aZEWgsQIHMI",
+      "title": "Coming Up at NASA in 2027",
+      "description": "NASA is entering a new Golden Age of Exploration and Discovery. After a year of rebuilding capabilities, strengthening the ...",
+      "channel": "NASA",
+      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+      "date": "2026-12-30T15:31:20Z",
+      "thumbnail": "https://img.youtube.com/vi/aZEWgsQIHMI/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=aZEWgsQIHMI"
+    },
     {
       "videoId": "rM0njdphTL8",
       "title": "Artemis Accords: Building a Moon Base",
@@ -21,26 +31,6 @@
       "date": "2026-12-22T15:02:17Z",
       "thumbnail": "https://img.youtube.com/vi/VsuJ_HCfFUQ/maxresdefault.jpg",
       "url": "https://www.youtube.com/watch?v=VsuJ_HCfFUQ"
-    },
-    {
-      "videoId": "wzi3DLxWALg",
-      "title": "NASA Connects Lunar Operations at the Moon Base",
-      "description": "Establishing a sustained human presence on the Moon will require new capabilities here on Earth. As NASA builds the Moon ...",
-      "channel": "NASA",
-      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "date": "2026-12-21T17:58:42Z",
-      "thumbnail": "https://img.youtube.com/vi/wzi3DLxWALg/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=wzi3DLxWALg"
-    },
-    {
-      "videoId": "nhGPX6-EHqM",
-      "title": "Starship Attempts The HOLY GRAIL of Rocketry #spacex #starship #elonmusk",
-      "description": "Become a member of NSF's channel for exclusive discord access, fast turnaround clips, and other exclusive benefits. Your support ...",
-      "channel": "SpaceX",
-      "channelId": "UCSUu1lih2RifWkKtDOJdsBA",
-      "date": "2026-12-22T02:00:08Z",
-      "thumbnail": "https://img.youtube.com/vi/nhGPX6-EHqM/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=nhGPX6-EHqM"
     },
     {
       "videoId": "ecjTwYS5uLY",
@@ -63,6 +53,26 @@
       "url": "https://www.youtube.com/watch?v=LzuTO4MeSPg"
     },
     {
+      "videoId": "0jNZ1B8Fofg",
+      "title": "This NASA Telescope Has 10 BILLION Pixels #nasa #astronomy #space",
+      "description": "Become a member of NSF's channel for exclusive discord access, fast turnaround clips, and other exclusive benefits. Your support ...",
+      "channel": "SpaceX",
+      "channelId": "UCSUu1lih2RifWkKtDOJdsBA",
+      "date": "2026-12-08T00:17:18Z",
+      "thumbnail": "https://img.youtube.com/vi/0jNZ1B8Fofg/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=0jNZ1B8Fofg"
+    },
+    {
+      "videoId": "YP0lCBIpLyA",
+      "title": "NASA’s Incredible Year in Space! Artemis II, Roman Space Telescope &amp; More",
+      "description": "Relive NASA's biggest moments of 2026, from the historic Artemis II crewed mission around the moon to the launch of the Nancy ...",
+      "channel": "Anton Petrov",
+      "channelId": "UCVTomc35agH1SM6kCKzwW_g",
+      "date": "2026-12-29T13:00:06Z",
+      "thumbnail": "https://img.youtube.com/vi/YP0lCBIpLyA/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=YP0lCBIpLyA"
+    },
+    {
       "videoId": "hmn6ll8nZ-s",
       "title": "Christmas Tree, Snow Angel and Reindeer in Space! NASA Reveals Cosmic Holiday Wonders",
       "description": "NASA's Chandra X-ray Observatory and other powerful telescopes have captured a cosmic winter wonderland, revealing celestial ...",
@@ -83,44 +93,34 @@
       "url": "https://www.youtube.com/watch?v=EO8KV83tZrI"
     },
     {
-      "videoId": "lw674-58E8s",
-      "title": "What&#39;s the real story behind the infamous &#39;Face on Mars&#39;? | Space Mysteries",
-      "description": "In 1976, NASA's Viking 1 probe spotted what appeared to resemble a human face peering back at it from the surface of Mars.",
-      "channel": "Anton Petrov",
-      "channelId": "UCVTomc35agH1SM6kCKzwW_g",
-      "date": "2026-12-21T14:00:40Z",
-      "thumbnail": "https://img.youtube.com/vi/lw674-58E8s/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=lw674-58E8s"
-    },
-    {
-      "videoId": "wZVFZGOkk-U",
-      "title": "The Search for Another Earth | Exoplanets: Thousands of New Worlds",
-      "description": "Join the exciting search to observe worlds known as exoplanets. Subscribe for more videos!",
+      "videoId": "1Wus4IgZN8Q",
+      "title": "Oceans of Liquid Metal &amp; Ice: The Alien Worlds Beyond Mars | Cosmic Vistas 104",
+      "description": "Jupiter, Saturn, Uranus, and Neptune represent planets with exotic atmospheres and liquid interiors. Looking beyond these ...",
       "channel": "Scott Manley",
       "channelId": "UC1znqKFL3jeR0eoA0pHpzvw",
-      "date": "2026-11-07T17:00:18Z",
-      "thumbnail": "https://img.youtube.com/vi/wZVFZGOkk-U/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=wZVFZGOkk-U"
+      "date": "2026-12-27T17:00:09Z",
+      "thumbnail": "https://img.youtube.com/vi/1Wus4IgZN8Q/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=1Wus4IgZN8Q"
     },
     {
-      "videoId": "NDIgTypPM7U",
-      "title": "The Telescope That Challenged Einstein | The Age of Hubble",
-      "description": "A fleet of high-tech telescopes, led by the NASA and ESA Hubble Space Telescope, has delivered an unprecedented chain of ...",
+      "videoId": "emt6i18mA7c",
+      "title": "Mars Isn&#39;t Completely Dead... Here Are 3 Ways Humans Could Survive There | Cosmic Vistas 103",
+      "description": "Thanks to a fleet of advanced spacecraft surveying the surface, a new portrait of Mars is emerging. The Red Planet teeters on the ...",
       "channel": "Scott Manley",
       "channelId": "UC1znqKFL3jeR0eoA0pHpzvw",
-      "date": "2026-10-31T16:00:39Z",
-      "thumbnail": "https://img.youtube.com/vi/NDIgTypPM7U/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=NDIgTypPM7U"
+      "date": "2026-12-20T17:00:15Z",
+      "thumbnail": "https://img.youtube.com/vi/emt6i18mA7c/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=emt6i18mA7c"
     },
     {
-      "videoId": "ku-tpndOFQ4",
-      "title": "How Will the Universe Finally End? | Cosmic Journeys 102",
-      "description": "How long will the Universe as we know it survive? The answer depends on whether our Universe is a mere blip within a much ...",
+      "videoId": "ZxLb2bogA4w",
+      "title": "Two Planets Side by Side—One Is a Wasteland, the Other Is Pure Hell | Cosmic Vistas 102",
+      "description": "Mercury's battered surface and Venus's smothering atmosphere show how environment and composition can create radically ...",
       "channel": "Scott Manley",
       "channelId": "UC1znqKFL3jeR0eoA0pHpzvw",
-      "date": "2026-09-20T16:00:15Z",
-      "thumbnail": "https://img.youtube.com/vi/ku-tpndOFQ4/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=ku-tpndOFQ4"
+      "date": "2026-12-13T17:00:39Z",
+      "thumbnail": "https://img.youtube.com/vi/ZxLb2bogA4w/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ZxLb2bogA4w"
     },
     {
       "videoId": "aRWLvcdxJtY",
